@@ -13,6 +13,18 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 
+- [ ] 2026-11-29 | SuperKalam (YC W23) | AI Applied Engineer – Voice First (Internship) | Remote India | Internship ₹25K-40K | Fit: STT/TTS/voice AI/agentic workflows/multilingual — DIRECT match for Tez Health voice chatbot (Gemini 2.0 Flash + WebSocket STT + VAD); voice AI + AI pipelines; email join@superkalam.com or YC apply link; STRONGEST MATCH | https://www.ycombinator.com/companies/superkalam/jobs/DKwCjWa-ai-applied-engineer-voice-first-internship
+- [ ] 2026-11-29 | Zomato | AI Engineer Intern (RAG & LLMs) | Bengaluru on-site | Internship 6mo ₹20K | Fit: Python/LLMs/RAG pipelines; tier-1 Indian unicorn; 4 openings; rolling; FloatChat RAG match; ⚠️ date unverified — confirm live on company portal | https://myinternships.in/job/zomato-ai-engineer-intern-rag-and-llms-bengaluru-11cbd2
+- [ ] 2026-11-29 | PhonePe | AI Engineer Intern (RAG & LLMs) | Bengaluru hybrid | Internship 3mo ₹29K | Fit: Python/RAG/LLMs; 1 opening; rolling; tier-1 Indian fintech; FloatChat RAG match; ⚠️ date unverified — confirm live | https://myinternships.in/job/phonepe-ai-engineer-intern-rag-and-llms-bengaluru-ad955a
+- [ ] 2026-11-29 | MindTickle | AI Engineer Intern (RAG & LLMs) | Bengaluru on-site | Internship 4mo ₹18K | Fit: RAG pipelines over company data; Python/LLMs; enterprise SaaS; 2 openings; rolling; ⚠️ date unverified — confirm live | https://myinternships.in/job/mindtickle-ai-engineer-intern-rag-and-llms-bengaluru-b193c8
+- [ ] 2026-11-29 | Kuku FM | AI & Ops Intern | Bengaluru on-site | Internship 3mo | Fit: agentic LLMs/LangGraph/RAG/multi-agent systems; audio storytelling platform; TriageForge multi-agent match; ⚠️ apply via weekday.works or LinkedIn | https://jobs.weekday.works/ai-intern-at-kuku-4403353339
+- [ ] 2026-11-29 | Oracle | Generative AI Intern | Bengaluru | Internship 6mo ₹30K | Fit: GenAI features with LLMs + RAG pipelines; NYSE-listed global MNC; 4 openings; freshers; rolling; ⚠️ date unverified — confirm live | https://myinternships.in/job/oracle-generative-ai-intern-bengaluru-4bbb09
+- [ ] 2026-11-29 | Firstsource | AI Engineer Intern (RAG & LLMs) | Bengaluru | Internship | Fit: LLMs/Python/LangChain/RAG; 1 opening; rolling; ⚠️ date unverified — confirm live | https://myinternships.in/job/firstsource-ai-engineer-intern-rag-and-llms-bengaluru-3d3130
+- [ ] 2026-11-29 | Yellow.ai | Generative AI Intern | Bengaluru | Internship 6mo ₹30K | Fit: GenAI/Python; conversational AI platform; freshers; rolling; ⚠️ date unverified — confirm live | https://myinternships.in/job/yellow-ai-generative-ai-intern-bengaluru-5cd019
+- [ ] 2026-11-29 | Quantiphi | Generative AI Intern | Bengaluru hybrid | Internship 3mo ₹25K | Fit: GenAI frameworks/ML; 1 opening; rolling; global AI-first analytics; ⚠️ date unverified — confirm live | https://myinternships.in/internships/quantiphi-is-hiring-generative-ai-intern-bengaluru-fc81dd
+
+---
+
 - [ ] 2026-11-28 | Curavolv | Software Development and AI Engineering Intern | Remote India | Internship 3mo ₹10K | Fit: LLM/RAG/embeddings/agents/Python; FloatChat RAG + TriageForge structured output match; 100% remote; no exp req; SAFE BET | https://in.linkedin.com/jobs/view/software-development-and-ai-engineering-intern-at-curavolv-4495581034
 - [ ] 2026-11-28 | GitLab | Applied AI Engineer Enterprise AI | Bengaluru/Remote | Full-time 0-3yr | Fit: Python/LLM/RAG/agentic/MCP/multi-agent/guardrails; Claude+Anthropic explicitly; global tier-1 tech co; remote-first; STRONGEST MATCH | https://in.linkedin.com/jobs/view/applied-ai-engineer-enterprise-ai-at-gitlab-4493962265
 - [ ] 2026-11-28 | Thermo Fisher Scientific | IT Intern (GenAI/Agentic AI) | Bengaluru | Internship 0-2yr | Fit: Python/LangChain/LangGraph/ChromaDB/Ollama/RAG/agentic AI/guardrails; "college hires" fresh grad explicit; NYSE:TMO pharma-tech; STRONGEST MATCH | https://in.linkedin.com/jobs/view/it-intern-at-thermo-fisher-scientific-4493897041
@@ -374,6 +386,19 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-11-29 | Big Air Lab AI/ML Intern (Bengaluru, LLMs & agent systems) | recency gate: re-found in search but posted ~Oct 26 (34 days old); previously rejected Nov 17; skip
+2026-11-29 | Atlan AI Engineering Intern | recency gate: posted 6+ months ago; skip
+2026-11-29 | DeepMechanix AI Research Engineer Intern (Remote India, LangChain, ₹85K-1.25L) | recency gate: 3-month term May–Aug 2026 — expired
+2026-11-29 | Nexverse.ai Fresher AI Engineer Intern (Bangalore) | low signal — no stack/stipend details confirmed; skip
+2026-11-29 | AI Planet Full-Stack AI LLM Engineer (India, ₹1.2L-1.8L) | experience gate: experienced role, not entry-level; skip
+2026-11-29 | Swarmlens Generative AI Engineer Intern (Remote, ₹7-10K) | low stipend gate; skip
+2026-11-29 | Recruitable AI Engineer Intern (UK time zones, Remote) | location gate: UK time zone requirement; skip
+2026-11-29 | Lupira AI/ML Engineer Intern (Noida, FastAPI) | location gate: Noida on-site; not Bengaluru/remote; skip
+2026-11-29 | Discover Dollar AI Engineer Intern (Bengaluru, Aug 2026 posting) | recency gate: 113 days old; skip
+2026-11-29 | Teal India AI/ML Engineer Intern (Bengaluru freshers) | no stipend info; vague company; low signal; skip
+2026-11-29 | Career247 AI/ML Intern (Bengaluru, 3-6mo) | requires prior internship — not strictly fresher; skip
+2026-11-29 | Marsh AI Native Intern (Pune hybrid, R_366607) | location gate: Pune on-site; ⚠️ also 60%+ academic requirement; skip
+2026-11-29 | PhonePe LLM Application Developer Intern (in-office 6mo ₹20K) | lower stipend duplicate — apply via PhonePe AI Eng Intern listing; skip
 2026-11-28 | Fydelup Software Engineer Intern (LinkedIn) | Experience gate: "2+ years of professional software development" explicitly required
 2026-11-28 | Uplers AI/LLM Engineer role (LinkedIn) | Experience gate: 3+ years required
 2026-11-28 | Lexsi Labs AI Agent Engineer Evaluations (LinkedIn) | Seniority gate: Mid-Senior level
