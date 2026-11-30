@@ -392,6 +392,16 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-11-30 | Infosys AI/ML Engineer fresher (LinkedIn snippet) | experience gate: "2+ years of relevant experience" in snippet — dropped; skip
+2026-11-30 | CAW.Tech AI Engineer (LinkedIn snippet) | location gate: on-site Delhi/Noida — not Bengaluru/Remote; skip
+2026-11-30 | Zexovo Technology GenAI Intern (Naukri snippet) | recency gate: job date unverifiable (portal DNS-blocked); no full description read — dropped
+2026-11-30 | Noether AI/ML Intern (Naukri snippet) | recency gate: job date unverifiable (portal DNS-blocked); no full description read — dropped
+2026-11-30 | Lexsi Labs AI Agent Engineer Evaluations (LinkedIn) | dedup: already rejected 2026-11-28 — skip
+2026-11-30 | Airbus AI/Python Intern (Glassdoor snippet) | unreadable: Glassdoor DNS-blocked — full description not fetched; hard-gate drop
+2026-11-30 | GIVA AI/Backend Intern (Indeed snippet) | unreadable: Indeed DNS-blocked — full description not fetched; hard-gate drop
+2026-11-30 | Mactores GenAI Engineer Intern (Wellfound snippet) | unreadable: Wellfound DNS-blocked — full description not fetched; hard-gate drop
+2026-11-30 | SiliconCedars AI/ML Intern (Remotive snippet) | unreadable: Remotive DNS-blocked — full description not fetched; hard-gate drop
+2026-11-30 | Crustdata AI Engineer Intern (YC W@S snippet) | unreadable: ycombinator.com DNS-blocked — full description not fetched; hard-gate drop
 2026-11-30 | Vahan AI Engineer Intern (Bengaluru, hiredoor d38d8a) | recency gate: expired listing — posted Mar 2026, confirmed expired on jobdexo; skip
 2026-11-30 | Mistral AI India AI/ML Intern (Bengaluru) | recency gate: aggregator shows ~5 months old — far outside 7-day intern gate; skip
 2026-11-30 | JLL AI Engineer (India) | recency gate: 119+ days old — date gate fail; skip
