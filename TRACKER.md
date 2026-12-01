@@ -12,6 +12,10 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-01 | FOX Corporation | Intern, AI/ML Engineer | Bengaluru on-site | Internship ₹40-60k/mo (est.) | Fit: Python/PyTorch/LLMs/RAG/embeddings/agentic AI; global media tech co; student-eligible; ⚠️ closes Dec 15 2026; FOX direct Workday; STRONGEST MATCH | https://fox.wd1.myworkdayjobs.com/Domestic/job/IND-KA-Bengaluru/Intern--AI-ML-Engineer_R50034395
+- [ ] 2026-12-01 | Skoot | AI Engineer Intern | Bengaluru on-site | Internship ₹40k/mo 2026-2027 | Fit: AI agents/agentic AI/Python/SQL/workflow automation; "one real AI internship" req (Tez Health qualifies); "AI side projects" req (TriageForge/FloatChat qualify); STRONGEST MATCH | https://hiredoor.in/jobs/ai-engineer-intern-61a8c0
+- [ ] 2026-12-01 | AMD | Agentic AI Intern | Bengaluru on-site | Internship ₹80k/mo (est.) 2026-2028 | Fit: agentic AI/multi-agent/LLM reasoning/Python — TriageForge direct match; ⚠️ research publication mandatory — apply only if paper exists; STRETCH | https://hiredoor.in/jobs/agentic-ai-intern-aa5555
+- [ ] 2026-12-01 | Xocket Data Labs | Software Engineering Intern | India Remote | Internship ₹50k/mo 2026-2028 | Fit: Python/REST APIs/SQL/Git; remote India; moderate AI fit (AI training data tooling); "one real project shipped" req (all 3 qualify); SAFE BET | https://hiredoor.in/jobs/software-engineering-intern-a82f50
 - [ ] 2026-12-01 | M | Just tell M | Software Engineering Intern | Bengaluru on-site | Internship ₹1,00,000/month 2026-2027 | Fit: LLMs/agents/AI APIs/Python — final-year B.Tech OK; ₹1 lakh/month exceptional; PPO ₹25 LPA; all 3 of Shubh's projects qualify; STRONGEST MATCH | https://hiredoor.in/jobs/software-engineering-intern-b81074
 - [ ] 2026-12-01 | Isomorph AI | Software Engineering Intern | Bengaluru on-site | Internship ₹4.8-7.2 LPA 2025-2027 | Fit: TypeScript/Python/AI agents; shipped projects required (TriageForge/FloatChat qualify); AI-native startup; posted Dec 1; STRONGEST MATCH | https://hiredoor.in/jobs/software-engineering-intern-7ee63a
 - [ ] 2026-12-01 | Isomorph AI | Forward Deployed Engineering Intern | Bengaluru on-site | Internship ₹40-60k/month 2025-2027 | Fit: AI agents/Python/TypeScript/APIs; shipped projects required; FDE role; posted Dec 1; STRONGEST MATCH | https://hiredoor.in/jobs/forward-deployed-engineering-intern-7de98a
@@ -411,6 +415,14 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-01 | Wayam AI ML Engineer Evaluation & Reliability (HireDoor 0b3211) | batch gate: 2023–2026 — Shubh is 2027 batch; skip
 2026-12-01 | Bolna AI AI Solutions Engineer (HireDoor aa4d5c) | batch gate: 2022–2026 — Shubh is 2027 batch; skip
 2026-12-01 | Bank of America Software Engineer Apprentice Class of 2027 (HireDoor e7cdfc) | location gate: Mumbai/Chennai/Gurugram/Hyderabad/GIFT City only — no Bengaluru/remote option; skip
+2026-12-01 | Amazon SDE I L4 Bengaluru (pt II) | experience gate: 1–3 years minimum; skip
+2026-12-01 | Amazon SDE I Pan India (pt II) | batch gate: 2025–2026 only — Shubh is 2027 batch; skip
+2026-12-01 | Amazon Data Engineer I Hyderabad (pt II) | experience gate: 1+ years; Hyderabad location; skip
+2026-12-01 | AiSensy AI Engineer Gurugram (pt II) | experience gate: 2+ years; Gurugram location — not Bengaluru/remote; skip
+2026-12-01 | OnGrid Software Full Stack Intern Bengaluru (pt II) | profile mismatch: generic full-stack, no AI scope stated; skip
+2026-12-01 | Zycus Computer Vision AI Intern Bengaluru (pt II) | profile mismatch: CV/image-processing focus — outside Shubh's stack; skip
+2026-12-01 | GE Vernova DTDP Intern Bengaluru (pt II) | recency gate: posted Sep 30 2026 — far outside 7-day intern gate; skip
+2026-12-01 | Amazon Associate ML Data Operations (pt II) | profile mismatch: data-labeling ops role, ₹2.5–4 LPA, not engineering; skip
 2026-11-30 | Infosys AI/ML Engineer fresher (LinkedIn snippet) | experience gate: "2+ years of relevant experience" in snippet — dropped; skip
 2026-11-30 | CAW.Tech AI Engineer (LinkedIn snippet) | location gate: on-site Delhi/Noida — not Bengaluru/Remote; skip
 2026-11-30 | Zexovo Technology GenAI Intern (Naukri snippet) | recency gate: job date unverifiable (portal DNS-blocked); no full description read — dropped
