@@ -12,6 +12,15 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-01 | M | Just tell M | Software Engineering Intern | Bengaluru on-site | Internship ₹1,00,000/month 2026-2027 | Fit: LLMs/agents/AI APIs/Python — final-year B.Tech OK; ₹1 lakh/month exceptional; PPO ₹25 LPA; all 3 of Shubh's projects qualify; STRONGEST MATCH | https://hiredoor.in/jobs/software-engineering-intern-b81074
+- [ ] 2026-12-01 | Isomorph AI | Software Engineering Intern | Bengaluru on-site | Internship ₹4.8-7.2 LPA 2025-2027 | Fit: TypeScript/Python/AI agents; shipped projects required (TriageForge/FloatChat qualify); AI-native startup; posted Dec 1; STRONGEST MATCH | https://hiredoor.in/jobs/software-engineering-intern-7ee63a
+- [ ] 2026-12-01 | Isomorph AI | Forward Deployed Engineering Intern | Bengaluru on-site | Internship ₹40-60k/month 2025-2027 | Fit: AI agents/Python/TypeScript/APIs; shipped projects required; FDE role; posted Dec 1; STRONGEST MATCH | https://hiredoor.in/jobs/forward-deployed-engineering-intern-7de98a
+- [ ] 2026-12-01 | JERRNI | Engineering & AI Intern – Multiple Tracks | Remote India | Internship ₹20k/month 2026-2028 | Fit: Python/LLMs/RAG/FastAPI/Vector DBs/AI agents — exact stack match; apply si@jerrni.com; dedup: different from Nov 28 JERRNI LinkedIn SWE entry; STRONGEST MATCH | https://hiredoor.in/jobs/engineering-ai-intern-multiple-tracks-b44a1b
+- [ ] 2026-12-01 | WorkReady Labs | AI Engineer | Remote India | Full-time ₹40k/month 2025-2027 | Fit: shipped LLM API projects (Tez/TriageForge/FloatChat qualify); fast hiring; practical-focus; posted Dec 1; STRONGEST MATCH (FT) | https://hiredoor.in/jobs/ai-engineer-df66c3
+- [ ] 2026-12-01 | InterviewGod | AI Engineer Intern | Remote India | Internship ₹20k/month 2026-2028 | Fit: basic Python/AI/LLMs; Shubh overqualified; very low bar; remote; posted Dec 1; SAFE BET | https://hiredoor.in/jobs/ai-engineer-intern-fce18f
+- [ ] 2026-11-30 | Apisomi | Agentic AI Developer Intern | Remote India | Internship ₹20k/month 2026-2028 | Fit: AI agents/LLM frameworks/Python/Node.js; employer profile verification pending; remote; 30 applicants; STRETCH | https://hiredoor.in/jobs/agentic-ai-developer-intern-62b999
+- [ ] 2026-11-29 | Nudge | Software Engineering Intern – Backend | Bengaluru on-site | Internship ₹30-40k/month 2026-2028 | Fit: Python/Go/Java/SQL/REST APIs/DSA; backend-focused; no explicit AI req; nudgenow.com AI commerce platform; STRETCH | https://hiredoor.in/jobs/software-engineering-intern-backend-fcdb6d
+---
 - [ ] 2026-11-30 | Groww | AI Engineer Intern (RAG & LLMs) | Bengaluru hybrid | Internship 6mo ₹30K | Fit: Python/LLMs/RAG/FloatChat direct match; top fintech unicorn; 4 openings; freshers/final-year; ⚠️ date unverified — confirm live; STRONGEST MATCH | https://myinternships.in/internships/groww-ai-engineer-intern-rag-and-llms-bengaluru-cd8d6b
 - [ ] 2026-11-30 | Swiggy | AI Engineer Intern (RAG & LLMs) | Bengaluru hybrid | Internship ₹20K | Fit: Python/LLMs/RAG/FloatChat direct match; top food-tech unicorn; 4 openings rolling; freshers/final-year; ⚠️ date unverified — confirm live; STRONGEST MATCH | https://myinternships.in/internships/swiggy-ai-engineer-intern-rag-and-llms-bengaluru-c429c5
 - [ ] 2026-11-30 | Clickpost | AI Engineer Intern | Bengaluru on-site | Internship 0-1yr ₹30-50K (unverified) | Fit: Python/Claude APIs/Gemini APIs/FastAPI/RAG; logistics AI; Tez Health+FloatChat match; ⚠️ date unverified — confirm live; STRONGEST MATCH | https://clickpost.keka.com/careers/jobdetails/139105
@@ -392,6 +401,16 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-01 | BONbloc Technologies AI/ML Engineering Intern (HireDoor 20f8cf) | location gate: Chennai on-site — not Bengaluru/remote; skip
+2026-12-01 | Wayfair Machine Learning Intern (HireDoor 5263bb) | degree gate: requires M.Tech/MS enrollment only — B.Tech not eligible; skip
+2026-12-01 | Fam Software Engineering Intern (HireDoor 56469b) | closed: "No longer accepting applications"; skip
+2026-12-01 | neysa Software Backend Engineer (HireDoor d437f9) | batch gate: 2022–2025 / 1+ years exp required — Shubh is 2027 batch; skip
+2026-12-01 | Wayam AI Forward Deployed Engineer (HireDoor 0d5078) | batch gate: 2023–2026 — Shubh is 2027 batch; skip
+2026-12-01 | Omega Healthcare AI/ML Software Engineer (HireDoor ae7cac) | batch gate: 2022–2026 / 1+ years exp required — Shubh is 2027 batch; skip
+2026-12-01 | Sriya.AI AI-ML Trainee (HireDoor 8c12c1) | degree gate: requires master's-level graduate — Shubh is B.Tech; skip
+2026-12-01 | Wayam AI ML Engineer Evaluation & Reliability (HireDoor 0b3211) | batch gate: 2023–2026 — Shubh is 2027 batch; skip
+2026-12-01 | Bolna AI AI Solutions Engineer (HireDoor aa4d5c) | batch gate: 2022–2026 — Shubh is 2027 batch; skip
+2026-12-01 | Bank of America Software Engineer Apprentice Class of 2027 (HireDoor e7cdfc) | location gate: Mumbai/Chennai/Gurugram/Hyderabad/GIFT City only — no Bengaluru/remote option; skip
 2026-11-30 | Infosys AI/ML Engineer fresher (LinkedIn snippet) | experience gate: "2+ years of relevant experience" in snippet — dropped; skip
 2026-11-30 | CAW.Tech AI Engineer (LinkedIn snippet) | location gate: on-site Delhi/Noida — not Bengaluru/Remote; skip
 2026-11-30 | Zexovo Technology GenAI Intern (Naukri snippet) | recency gate: job date unverifiable (portal DNS-blocked); no full description read — dropped
