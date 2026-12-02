@@ -12,6 +12,13 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-02 | Ninternet | AI/ML Engineering Intern (Local AI & Agent Dev) | Hyderabad / stated remote | Internship | Fit: LangChain/LangGraph/Ollama/RAG/PostgreSQL/Python; TriageForge exact stack match; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-local-ai-agent-development-at-ninternet-4495168160
+- [ ] 2026-12-02 | Bidovate | Full Stack Engineering Intern | Remote India | Internship | Fit: React/TypeScript/Python/FastAPI/SQL/Agentic AI workflows; FloatChat+TriageForge full-stack AI match; STRONG MATCH | https://in.linkedin.com/jobs/view/full-stack-engineering-intern-at-bidovate-4495163369
+- [ ] 2026-12-02 | Vela (YC W26) | AI Full-Stack Engineer Intern | India Remote | Internship ₹700K-₹2.5M | Fit: React/TypeScript/AI agents/agent eval frameworks; YC W26 India; ⚠️ verify live on YC page; STRONG MATCH | https://www.ycombinator.com/companies/vela/jobs/pWHtxNq-ai-full-stack-engineer-intern
+- [ ] 2026-12-02 | PGAGI | AI Backend Engineering Intern | Bengaluru Remote-friendly | Internship 0-1yr | Fit: Python/FastAPI/LLMs/AI backend; Bengaluru remote-friendly; STRONG MATCH | https://cutshort.io/job/AI-Backend-engineering-Intern-Bengaluru-Bangalore-PGAGI-38hWlzmY
+- [ ] 2026-12-01 | Electronic Arts (EA) | Data Science Intern | Hyderabad on-site ⚠️ | Internship | Fit: Python/ML/LLMs/AI agents; global AAA gaming co (Nasdaq:EA); final-year eligible; STRONG MATCH | https://in.linkedin.com/jobs/view/data-science-intern-at-electronic-arts-ea-4494839225
+- [ ] 2026-12-02 | FinSentric | Cloud Native AI Engineer Intern | Remote India | Internship ₹5-10K/mo LS | Fit: FastAPI/Python/MongoDB/GCP/LLMs; LS; STRETCH | https://in.linkedin.com/jobs/view/cloud-native-ai-engineer-internship-at-finsentric-4495140599
+---
 - [ ] 2026-12-02 | Trylity | AI Engineer Intern | Remote India | Internship | Fit: Python/APIs/LLMs/RAG/agentic AI; WhatsApp CRM chatbot builder; no exp req; fresher-eligible; TriageForge+FloatChat direct match; STRONGEST MATCH | https://www.linkedin.com/jobs/view/4495683879
 - [ ] 2026-12-02 | IWIL India | AI Agent Development Intern | WFH India | Internship ₹15-20K/mo 2026-2028 | Fit: LLMOps/AI-powered web apps/agentic AI/React Native; TriageForge MCP+FloatChat = exact match; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-ai-agent-development-internship-at-iwil-india1796116283
 - [ ] 2026-12-02 | OpalCode | AI Intern (new ID 1796015069) | WFH part-time | Internship ₹15-27K/mo | Fit: Python/ML/NLP/AI; new ID distinct from tracked 1795501482 (Nov 26); GOOD MATCH | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-opalcode1796015069
@@ -417,6 +424,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-02 | Sarvam AI AI Engineer Intern (jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/85244113) | NA: "no longer accepting applications"; posted Jul 4 2026; skip
+2026-12-02 | Voice Arena Forward Deployed Engineer Intern (LinkedIn 4494998412, Gurugram) | location gate: Gurugram on-site NCR; not remote/WFH or Bengaluru; skip
+2026-12-02 | Durapid Technologies AI/ML Intern (LinkedIn 4496622240, Jaipur) | location gate: Jaipur on-site; not remote/WFH or Bengaluru; skip
+2026-12-02 | Adamanture Software Engineer Intern (LinkedIn 4494884508, Chennai/Remote) | unpaid: zero stipend for first 3 months; skip
+2026-12-02 | Crustdata AI Engineering Intern (ycombinator.com/companies/crustdata/jobs/3jD7XTf) | region gate: New York/US-based; not India-eligible; skip
+2026-12-02 | Peakflo ML Engineer Intern (ycombinator.com/companies/peakflo/jobs/I4Ehwpd) | recency gate: posted March 2026 (8+ months old); exceeds internship recency gate; skip
 2026-12-01 | BONbloc Technologies AI/ML Engineering Intern (HireDoor 20f8cf) | location gate: Chennai on-site — not Bengaluru/remote; skip
 2026-12-01 | Wayfair Machine Learning Intern (HireDoor 5263bb) | degree gate: requires M.Tech/MS enrollment only — B.Tech not eligible; skip
 2026-12-01 | Fam Software Engineering Intern (HireDoor 56469b) | closed: "No longer accepting applications"; skip
