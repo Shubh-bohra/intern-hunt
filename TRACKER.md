@@ -12,6 +12,18 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-02 | Trylity | AI Engineer Intern | Remote India | Internship | Fit: Python/APIs/LLMs/RAG/agentic AI; WhatsApp CRM chatbot builder; no exp req; fresher-eligible; TriageForge+FloatChat direct match; STRONGEST MATCH | https://www.linkedin.com/jobs/view/4495683879
+- [ ] 2026-12-02 | IWIL India | AI Agent Development Intern | WFH India | Internship ₹15-20K/mo 2026-2028 | Fit: LLMOps/AI-powered web apps/agentic AI/React Native; TriageForge MCP+FloatChat = exact match; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-ai-agent-development-internship-at-iwil-india1796116283
+- [ ] 2026-12-02 | OpalCode | AI Intern (new ID 1796015069) | WFH part-time | Internship ₹15-27K/mo | Fit: Python/ML/NLP/AI; new ID distinct from tracked 1795501482 (Nov 26); GOOD MATCH | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-opalcode1796015069
+- [ ] 2026-12-02 | OpalCode | AI/ML Intern (new ID 1796014954) | WFH part-time | Internship ₹18-25K/mo | Fit: Python/ML/NumPy; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-opalcode1796014954
+- [ ] 2026-12-02 | OpalCode | Data Science Intern (new ID 1796021410) | WFH part-time | Internship ₹15-27K/mo | Fit: Python/SQL/NLP; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-opalcode1796021410
+- [ ] 2026-12-02 | Evolvra | Machine Learning Intern | WFH | Internship ₹12-25K/mo 3mo | Fit: Python/ML/NLP/Deep Learning; posted Dec 1; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evolvra1796015415
+- [ ] 2026-12-02 | Diffzene | Machine Learning Intern (new posting) | WFH | Internship ₹12-25K/mo 3mo | Fit: Python/ML/NLP; new ID 1796101261 (prior entry Nov 23 ID 1795415635); GOOD MATCH | https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-diffzene1796101261
+- [ ] 2026-11-28 | Codeatrix | Artificial Intelligence (AI) Intern | WFH | Internship ₹20-27K/mo 2mo | Fit: Python/AI/real-world projects; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-codeatrix1795764573
+- [ ] 2026-11-28 | Codeatrix | AI/ML Intern | WFH | Internship ₹20-27K/mo 2mo | Fit: Python/ML/NLP; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-codeatrix1795764098
+- [ ] 2026-12-02 | White Spaces Consulting | AI Agent Development Intern | Delhi Hybrid ⚠️ | Internship ₹25-30K/mo part-time 6mo | Fit: Claude/Python/Cloud/AI agents; ⚠️ Delhi not remote/Bengaluru; STRETCH | https://internshala.com/internship/detail/part-time-ai-agent-development-internship-in-delhi-at-white-spaces-consulting-private-limited1796115191
+- [ ] 2026-12-02 | Agronavis | AI Agent Development Intern | WFH part-time | Internship ₹3-4K/mo LS | Fit: LLMs/RAG/Agentic AI/agri-tech; LS; STRETCH | https://internshala.com/internship/detail/work-from-home-ai-agent-development-internship-at-agronavis1796029652
+---
 - [ ] 2026-12-01 | FOX Corporation | Intern, AI/ML Engineer | Bengaluru on-site | Internship ₹40-60k/mo (est.) | Fit: Python/PyTorch/LLMs/RAG/embeddings/agentic AI; global media tech co; student-eligible; ⚠️ closes Dec 15 2026; FOX direct Workday; STRONGEST MATCH | https://fox.wd1.myworkdayjobs.com/Domestic/job/IND-KA-Bengaluru/Intern--AI-ML-Engineer_R50034395
 - [ ] 2026-12-01 | Skoot | AI Engineer Intern | Bengaluru on-site | Internship ₹40k/mo 2026-2027 | Fit: AI agents/agentic AI/Python/SQL/workflow automation; "one real AI internship" req (Tez Health qualifies); "AI side projects" req (TriageForge/FloatChat qualify); STRONGEST MATCH | https://hiredoor.in/jobs/ai-engineer-intern-61a8c0
 - [ ] 2026-12-01 | AMD | Agentic AI Intern | Bengaluru on-site | Internship ₹80k/mo (est.) 2026-2028 | Fit: agentic AI/multi-agent/LLM reasoning/Python — TriageForge direct match; ⚠️ research publication mandatory — apply only if paper exists; STRETCH | https://hiredoor.in/jobs/agentic-ai-intern-aa5555
@@ -413,6 +425,19 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-01 | Omega Healthcare AI/ML Software Engineer (HireDoor ae7cac) | batch gate: 2022–2026 / 1+ years exp required — Shubh is 2027 batch; skip
 2026-12-01 | Sriya.AI AI-ML Trainee (HireDoor 8c12c1) | degree gate: requires master's-level graduate — Shubh is B.Tech; skip
 2026-12-01 | Wayam AI ML Engineer Evaluation & Reliability (HireDoor 0b3211) | batch gate: 2023–2026 — Shubh is 2027 batch; skip
+2026-12-02 | Paarsh Infotech AI/ML Intern (Indeed jk=8fb037af3f80f940) | location gate: Nashik on-site — not Bengaluru/remote; skip
+2026-12-02 | Hope Behind Tails Foundation ML (Internshala 1795773507) | unpaid; skip
+2026-12-02 | NayePankh Foundation ML (Internshala 1796114275) | unpaid NGO; skip
+2026-12-02 | Pledge India Foundation ML (Internshala 1796016311) | unpaid NGO; skip
+2026-12-02 | Queens of Change Foundation AI (Internshala 1796017930) | unpaid NGO; skip
+2026-12-02 | Basti Ki Pathshala Foundation ML (Internshala 1796013123) | unpaid NGO; skip
+2026-12-02 | Women First India Foundation AI (Internshala 1795684564) | unpaid NGO; skip
+2026-12-02 | InAmigos Foundation AI/ML/GenAI (Internshala 1796119406, 1796119491, 1796138741) | unpaid NGO; skip
+2026-12-02 | EvoNexis ML (Internshala 1795671913) | duplicate: company already in TRACKER Nov 23 (ID 1795322949); skip
+2026-12-02 | AllCognix AI Full Stack AI Developer (Internshala 1795839807) | stipend ₹5K/mo — too low; skip
+2026-12-02 | Sacred Gurukul SW Intern Full Stack + AI/ML (Internshala 1796177037) | stipend ₹5-10K/mo — too low; skip
+2026-12-02 | Emoolar Technology ML (Internshala 1796107545) | stipend ₹7-8K/mo part-time — too low; skip
+2026-12-02 | Tripple One Solutions AI (Internshala 1795970631) | stipend ₹5-15K/mo, vague company — too low; skip
 2026-12-01 | Bolna AI AI Solutions Engineer (HireDoor aa4d5c) | batch gate: 2022–2026 — Shubh is 2027 batch; skip
 2026-12-01 | Bank of America Software Engineer Apprentice Class of 2027 (HireDoor e7cdfc) | location gate: Mumbai/Chennai/Gurugram/Hyderabad/GIFT City only — no Bengaluru/remote option; skip
 2026-12-01 | Amazon SDE I L4 Bengaluru (pt II) | experience gate: 1–3 years minimum; skip
