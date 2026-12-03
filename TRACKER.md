@@ -12,6 +12,18 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-03 | i3 Digital Health | Applied AI Intern | Remote India | Internship 0-1yr Jan2027 | Fit: RAG pipelines/LLM eval/self-correcting agents/GenAI production/Python; TriageForge multi-agent+eval harness+FloatChat RAG exact match; STRONGEST MATCH | https://hiredoor.in/jobs/applied-ai-intern-532982
+- [ ] 2026-12-03 | TeamLease RegTech | AI/ML Intern | Remote India | Internship ₹20K/mo 2027 batch | Fit: LangChain/AutoGen/RAG/LLMs/Agentic AI/Prompt Engineering/Python; established brand; STRONGEST MATCH | https://hiredoor.in/jobs/ai-ml-intern-7b8442
+- [ ] 2026-12-03 | insiderOne AI | AI and ML Intern | Remote India | Internship ₹50-80K/mo 6mo 0-1yr | Fit: Python/ML/LLM evaluation; high stipend; apply by Feb 12; STRONG MATCH (new URL, different from Nov 30 entry) | https://www.insiderone.in/jobs/ai-and-machine-learning-intern-at-insiderone-ai-remote-d70250d3-5763-4101-8ae4-1444ba2bebd9
+- [ ] 2026-12-03 | Vortizo AI | Machine Learning Internship | Remote India | Internship ₹35K+/mo 6mo 0-1yr ⚠️CLOSES DEC 16 | Fit: ML/Python/data cleaning; URGENT GOOD MATCH | https://www.insiderone.in/jobs/machine-learning-internship-at-vortizo-ai-remote-458bb0e2-f81f-461b-b042-e47e8af91adb
+- [ ] 2026-12-03 | Honeywell Technologies | AI Intern | Bengaluru on-site | Internship 0-1yr ⚠️CLOSES DEC 11 | Fit: AI/ML/Python/Neural Networks; brand strong; URGENT GOOD MATCH | https://www.insiderone.in/jobs/ai-intern-at-honeywell-technologies-bangalore-fbb12047-8d36-4e28-bbf7-58fb104c2421
+- [ ] 2026-12-03 | RINNOVAR | AI/ML Engineering Intern PPO | Remote India | Internship ₹25K/mo 2026-2028 batch | Fit: Python/AI/ML/Generative AI/LLMs; PPO potential; freshers welcome; GOOD MATCH | https://hiredoor.in/jobs/ai-ml-engineering-intern-ppo--541e9c
+- [ ] 2026-12-03 | Codeatrix | AI Intern (new ID 1796187281) | WFH | Internship ₹20-27K/mo 2mo | Fit: AI/Python/ML; apply by Jan 1; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-codeatrix1796187281
+- [ ] 2026-12-03 | Priberry | ML Intern | Pune/Remote | Internship ₹40-60K/mo 0-1yr | Fit: Python/ML; Pune+remote; GOOD MATCH | https://www.insiderone.in/jobs/machine-learning-intern-at-priberry-pune-f280c098-d478-4bc2-a371-eeff1458f88b
+- [ ] 2026-12-03 | Priberry | AI Research Intern | Pune/Remote | Internship ₹40-60K/mo 0-1yr | Fit: AI research/Python; GOOD MATCH | https://www.insiderone.in/jobs/ai-research-intern-at-priberry-pune-dfd15990-979c-427a-b554-668c7bf55404
+- [ ] 2026-12-03 | Blue Machines AI | AI Data Engineer (Speech & Language) | Bengaluru on-site | FT Entry-Level 1-2yr "strong internships count" | Fit: STT/TTS/LLM/multilingual Indian-language AI; Tez Health voice AI exact match; Hugging Face/pandas/audio tooling; STRETCH-FT | https://jobs.workable.com/view/vydouyD9TWFkApLwTbhnYc/ai-data-engineer-(speech-%26-language)-in-bengaluru-at-blue-machines-ai
+- [ ] 2026-12-03 | Emplay | Associate AI Engineer | Remote India | FT Entry-Level ₹8-10LPA 1-2yr | Fit: LangChain/RAG/FastAPI/MCP/LLMs/Python; recruiter active; 5 openings; STRETCH-FT | https://wellfound.com/jobs/4750179-associate-ai-engineer
+---
 - [ ] 2026-12-02 | Ninternet | AI/ML Engineering Intern (Local AI & Agent Dev) | Hyderabad / stated remote | Internship | Fit: LangChain/LangGraph/Ollama/RAG/PostgreSQL/Python; TriageForge exact stack match; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-local-ai-agent-development-at-ninternet-4495168160
 - [ ] 2026-12-02 | Bidovate | Full Stack Engineering Intern | Remote India | Internship | Fit: React/TypeScript/Python/FastAPI/SQL/Agentic AI workflows; FloatChat+TriageForge full-stack AI match; STRONG MATCH | https://in.linkedin.com/jobs/view/full-stack-engineering-intern-at-bidovate-4495163369
 - [ ] 2026-12-02 | Vela (YC W26) | AI Full-Stack Engineer Intern | India Remote | Internship ₹700K-₹2.5M | Fit: React/TypeScript/AI agents/agent eval frameworks; YC W26 India; ⚠️ verify live on YC page; STRONG MATCH | https://www.ycombinator.com/companies/vela/jobs/pWHtxNq-ai-full-stack-engineer-intern
@@ -424,6 +436,13 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-03 | Irth Solutions Data Scientist ML/GenAI Engineer (jobs.workable.com/view/i1P2ggkSoSuuXiCqzXavRS) | experience gate: 3-6 years minimum; skip
+2026-12-03 | Raah Techservices AI/ML Engineer (indeed.com jk=c10d1902c5c08af8) | experience gate: 4+ years minimum; skip
+2026-12-03 | TueSpot Solutions Data Engineer Snowflake+AI/ML (indeed.com jk=85fe06c27abbc215) | experience gate: 5+ years minimum; skip
+2026-12-03 | OneInsure AI/ML Engineer Sahay (naukri.com 021226502849) | experience gate: 3+ years minimum; skip
+2026-12-03 | Bonami Consulting AI/ML Engineer (naukri.com 011226017415) | experience gate: senior AI role; no fresher/0-1yr gate; skip
+2026-12-03 | CertifyOS Remote AI Intern (remoteok.com 1135555) | closed: "career opportunity is no longer available"; skip
+2026-12-03 | Jobgether/Speech AI Startup Forward Deployed Engineer On-Device ML (linkedin.com 4496280209) | experience gate: specialized on-device Qualcomm/Android; not entry-level framed; skip
 2026-12-02 | Sarvam AI AI Engineer Intern (jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/85244113) | NA: "no longer accepting applications"; posted Jul 4 2026; skip
 2026-12-02 | Voice Arena Forward Deployed Engineer Intern (LinkedIn 4494998412, Gurugram) | location gate: Gurugram on-site NCR; not remote/WFH or Bengaluru; skip
 2026-12-02 | Durapid Technologies AI/ML Intern (LinkedIn 4496622240, Jaipur) | location gate: Jaipur on-site; not remote/WFH or Bengaluru; skip
