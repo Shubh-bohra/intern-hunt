@@ -12,6 +12,10 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-03 | Reckonsys Tech Labs | Software Engineer Intern – Content & Marketing Solutions | Bengaluru on-site | Internship | Fit: LLM APIs/GenAI Studio/CreateX/React/Next.js/TypeScript/Python; no prior FT exp required; immediate start 6mo; SAFE BET | https://in.linkedin.com/jobs/view/software-engineer-intern-%E2%80%93-content-marketing-solutions-at-reckonsys-tech-labs-4495468369
+- [ ] 2026-12-03 | Weekday (YC W21) | Software Engineer Intern (for client) | Bengaluru (remote) | Internship ₹30-50K/mo | Fit: Backend/Python; AI/ML tools nice-to-have; 2-6mo; actual employer unknown (Weekday is a recruiting platform); SAFE BET / borderline | https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357
+- [ ] 2026-12-03 | ComplyJet | Software Engineer Intern | Remote / Bengaluru | Internship ₹60-90K/mo PPO | Fit: React/TypeScript/Java Spring Boot/PostgreSQL/OpenAI/Anthropic APIs; 6mo from Jan 2027; ⚠️ institution gate: "IIT/NIT/IIIT or top regional engineering college — mandatory"; STRETCH | https://in.linkedin.com/jobs/view/software-engineer-intern-at-complyjet-4495459330
+---
 - [ ] 2026-12-02 | Ninternet | AI/ML Engineering Intern (Local AI & Agent Dev) | Hyderabad / stated remote | Internship | Fit: LangChain/LangGraph/Ollama/RAG/PostgreSQL/Python; TriageForge exact stack match; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-ml-engineering-intern-%E2%80%93-local-ai-agent-development-at-ninternet-4495168160
 - [ ] 2026-12-02 | Bidovate | Full Stack Engineering Intern | Remote India | Internship | Fit: React/TypeScript/Python/FastAPI/SQL/Agentic AI workflows; FloatChat+TriageForge full-stack AI match; STRONG MATCH | https://in.linkedin.com/jobs/view/full-stack-engineering-intern-at-bidovate-4495163369
 - [ ] 2026-12-02 | Vela (YC W26) | AI Full-Stack Engineer Intern | India Remote | Internship ₹700K-₹2.5M | Fit: React/TypeScript/AI agents/agent eval frameworks; YC W26 India; ⚠️ verify live on YC page; STRONG MATCH | https://www.ycombinator.com/companies/vela/jobs/pWHtxNq-ai-full-stack-engineer-intern
@@ -1134,3 +1138,21 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-28 | JobSPhere ML Intern (LinkedIn 4495846542) | placement-company: perf-based ₹35K; repeated pattern
 2026-11-28 | JobSPhere ML Engineer (LinkedIn 4495313966) | placement-company: perf-based ₹25K; repeated pattern
 2026-11-28 | Patch Line Technologies Python Django Developer (LinkedIn 4495208555, Indore) | location gate: Indore on-site; non-AI Django role
+2026-12-03 | Luxoft Junior AI Engineer (Chennai) | experience gate: 1+ year banking domain required; min exp ≥1yr exceeded
+2026-12-03 | ThinkNovaa ML Intern (LinkedIn 4497132090) | training-org: certificate mill / fake-stipend pattern; dedup pattern
+2026-12-03 | ThinkNovaa AI Intern (LinkedIn 4497125384) | training-org: certificate mill pattern; dedup
+2026-12-03 | ThinkNovaa Backend Intern (LinkedIn 4497120687) | training-org: same company; rejected en masse
+2026-12-03 | Zetheta Software Engineer (LinkedIn 4497104965) | UNPAID: ₹0 stipend confirmed
+2026-12-03 | Zetheta AI Engineer (LinkedIn 4497114475) | UNPAID: ₹0 stipend confirmed
+2026-12-03 | Zetheta Back End Developer (LinkedIn 4497117410) | UNPAID: ₹0 stipend confirmed
+2026-12-03 | Crossing Infotech AI Intern (LinkedIn 4496921370) | training-org: already in REJECTED from prior runs; dedup
+2026-12-03 | Crossing Infotech ML Intern (LinkedIn 4496910714) | training-org: already in REJECTED; dedup
+2026-12-03 | Crossing Infotech SW Developer (LinkedIn 4496927144) | training-org: same company pattern; rejected en masse
+2026-12-03 | Crossing Infotech Backend (LinkedIn 4496909781) | training-org: same company; rejected en masse
+2026-12-03 | ZeroForg Computer Vision Engineering Intern (Gurugram hybrid) | location gate: Gurugram hybrid; stack gate: CV/image focus outside primary LLM/agent stack
+2026-12-03 | Dolby Research Intern | degree gate: PhD required
+2026-12-03 | Sutriva Labs AI-Native SWE Intern (Ahmedabad) | location gate: Ahmedabad on-site; not remote/WFH or Bengaluru
+2026-12-03 | NikahForever SDE Intern (New Delhi) | location gate: New Delhi; institution gate: Tier-1 college mandatory
+2026-12-03 | Inspot IT Agentic AI Intern (LinkedIn 4497119210, new posting) | stipend gate: no stipend mentioned; distinct from tracked Nov 26 ID 4494992326
+2026-12-03 | Maxgen Technologies Python Developer Intern (Ahmedabad) | training-org: Ahmedabad; training provider pattern
+2026-12-03 | Bluebex Software Engineer Intern (Bengaluru) | stack gate: no AI scope in JD
