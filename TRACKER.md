@@ -12,6 +12,13 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-04 | Bidovate | Full Stack Engineering Intern | India Remote | Internship competitive stipend 4-6mo PPO | Fit: FastAPI+Python+React+SQL+AI agents; direct stack match; remote; PPO pathway; STRONGEST MATCH | https://in.linkedin.com/jobs/view/full-stack-engineering-intern-at-bidovate-4495163369
+- [ ] 2026-12-04 | WSP in India | AI Engineer – Advisory | Bengaluru hybrid | Full-time 0–3yr fresher eligible | Fit: Python/LLMs/RAG/Embeddings/REST APIs/Azure/Responsible AI; global MNC; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-advisory-at-wsp-in-india-4493840295
+- [ ] 2026-12-04 | WSP in India | AI Engineer – P&B | Bengaluru hybrid | Full-time 0–3yr fresher eligible | Fit: Python/REST APIs/SQL/AI integrations; global MNC second opening; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-p-b-at-wsp-in-india-4495027784
+- [ ] 2026-12-04 | ComplyJet | Software Engineer Intern | Bengaluru/Remote | Internship ₹60-90K/mo 6mo PPO | Fit: LLM agents in production; ⚠️ GATE: "IIT, NIT, IIIT, or top regional college" explicitly required; STRETCH | https://in.linkedin.com/jobs/view/software-engineer-intern-at-complyjet-4495459330
+- [ ] 2026-12-04 | Sustainability Economics.ai | Post-Training & RL Engineer | Bengaluru | Entry-level internship | Fit: post-training pipelines/RLHF/RLAIF/fine-tuning; niche RL research track; STRETCH | https://in.linkedin.com/jobs/view/post-training-and-reinforcement-learning-engineer-at-sustainability-economics-ai-4496998554
+- [ ] 2026-12-04 | Weekday (YC W21) | Software Engineer Intern | Bengaluru Remote | Internship ₹30-50K/mo 2-6mo 0yr | Fit: 0-yr floor, YC-backed platform, remote, undisclosed client; SAFE BET | https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357
+- [ ] 2026-12-04 | InSpot IT | Machine Learning Intern (Freshers/College Students) | India Remote | Internship | Fit: ML remote freshers-only; new ID 4497115562 distinct from prior InSpot entries; SAFE BET | https://in.linkedin.com/jobs/view/machine-learning-intern-freshers-college-students-at-inspot-it-4497115562
 - [ ] 2026-12-04 | Harmony | ML Engineering Intern | Remote India | Internship ₹50K/mo | Fit: healthcare AI agents for voice/doc/portal portals; build agent evals/memory/context stores/retrieval; Python+LLMs+AI agents; 2025-2028 batch; ⚠️ apply via HireDoor button (account required); STRONGEST MATCH | https://hiredoor.in/jobs/ml-engineering-intern-18262c
 - [ ] 2026-12-04 | Blink22 | Software Engineering Intern | Remote India | Internship ₹80K/mo | Fit: AI API integration (OpenAI/Anthropic)/algorithms/DSA; highest stipend this run; 2026-2027 batch; ⚠️ apply via HireDoor button; STRONG MATCH | https://hiredoor.in/jobs/software-engineering-intern-172877
 - [ ] 2026-12-04 | Contrails AI | Backend Engineering Intern | Remote India | Internship ₹20-25K/mo | Fit: build production backend services/APIs/fault-tolerant pipelines for video+image+audio multimodal data; apply kalpit@contrails.ai; STRONG MATCH | https://hiredoor.in/jobs/backend-engineering-intern-750d05
@@ -1187,3 +1194,23 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-03 | Inspot IT Agentic AI Intern (LinkedIn 4497119210, new posting) | stipend gate: no stipend mentioned; distinct from tracked Nov 26 ID 4494992326
 2026-12-03 | Maxgen Technologies Python Developer Intern (Ahmedabad) | training-org: Ahmedabad; training provider pattern
 2026-12-03 | Bluebex Software Engineer Intern (Bengaluru) | stack gate: no AI scope in JD
+2026-12-04 | Proofpoint AI Research Intern (Hyderabad) | location gate: Hyderabad on-site only
+2026-12-04 | GE HealthCare Research Intern AI (Bengaluru, LinkedIn 4461088583) | degree gate: PhD required; dedup Nov 28 entry
+2026-12-04 | ThinkNovaa ML Intern (LinkedIn 4497514023) | training-org: ₹10K perf-based; certificate mill pattern
+2026-12-04 | ThinkNovaa AI Intern (LinkedIn 4497396835) | training-org: perf-based; same pattern
+2026-12-04 | ThinkNovaa Data Science Intern (LinkedIn 4497513041) | training-org: perf-based; same pattern
+2026-12-04 | ThinkNovaa Backend Intern (LinkedIn 4497390941) | training-org: perf-based; same pattern
+2026-12-04 | Zetheta Algorithms AI Engineer (LinkedIn 4497390648) | UNPAID: certificate only
+2026-12-04 | Zetheta Back End Developer (LinkedIn 4497399353) | UNPAID: certificate only
+2026-12-04 | JobSPhere ML Engineer (LinkedIn 4497510198) | training-org: perf-based ₹25K; learning-org pattern
+2026-12-04 | Product Manager Accelerator AI Engineer Intern (LinkedIn 4496538996) | UNPAID: certificate only
+2026-12-04 | Sutriva Labs AI-Native Engineering (LinkedIn 4495457769) | location gate: Ahmedabad on-site; dedup Dec 3 entry
+2026-12-04 | Techolution Python AI Intern (LinkedIn 4497306008) | location gate: Hyderabad on-site
+2026-12-04 | Avendus Technology Intern (LinkedIn 4497296077) | location gate: Mumbai BKC on-site
+2026-12-04 | NikahForever SDE Intern (LinkedIn 4497132122) | institution gate: Tier-1 only mandatory + New Delhi; dedup Dec 3 entry
+2026-12-04 | Durapid Technologies AI/ML Intern (LinkedIn 4496622240) | location gate: Jaipur on-site
+2026-12-04 | ZeroForg Computer Vision Intern (LinkedIn 4495943270) | location gate: Gurugram hybrid; stack gate: CV/image focus; dedup Dec 3 entry
+2026-12-04 | Maxgen Technologies Python Intern (multiple LinkedIn IDs) | training-org: Pune-based training provider; dedup Dec 3 entry
+2026-12-04 | MedinEx Workforce Python/Backend Intern | duration gate: 1-month only; staffing company pattern
+2026-12-04 | FuseCake Full Stack Developer Intern | UNPAID: no stipend
+2026-12-04 | Zycus Agentic AI Research Engineer (LinkedIn, Mumbai) | seniority gate: Mid-Senior level; dedup Nov 28 entry
