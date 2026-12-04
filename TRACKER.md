@@ -12,6 +12,19 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-04 | Harmony | ML Engineering Intern | Remote India | Internship ₹50K/mo | Fit: healthcare AI agents for voice/doc/portal portals; build agent evals/memory/context stores/retrieval; Python+LLMs+AI agents; 2025-2028 batch; ⚠️ apply via HireDoor button (account required); STRONGEST MATCH | https://hiredoor.in/jobs/ml-engineering-intern-18262c
+- [ ] 2026-12-04 | Blink22 | Software Engineering Intern | Remote India | Internship ₹80K/mo | Fit: AI API integration (OpenAI/Anthropic)/algorithms/DSA; highest stipend this run; 2026-2027 batch; ⚠️ apply via HireDoor button; STRONG MATCH | https://hiredoor.in/jobs/software-engineering-intern-172877
+- [ ] 2026-12-04 | Contrails AI | Backend Engineering Intern | Remote India | Internship ₹20-25K/mo | Fit: build production backend services/APIs/fault-tolerant pipelines for video+image+audio multimodal data; apply kalpit@contrails.ai; STRONG MATCH | https://hiredoor.in/jobs/backend-engineering-intern-750d05
+- [ ] 2026-12-04 | Contrails AI | SDE Intern PPO | Remote India | Internship ₹20-25K/mo | Fit: full-stack frontend+backend for multimodal data systems; PPO path; apply kalpit@contrails.ai; STRONG MATCH | https://hiredoor.in/jobs/software-development-engineer-intern-sde-intern-ppo-99adc3
+- [ ] 2026-12-03 | i3 Digital Health | Applied AI Intern | Remote India | Internship | Fit: RAG pipelines/LLM evals/self-correcting agents/GenAI systems; 2026-2028 batch; apply careers@i3digitalhealth.com; STRONGEST MATCH | https://hiredoor.in/jobs/applied-ai-intern-532982
+- [ ] 2026-12-03 | Interview Kickstart | SDE Intern (Backend) | Remote India | Internship | Fit: Django/Python/REST APIs/DSA; AI-first mindset; 2027-2029 batch; ⚠️ no stipend disclosed; GOOD MATCH | https://hiredoor.in/jobs/sde-intern-backend--62c376
+- [ ] 2026-12-04 | InSpot IT | Agentic AI Intern (Freshers & College Students) | India Remote | Internship | Fit: AI agents/automation; fresher explicit; new ID 4497119210 distinct from Nov 26 ID 4494992326; SAFE BET | https://in.linkedin.com/jobs/view/agentic-ai-intern-freshers-college-students-at-inspot-it-4497119210
+- [ ] 2026-12-04 | InSpot IT | Artificial Intelligence Intern (Freshers & College Students) | India Remote | Internship | Fit: AI intern; fresher explicit; new ID 4497105708 distinct from Nov 26 Agentic AI entry; SAFE BET | https://in.linkedin.com/jobs/view/artificial-intelligence-intern-freshers-college-students-at-inspot-it-4497105708
+- [ ] 2026-12-03 | Codeatrix | AI/ML Intern (new ID 1796187036) | WFH India | Internship ₹20-27K/mo 2mo | Fit: Python/ML/NLP; 4th Codeatrix posting — new ID distinct from prior 3 in tracker; GOOD MATCH | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-codeatrix1796187036
+- [ ] 2026-12-04 | HackerRank | Software Engineering Intern | Bengaluru on-site | Internship ₹50-60K/mo | Fit: 6-month production code internship from Jan 2027; well-known hiring-tech brand; 2026-2028 batch; STRONG MATCH | https://hiredoor.in/jobs/software-engineering-intern-82e817
+- [ ] 2026-12-04 | WayGround | Software Engineering Intern | Bengaluru on-site | Internship ₹40-60K/mo | Fit: build AI-powered apps/LLMs/AI APIs/AI agents/RAG/Prompt Engineering; 2026-2028 batch; 0-1yr; ⚠️ apply via HireDoor button; STRONG MATCH | https://hiredoor.in/jobs/software-engineering-intern-b40377
+- [ ] 2026-12-04 | Accorian | AI Security Engineering Intern | Bengaluru on-site | Internship ₹40K/mo | Fit: AI/ML+cybersecurity/LLMs/prompt eng/OWASP LLM Top 10; ⚠️ batch listed as 2026 only — verify 2027 eligible before applying; STRETCH | https://hiredoor.in/jobs/ai-security-engineering-intern-515bf2
+---
 - [ ] 2026-12-03 | Reckonsys Tech Labs | Software Engineer Intern – Content & Marketing Solutions | Bengaluru on-site | Internship | Fit: LLM APIs/GenAI Studio/CreateX/React/Next.js/TypeScript/Python; no prior FT exp required; immediate start 6mo; SAFE BET | https://in.linkedin.com/jobs/view/software-engineer-intern-%E2%80%93-content-marketing-solutions-at-reckonsys-tech-labs-4495468369
 - [ ] 2026-12-03 | Weekday (YC W21) | Software Engineer Intern (for client) | Bengaluru (remote) | Internship ₹30-50K/mo | Fit: Backend/Python; AI/ML tools nice-to-have; 2-6mo; actual employer unknown (Weekday is a recruiting platform); SAFE BET / borderline | https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357
 - [ ] 2026-12-03 | ComplyJet | Software Engineer Intern | Remote / Bengaluru | Internship ₹60-90K/mo PPO | Fit: React/TypeScript/Java Spring Boot/PostgreSQL/OpenAI/Anthropic APIs; 6mo from Jan 2027; ⚠️ institution gate: "IIT/NIT/IIIT or top regional engineering college — mandatory"; STRETCH | https://in.linkedin.com/jobs/view/software-engineer-intern-at-complyjet-4495459330
@@ -428,6 +441,24 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-04 | Swiggy AI/ML Intern PPO (HireDoor 583ed0) | closed: listing expired Aug-Sept 2026; skip
+2026-12-04 | Kotak Neo AI Engineering Intern (HireDoor 80877d) | closed: Oct-Nov 2026; Mumbai on-site; batch 2026/2028 only; skip
+2026-12-04 | Abstrabit AI Engineering Intern (HireDoor 4b4cb6) | closed: Sept-Oct 2026; skip
+2026-12-04 | Pragma Edge Trainee AI Engineer (HireDoor b775df) | closed: Sept-Oct 2026; Hyderabad only; skip
+2026-12-04 | Zetheta Algorithms AI Engineer (LinkedIn 4497114475) | UNPAID ₹0; already in REJECTED; skip
+2026-12-04 | Lexsi Labs AI Agent Intern (LinkedIn 4495337462) | location gate: Mumbai on-site; skip
+2026-12-04 | Raptee.HV AI/ML Intern (HireDoor similar) | location gate: Chennai on-site; skip
+2026-12-04 | OakNorth Intern Gen AI | location gate: Gurugram only; skip
+2026-12-04 | Qualcomm 2027 Campus Hire | profile mismatch: C/C++/embedded focus; skip
+2026-12-04 | Techolution Python AI Intern (Hyderabad) | location gate: Hyderabad only; skip
+2026-12-04 | Sutriva Labs AI-Native Engineering | location gate: Ahmedabad; skip
+2026-12-04 | Anaxee Digital Agentic AI Intern | location gate: Indore; skip
+2026-12-04 | ZeroForG Computer Vision (Delhi) | location + profile gate: Delhi + CV/image focus; skip
+2026-12-04 | Callkaro AI Software Engineer (Gurgaon) | location gate: Gurgaon only; skip
+2026-12-04 | Priorise AI/ML Engineer Intern (Jaipur) | location gate: Jaipur; skip
+2026-12-04 | Pledge India Foundation AI Intern (Internshala 1796284379) | unpaid NGO; skip
+2026-12-04 | NayePankh Foundation AI/ML (Internshala 1796284875) | unpaid NGO; skip
+2026-12-04 | Nexifly AI Intern (Internshala 1796290162) | stipend ₹6-20K/mo part-time + 1 month only — quality gate; skip
 2026-12-02 | Sarvam AI AI Engineer Intern (jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/85244113) | NA: "no longer accepting applications"; posted Jul 4 2026; skip
 2026-12-02 | Voice Arena Forward Deployed Engineer Intern (LinkedIn 4494998412, Gurugram) | location gate: Gurugram on-site NCR; not remote/WFH or Bengaluru; skip
 2026-12-02 | Durapid Technologies AI/ML Intern (LinkedIn 4496622240, Jaipur) | location gate: Jaipur on-site; not remote/WFH or Bengaluru; skip
