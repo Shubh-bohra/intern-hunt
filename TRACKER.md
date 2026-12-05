@@ -12,6 +12,16 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-05 | Dodge AI | Forward Deployed Engineering Intern | Bengaluru on-site (Mon-Sat) | Internship ₹1-1.5L/mo | Fit: Python/TypeScript/LLMs/Agentic AI/ERP integrations; highest stipend new intern this run; FDE=Tez Health overlap; posted 1d ago; STRONGEST MATCH | https://hiredoor.in/jobs/forward-deployed-engineer-intern-aa12e4
+- [ ] 2026-12-05 | Qualcomm | Associate Agentic Application Developer | Bengaluru on-site | Full-time 0-2yr (internship/academic work counts) | Fit: Python/LangChain/LangGraph/MCP/RAG/Vector DBs/eval harnesses — TriageForge exact stack; posted 21h ago; STRONGEST MATCH (FT) | https://hiredoor.in/jobs/associate-agentic-application-developer-8855ef
+- [ ] 2026-12-05 | TeamLease RegTech | AI/ML Intern | Remote India | Internship ₹20K/mo 2026-2028 batch | Fit: Python/LangChain/AutoGen/RAG/LLMs; exact multi-agent stack match; apply amol@tlregtech.com; STRONGEST MATCH | https://hiredoor.in/jobs/ai-ml-intern-7b8442
+- [ ] 2026-12-05 | QwikBuild | Forward Deployed Engineer Intern | Bengaluru on-site | Internship 0-1yr 2025-2027 batch | Fit: Agentic AI (AgentQ platform)/Python; FDE customer-facing AI deployment=Tez Health match; STRONG MATCH | https://hiredoor.in/jobs/forward-deployed-engineer-intern-f42611
+- [ ] 2026-12-05 | Mexo Technologies | AI Engineering Intern + PPO | Bengaluru on-site | Internship ₹25K/mo fresher 2026-2027 batch | Fit: Python/TypeScript/JS/SQL/LLMs/AI agents; PPO path; at recency edge (10d, still live); STRONG MATCH | https://hiredoor.in/jobs/ai-engineering-intern-ppo--36209c
+- [ ] 2026-12-05 | Zycus | Computer Vision AI Intern | Bengaluru on-site | Internship ₹30-40K/mo 2026-2028 batch | Fit: Python/PyTorch/CV/DL/Transformers; Zycus procurement unicorn; ⚠️ CV focus stretch vs LLM/agent strength; STRETCH | https://hiredoor.in/jobs/computer-vision-ai-intern-ddeafb
+- [ ] 2026-12-05 | Nablon AI | AI Engineering Intern | Bengaluru on-site | Internship ₹35K/mo 2026-2028 batch | Fit: FDE for Fortune 500 MedTech+Indian conglomerates; Tez Health MedTech AI overlap; apply kingshuk.banerjee@nablon.ai; at recency edge (15d, still live); STRETCH | https://hiredoor.in/jobs/ai-engineering-intern-004de0
+- [ ] 2026-12-05 | AiBridze Technologies | Python + AI/ML Developer | Remote India | Full-time ₹80K-1L/mo 0-1yr | Fit: Python/AI/ML; ⚠️ HireDoor lists 2024-2026 batch but JD doesn't state batch — email careers@aibridze.com to confirm 2027 eligible; STRETCH | https://hiredoor.in/jobs/python-ai-ml-developer-acb694
+- [ ] 2026-12-05 | Deloitte | Analyst, Generative AI Quality Engineering | Hyderabad hybrid ⚠️ | Full-time 1-2yr | Fit: Python/LLMs/RAG/AI Agents/eval frameworks; closes 1 Jan 2027; ⚠️ Hyderabad + 1-2yr min; STRETCH | https://hiredoor.in/jobs/analyst-generative-ai-quality-engineering--6def71
+---
 - [ ] 2026-12-04 | Bidovate | Full Stack Engineering Intern | India Remote | Internship competitive stipend 4-6mo PPO | Fit: FastAPI+Python+React+SQL+AI agents; direct stack match; remote; PPO pathway; STRONGEST MATCH | https://in.linkedin.com/jobs/view/full-stack-engineering-intern-at-bidovate-4495163369
 - [ ] 2026-12-04 | WSP in India | AI Engineer – Advisory | Bengaluru hybrid | Full-time 0–3yr fresher eligible | Fit: Python/LLMs/RAG/Embeddings/REST APIs/Azure/Responsible AI; global MNC; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-advisory-at-wsp-in-india-4493840295
 - [ ] 2026-12-04 | WSP in India | AI Engineer – P&B | Bengaluru hybrid | Full-time 0–3yr fresher eligible | Fit: Python/REST APIs/SQL/AI integrations; global MNC second opening; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-p-b-at-wsp-in-india-4495027784
@@ -1214,3 +1224,11 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-04 | MedinEx Workforce Python/Backend Intern | duration gate: 1-month only; staffing company pattern
 2026-12-04 | FuseCake Full Stack Developer Intern | UNPAID: no stipend
 2026-12-04 | Zycus Agentic AI Research Engineer (LinkedIn, Mumbai) | seniority gate: Mid-Senior level; dedup Nov 28 entry
+2026-12-05 | Identixweb AI Engineer Fresher (HireDoor a80c72) | closed: no longer accepting applications; skip
+2026-12-05 | AccuKnox AI Security Engineer Trainee (HireDoor a43ff4) | batch gate: 2025/2026 only; Shubh is 2027; skip
+2026-12-05 | Techwave AI Engineer (HireDoor ab6248) | batch gate: 2024/2026 only; Shubh is 2027; skip
+2026-12-05 | Irth Solutions AI Engineer (Workable) | experience gate: 3-6yr required; hard gate
+2026-12-05 | Proximity Works AI Engineer (Workable) | experience gate: 7+ years required; hard gate
+2026-12-05 | Interpath Advisory AI Engineer (Workable) | experience gate: 7+ years required; hard gate
+2026-12-05 | GoTyme Bank AI Engineer (Workable) | experience gate: 5+ years required; hard gate
+2026-12-05 | Birg AI Engineer (Workable) | experience gate: 5+ years required; hard gate
