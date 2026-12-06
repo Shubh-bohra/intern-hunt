@@ -12,6 +12,12 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-06 | Akshora AI Labs | GenAI & RAG Intern | Remote India / Noida | Internship ₹8-15K/mo 2mo deadline Dec 23 | Fit: GenAI/RAG/LangChain/Python/FastAPI; deadline Dec 23 2026; apply info@akshoraailabs.com; STRONGEST MATCH | https://akshoraailabs.com/careers/internships/generative-ai-intern
+- [ ] 2026-12-06 | XL Advisors | Data Scientist Freshers | Remote India (PAN India) | Full-time ₹35-60K/mo 2025-2027 | Fit: Python/ML/NLP/GenAI/LLMs/RAG; executive search firm (IIT Kanpur alumni); apply tulsi@xladvisors.co; STRONG MATCH | https://hiredoor.in/jobs/data-scientist-freshers--1e3203
+- [ ] 2026-12-06 | Arborum Labs | ML Engineer | Bengaluru on-site | Full-time ₹12-18 LPA 2024-2027 | Fit: Python/ML/PyTorch/data pipelines/SQL; research-first AI company; STRONG MATCH | https://hiredoor.in/jobs/ml-engineer-c38560
+- [ ] 2026-12-06 | Assurant | 2027 Software Engineering Intern | India Virtual (remote) | Internship 2027 batch | Fit: software engineering; virtual India; Fortune 500 insurance-tech; SAFE BET | https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/XMLNAME-2027-Intern--Software-Engineering-Intern_R-116355
+- [ ] 2026-12-06 | Canibuild | AI-Native Product Engineer | India Remote | Full-time (confirmed open Dec 4 Workable board) | Fit: AI-native product engineering; Australia-based construction-tech startup; ⚠️ JD not retrieved — verify exp req before applying; STRETCH | https://jobs.workable.com/view/qVg1v7DuEkCdjZ5ghnPcE9/ai-native-product-engineer-(remote)-in-india-at-canibuild-au-pty-ltd
+---
 - [ ] 2026-12-05 | LH2 AI Labs | Software Development Engineer Intern | Bengaluru on-site | Internship ₹25K/mo 3mo | Fit: Python/FastAPI/LLM APIs/LangChain/Supabase; direct LLM APIs+FastAPI match to Tez Health; STRONGEST MATCH | https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-lh2-ai-labs-4496120469
 - [ ] 2026-12-05 | CallKaro AI | Software Engineer Intern | Gurgaon on-site | Internship PPO | Fit: Voice AI platform/real-time STT+LLM+TTS/WebSocket/Python; closest match to Tez Health voice AI pipeline; STRONGEST MATCH | https://in.linkedin.com/jobs/view/software-engineer-at-callkaro-ai-4497135865
 - [ ] 2026-12-05 | Stackular | AI/ML Intern – Agentic AI | Hyderabad on-site | Internship ₹35K/mo 6mo PPO | Fit: LangChain/RAG/agentic AI/autonomous agents; solid stipend + PPO; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ai-ml-intern-%E2%80%93-agentic-ai-autonomous-agents-at-stackular-4489585002
@@ -1243,4 +1249,14 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-05 | Proximity Works AI Engineer (Workable) | experience gate: 7+ years required; hard gate
 2026-12-05 | Interpath Advisory AI Engineer (Workable) | experience gate: 7+ years required; hard gate
 2026-12-05 | GoTyme Bank AI Engineer (Workable) | experience gate: 5+ years required; hard gate
+2026-12-06 | CRED Agentic AI Intern (HireDoor) | closed: listing closed Aug 2026; skip
+2026-12-06 | Es Magico Agentic AI Intern | recency gate: 22d ago exceeds 7-day internship gate; batch gate: 2026/2028 only (Shubh is 2027); skip
+2026-12-06 | Confluencr AI & Innovation Trainee Intern (HireDoor fbeb8b) | profile mismatch: marketing/no-code AI role; not AI engineering; skip
+2026-12-06 | Jansoft Global AI-Native Developer Intern (HireDoor 9457dc) | stack gate: JavaScript/React only; not Python/AI engineering; skip
+2026-12-06 | Ambitio AI Engineer Intern (Wellfound 4980139) | institution gate: Tier-1 only (IIT/NIT/IIIT/BITS required); DSCE not eligible; skip
+2026-12-06 | Recro Generative AI Engineer (LinkedIn 4497333017) | dedup: same company+role as CLOSED Nov 25 entry (LinkedIn 4494942640); skip
+2026-12-06 | Raah Techservices AI/ML Engineer 4+ Years (Indeed) | experience gate: 4+ years required; hard gate
+2026-12-06 | Raah Techservices Gen AI Engineer 4+ Years (Indeed) | experience gate: 4+ years required; hard gate
+2026-12-06 | Magnitude Software Sr. AI Engineer (Workday) | seniority gate: "Senior" in title; hard gate
+2026-12-06 | Volga Partners AI Evaluators T2 Manufacturing SME (Workable) | role mismatch: manufacturing SME evaluator; not AI engineering; skip
 2026-12-05 | Birg AI Engineer (Workable) | experience gate: 5+ years required; hard gate
