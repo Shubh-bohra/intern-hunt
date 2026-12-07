@@ -13,6 +13,14 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-07 | HyperQuark Intelligence Labs | AI and ML Intern | Remote India | Internship ₹40-60K/mo 0-1yr deadline Jan 31 | Fit: direct AI/ML; remote; fresh Dec 6 posting; STRONGEST MATCH | https://www.insiderone.in/jobs/ai-and-ml-intern-at-hyperquark-intelligence-labs-remote-db0b96ff-7b40-4f2d-ab11-b3da329edfab
+- [ ] 2026-12-07 | HyperQuark Intelligence Labs | Research Scientist Intern | Remote India | Internship ₹40-60K/mo 0-1yr deadline Jan 31 | Fit: research-track AI/ML; remote; fresh Dec 6 posting; STRONGEST MATCH | https://www.insiderone.in/jobs/research-scientist-intern-at-hyperquark-intelligence-labs-remote-8ad6f623-f86d-4d72-b6dc-571d746379c8
+- [ ] 2026-12-07 | HyperQuark Intelligence Labs | Machine Learning Engineer Intern | Remote India | Internship ₹40-60K/mo 0-1yr deadline Jan 31 | Fit: ML Engineer; remote; posted ~Dec 1; STRONGEST MATCH | https://www.insiderone.in/jobs/machine-learning-engineer-intern-at-hyperquark-intelligence-labs-remote-e7da97cd-4f5e-414b-80ef-efb64360133f
+- [ ] 2026-12-07 | TISH Labs | Fraud Detection ML Intern | Remote India | Internship ₹40-60K/mo 0-1yr deadline Jan 31 | Fit: applied ML/anomaly detection; Python/ML; remote; STRONG MATCH | https://www.insiderone.in/jobs/fraud-detection-ml-intern-at-tish-labs-remote-c0df4b09-1a8b-48a3-a87e-22eb1ef69419
+- [ ] 2026-12-07 | HyperQuark Intelligence Labs | Data Science and ML Intern | Remote India | Internship ₹35-50K/mo 0-1yr deadline Jan 31 | Fit: DS+ML; remote; fresh Dec 6 posting; STRONG MATCH | https://www.insiderone.in/jobs/data-science-and-ml-intern-at-hyperquark-intelligence-labs-remote-f4539860-ba97-4502-a3c8-85e72fd434ce
+- [ ] 2026-12-07 | DataPro Consult | Machine Learning Engineer Intern | Remote India | Internship stipend not disclosed 0-1yr 2026-2028 batch; email apply achyut@dataproconsult.com | Fit: ML Engineer intern; remote; 2027 batch eligible; STRONG MATCH | https://hiredoor.in/jobs/machine-learning-engineer-intern-dddbcf
+- [ ] 2026-12-07 | Innovation Hacks | AI Engineer | Remote India | Full-time ₹6-8L/yr exp not stated deadline Dec 19 ⚠️ apply soon | Fit: AI Engineer FT; remote; competitive CTC; STRONG MATCH | https://www.insiderone.in/jobs/ai-engineer-at-innovation-hacks-remote-3d48c201-d850-4f29-89bf-af3d5c0c30bf
+---
 - [ X] 2026-12-06 | IBM | Research / Software Innovation Lab Intern 2027 (AI & Data / AI Research tracks) | Bengaluru + Gurgaon hybrid | Internship May-Aug 2027 ₹25-50K/mo (unverified) | Fit: Python/LangChain/LLMs/agentic AI/GenAI/PyTorch — TriageForge multi-agent + FloatChat RAG direct match; apply IBM Careers Job ID 137471; STRONGEST MATCH | https://in.linkedin.com/jobs/view/ibm-research-research-software-intern-at-ibm-4480635433
 - [X ] 2026-12-06 | Agentropic | AI Forward Deployed Engineer Intern | Gurugram on-site | Internship stipend not stated | Fit: builds AI systems for enterprises (3hr→5min simulations); FDE role = Tez Health client deployment match; apply video+careers@agentropic.ai; STRONG MATCH | https://in.linkedin.com/jobs/view/ai-forward-deployed-engineer-intern-at-agentropic-4497782572
 - [ X] 2026-12-06 | Peakflo (YC W22) | ML Engineer Intern (Paid, Remote India) | India Remote | Internship ₹40-50K/mo ⚠️8d old | Fit: Python/ML/NLP/Prompt Engineering; YC-backed B2B SaaS; remote India; at recency edge — verify open; STRONG MATCH | https://www.ycombinator.com/companies/peakflo/jobs/I4Ehwpd-machine-learning-ml-engineer-intern-paid-india-remote
@@ -483,6 +491,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-07 | Canda ads Agentic AI Intern (HireDoor 50c9f7) | closed: Nov 12, 2026; skip
+2026-12-07 | Enterpret ML Intern (HireDoor 8ddea1) | closed: Dec 3, 2026; skip
+2026-12-07 | Irth Solutions Data Scientist / ML Gen AI Engineer (Workable) | experience gate: requires 3–6 years; skip
+2026-12-07 | Softobiz AI Engineering Intern (Keka 133755) | closed: job posting no longer available; skip
+2026-12-07 | Jansoft Global AI-Native Developer Intern (HireDoor 9457dc) | profile mismatch: JavaScript/React developer role; AI component = use Cursor/Copilot only; skip
+2026-12-07 | Oxyzen AI Product Internship (insiderone) | profile mismatch: part-time AI evaluator 10–15hr/wk UX/assessment focus not engineering; skip
 2026-12-04 | Swiggy AI/ML Intern PPO (HireDoor 583ed0) | closed: listing expired Aug-Sept 2026; skip
 2026-12-04 | Kotak Neo AI Engineering Intern (HireDoor 80877d) | closed: Oct-Nov 2026; Mumbai on-site; batch 2026/2028 only; skip
 2026-12-04 | Abstrabit AI Engineering Intern (HireDoor 4b4cb6) | closed: Sept-Oct 2026; skip
