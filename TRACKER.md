@@ -13,6 +13,8 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-08 | EkamApps | AI Engineer Intern | India Remote | WFH ₹10-15K/mo 4+ months | Fit: FastAPI+voice AI production agent builder; direct match for Tez Health FastAPI backend and voice chatbot | https://in.linkedin.com/jobs/view/ai-engineer-intern-at-ekamapps-4498620840
+- [ ] 2026-12-08 | Q2 | Machine Learning Engineer Intern | Bengaluru on-site | On-site closes 2027-01-07 | Fit: RAG/LLMs/LangChain/LangGraph/evals maps directly to TriageForge eval harness and FloatChat hybrid RAG pipeline | https://in.linkedin.com/jobs/view/machine-learning-engineer-intern-at-q2-4499857276
 - [ x] 2026-12-08 | Mango Analytics | AI Engineer - Backend | Noida on-site | Full-time ₹40-60K/mo 2025-2027 batch ⚠️ certified AI course required; email Garima.Jha@mangoanalytics.ai | Fit: exact Python/FastAPI/LLMs/RAG/AI Agents stack; Anthropic/Gemini APIs live from Tez Health | https://hiredoor.in/jobs/ai-engineer-backend-e05e58
 - [ X] 2026-12-08 | Impact Analytics | QA Intern (Agent Studio, GenAI) | Bengaluru on-site | Internship 0-1yr stipend undisclosed; apply via Keka (HireDoor button) | Fit: QA for autonomous AI agents/guardrails — TriageForge eval harness + guardrail layer knowledge directly applicable | https://hiredoor.in/jobs/qa-intern-agent-studio-genai--04939b
 - [ NI] 2026-12-08 | Carousell Group | Data Scientist Intern | Bengaluru on-site | Internship 6mo Fresher stipend undisclosed; SmartRecruiters board (HireDoor button) | Fit: ML/data science fundamentals (Scikit-learn/Pandas/NumPy/embeddings); Singapore SE Asia tech | https://hiredoor.in/jobs/data-scientist-intern-8b711a
@@ -1312,3 +1314,8 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-08 | Go ML AI Engineer (LinkedIn 4498225326) | experience gate: 3+ years required; hard gate
 2026-12-08 | WirelessCar Experienced Backend Engineer (LinkedIn 4498601020) | seniority gate: Experienced in title; experience gate: 5-8 years; hard gate
 2026-12-08 | LinkedIn postings SkillZenLoop/Perhaps/SparkyMinis/Medinex/FutureInterns/NexolvAI (7 URLs) | unreadable: LinkedIn blocked Firecrawl scraping; full description unverified; dropped per Hard Gate rule 1
+2026-12-08 | EarniN Gen AI Contractor (LinkedIn 4499410234, Bengaluru) | wrong job type: contractor role, not intern or fresher entry-level; skip
+2026-12-08 | Uniphore Full Stack AI Engineer Intern (LinkedIn 4499856810, Bengaluru) | unreadable: LinkedIn job page returned HTTP 500 on two fetch attempts; hard gate rule 1 drop
+2026-12-08 | EkamApps AI QA Intern (LinkedIn 4498639195, Remote India) | title gate: QA role, not AI engineer/ML/Python developer target; skip
+2026-12-08 | Uniphore AI Engineer Intern RAG & LLMs (myinternships.in 6a571c529539009eb638eca3) | recency gate: datePosted 2026-07-15, 5 months old — far outside 7-day intern freshness gate; skip
+2026-12-08 | Eka.care AI Intern (Keka 146684) | closed: job posting confirmed "no longer available" on direct fetch; skip
