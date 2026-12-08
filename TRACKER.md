@@ -13,6 +13,11 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-08 | Mango Analytics | AI Engineer - Backend | Noida on-site | Full-time ₹40-60K/mo 2025-2027 batch ⚠️ certified AI course required; email Garima.Jha@mangoanalytics.ai | Fit: exact Python/FastAPI/LLMs/RAG/AI Agents stack; Anthropic/Gemini APIs live from Tez Health | https://hiredoor.in/jobs/ai-engineer-backend-e05e58
+- [ ] 2026-12-08 | Impact Analytics | QA Intern (Agent Studio, GenAI) | Bengaluru on-site | Internship 0-1yr stipend undisclosed; apply via Keka (HireDoor button) | Fit: QA for autonomous AI agents/guardrails — TriageForge eval harness + guardrail layer knowledge directly applicable | https://hiredoor.in/jobs/qa-intern-agent-studio-genai--04939b
+- [ ] 2026-12-08 | Carousell Group | Data Scientist Intern | Bengaluru on-site | Internship 6mo Fresher stipend undisclosed; SmartRecruiters board (HireDoor button) | Fit: ML/data science fundamentals (Scikit-learn/Pandas/NumPy/embeddings); Singapore SE Asia tech | https://hiredoor.in/jobs/data-scientist-intern-8b711a
+- [ ] 2026-12-08 | Contrails AI | Data Engineering Intern | India Remote | Internship ₹30K/mo 0-1yr 2026-2028 batch; email kalpit@contrails.ai | Fit: Python/data pipelines/ML infrastructure maps to FloatChat ingestion; remote; 2027 batch eligible | https://hiredoor.in/jobs/data-engineering-intern-8ba274
+---
 - [ ] 2026-12-07 | Zetheta Algorithms | AI Engineer Intern | India Remote | Internship stipend not disclosed; freshers/UG/PG eligible; LLM-powered apps/RAG/ChromaDB/AI agents/FastAPI/guardrails/eval; LinkedIn 5th best startup 2026 | Fit: exact mirror of FloatChat (hybrid RAG/ChromaDB/FastAPI) and TriageForge (multi-agent tool-calling/guardrails/eval); remote fresher FinTech startup | https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-zetheta-algorithms-private-limited-4498070541
 - [ ] 2026-12-07 | Inspot IT | Generative AI Intern | India Remote | Internship freshers; GenAI/LLMs/AI-powered applications | Fit: GenAI/LLM focus; freshers; remote; apply concurrently with agentic AI role | https://in.linkedin.com/jobs/view/generative-ai-intern-freshers-at-inspot-it-4497788006
 - [ ] 2026-12-07 | Flam | AI R&D Intern | Bengaluru WFO | Internship 6mo; AI-native company backed by investors; building Flicks interactive format | Fit: AI-native company R&D role; 6mo; real project ownership; Bengaluru | https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-flam-4496402752
@@ -1289,3 +1294,21 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-07 | Zetheta Algorithms Software Engineer Intern (LinkedIn 4498080170) | unreadable: full description not retrieved from scraper; dedup same company same run; skip
 2026-12-07 | Inspot IT Agentic AI Intern (LinkedIn 4497119210) | dedup: already in rejected Dec 3 for stipend gate; re-listed in pt II jobs file for Shubh to decide; skip adding to tracker again
 2026-12-07 | Proofpoint AI Research Intern (LinkedIn 4498222478 Hyderabad) | dedup: already rejected Dec 4 for location gate; re-listed in pt II jobs file for Shubh to decide; skip adding to tracker again
+2026-12-08 | JoVE AI Engineer Remote India (Workable 4jThfZH4oT37kustphTk6D) | experience gate: 3+ years required; hard gate
+2026-12-08 | Raah Techservices AI/ML Engineer 4+ Years (Indeed jk=c10d1902c5c08af8) | experience gate: 4+ years required; hard gate
+2026-12-08 | Tech Next Applied AI/Agentic Solutions Engineer (Indeed jk=d8515d98fe9d132d) | experience gate: 10+ years required; hard gate
+2026-12-08 | Achutha Senior AI Engineer Generative & Agentic AI (Indeed jk=56e43bb52ee3a3ef) | seniority gate: Senior in title; experience gate: 8+ years; hard gate
+2026-12-08 | Netguru AI Engineer (Workable 2Cam6pGSJ2fijDGpHRXb8w) | location gate: EU only + 3-4 years required; not India-eligible
+2026-12-08 | Space Inch AI Engineer EU (Workable uBtpoGR1o9FBbd3iNmVLBE) | location gate: B2B EU applicants only; not India-eligible
+2026-12-08 | Salvo Software Lead AI Engineer (Workable czN9KgCwFjZk8zHTtnDLrd) | seniority gate: Lead in title; experience gate: 6+ years; hard gate
+2026-12-08 | CrowdStrike AI Systems Engineer (Workday R31086) | location gate: US Remote only; not India-eligible
+2026-12-08 | Weekday AI Lead Backend Engineer (Workable acddRaB7Au58ccV3kDkdRp) | seniority gate: Lead in title; experience gate: 8+ years; hard gate
+2026-12-08 | Weekday Backend Software Engineer (Workable fUqXi4avYN2WUMksYSNeHn) | experience gate: 3-5 years required; hard gate
+2026-12-08 | Intetics Senior Python Backend AI/LLM (Workable 7hpudLcJkZRpZYuQyixXet) | seniority gate: Senior in title; experience gate: 4+ years; hard gate
+2026-12-08 | Indeed WhatsApp-only AI Engineer (jk=f8825a943bf5d7fd) | scam: WhatsApp-only recruit; drop
+2026-12-08 | CAKE.com AI Workflow Automation Engineer (Indeed jk=8be9c87928ea1ef1) | location gate: Balkans & Philippines only; not India-eligible
+2026-12-08 | Mercor AI/ML Engineer contract (careers-page.com 8X93RXX3) | experience gate: 2+ years professional ML experience; minimum is 2; hard gate
+2026-12-08 | YMinds.AI AI/ML Engineer senior (LinkedIn 4498874862) | experience gate: 7+ years required; hard gate
+2026-12-08 | Go ML AI Engineer (LinkedIn 4498225326) | experience gate: 3+ years required; hard gate
+2026-12-08 | WirelessCar Experienced Backend Engineer (LinkedIn 4498601020) | seniority gate: Experienced in title; experience gate: 5-8 years; hard gate
+2026-12-08 | LinkedIn postings SkillZenLoop/Perhaps/SparkyMinis/Medinex/FutureInterns/NexolvAI (7 URLs) | unreadable: LinkedIn blocked Firecrawl scraping; full description unverified; dropped per Hard Gate rule 1
