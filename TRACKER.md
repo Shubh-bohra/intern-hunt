@@ -13,6 +13,12 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-09 | Dhamma Labs | AI Engineer Internship | WFH India | Internship ₹25K/mo 2mo ⚠️ CLOSES 2026-12-10 (apply today!) | Fit: speech AI/STT/speaker diarization/Indian languages — direct mirror of Tez Health voice chatbot (5 langs, WebSocket STT, server-side VAD, Sarvam AI) | https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880
+- [ ] 2026-12-09 | Nexaora | AI/ML Internship | WFH India | Internship ₹25K-30K/mo 3mo closes 2027-01-03 | Fit: Python/ML/Deep Learning/GenAI core stack; competitive WFH stipend; ⚠️ low hire ratio on Internshala | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-nexaora1796389855
+- [ ] 2026-12-09 | LucentraCode | AI Engineer Intern | Remote worldwide (India eligible) | Internship ₹15K-35K/mo competition-based | Fit: Python/ML/GenAI/RAG/LLM agents/MCP — matches TriageForge multi-agent and FloatChat RAG pipeline | https://wellfound.com/jobs/4995200-ai-engineer-intern
+- [ ] 2026-12-09 | paygent | AI/LLM Engineer Intern | Remote India | Internship unpaid no exp required | Fit: LangChain/RAG/MCP/AI agents — exact TriageForge and FloatChat stack; apply if comfortable with unpaid remote | https://wellfound.com/jobs/4436943-ai-llm-engineer-intern
+- [ ] 2026-12-09 | Aight | Backend Engineering Intern | Gurugram on-site | Internship ₹25K-50K/mo 6mo | Fit: FastAPI/LiteLLM/RAG backend + voice AI bonus; maps to Tez Health FastAPI+FloatChat RAG; ⚠️ Gurugram relocation | https://wellfound.com/jobs/4452779-backend-engineering-intern
+---
 - [x ] 2026-12-08 | EkamApps | AI Engineer Intern | India Remote | WFH ₹10-15K/mo 4+ months | Fit: FastAPI+voice AI production agent builder; direct match for Tez Health FastAPI backend and voice chatbot | https://in.linkedin.com/jobs/view/ai-engineer-intern-at-ekamapps-4498620840
 - [x ] 2026-12-08 | Q2 | Machine Learning Engineer Intern | Bengaluru on-site | On-site closes 2027-01-07 | Fit: RAG/LLMs/LangChain/LangGraph/evals maps directly to TriageForge eval harness and FloatChat hybrid RAG pipeline | https://in.linkedin.com/jobs/view/machine-learning-engineer-intern-at-q2-4499857276
 - [ x] 2026-12-08 | Mango Analytics | AI Engineer - Backend | Noida on-site | Full-time ₹40-60K/mo 2025-2027 batch ⚠️ certified AI course required; email Garima.Jha@mangoanalytics.ai | Fit: exact Python/FastAPI/LLMs/RAG/AI Agents stack; Anthropic/Gemini APIs live from Tez Health | https://hiredoor.in/jobs/ai-engineer-backend-e05e58
@@ -1319,3 +1325,13 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-08 | EkamApps AI QA Intern (LinkedIn 4498639195, Remote India) | title gate: QA role, not AI engineer/ML/Python developer target; skip
 2026-12-08 | Uniphore AI Engineer Intern RAG & LLMs (myinternships.in 6a571c529539009eb638eca3) | recency gate: datePosted 2026-07-15, 5 months old — far outside 7-day intern freshness gate; skip
 2026-12-08 | Eka.care AI Intern (Keka 146684) | closed: job posting confirmed "no longer available" on direct fetch; skip
+2026-12-09 | atomicAds.ai AI/ML Internship (Unstop 1838271) | closed: deadline was Dec 5; listing expired
+2026-12-09 | Honeywell Technologies AI Intern (Unstop 1836268) | closed: confirmed closed on live scrape
+2026-12-09 | Foundrings LLP GenAI Engineer (LinkedIn) | experience gate: 3–6 years required
+2026-12-09 | Recro Junior Generative AI Engineer (LinkedIn) | experience gate: 1–3 years minimum
+2026-12-09 | Habyt AI Engineer (Internshala) | experience gate: 3–5 years required, Mid-Level
+2026-12-09 | Kake Senior AI/LLM Engineer | title gate: Senior in title
+2026-12-09 | Codefeast ML Engineer (LinkedIn) | wrong type: contract role, not intern/entry-level FTE
+2026-12-09 | YO HR Consultancy ML Engineer (LinkedIn) | wrong type: contract role
+2026-12-09 | Pronative AI Associate (Internshala) | mislabeled: actual IT admin role (Microsoft 365/Intune/Entra ID); not AI engineering
+2026-12-09 | Naukri LangChain results (multiple listings) | experience gate: 2–13 years required across all results
