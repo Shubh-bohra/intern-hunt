@@ -13,6 +13,9 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-09 | Elip AI (YC W25) | Software Engineer Intern (6mo PPO) | Gurugram preferred / Remote India | Internship ₹75K/mo 6mo PPO 2026-2030 batch | Fit: LLM agents + semantic search over structured job data maps directly to TriageForge multi-agent + FloatChat RAG pipeline | https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity
+- [ ] 2026-12-09 | Quantum Strides LLC | GenAI Engineer Intern (Part-time, Remote) | Remote India | Internship stipend not stated ⚠️ posted ~20d ago but live on company ATS | Fit: RAG pipelines/LLM apps/voice agents/Playwright maps to Tez Health+TriageForge+FloatChat | https://www.careers-page.com/quantum-strides-llc/job/63R659WW
+- [ ] 2026-12-09 | CLO Virtual Fashion | Software Development Engineer – Intern | Bengaluru on-site | Internship 12mo stipend TBC ⚠️ CGPA 8.0+ required ⚠️ apply channel TBC | Fit: AI-native integration frameworks + LLM API + tool-calling = TriageForge agent-as-tool design | https://in.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-intern-at-clo-virtual-fashion-4499329798
 - [X ] 2026-12-09 | Dhamma Labs | AI Engineer Internship | WFH India | Internship ₹25K/mo 2mo ⚠️ CLOSES 2026-12-10 (apply today!) | Fit: speech AI/STT/speaker diarization/Indian languages — direct mirror of Tez Health voice chatbot (5 langs, WebSocket STT, server-side VAD, Sarvam AI) | https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880
 - [ X] 2026-12-09 | Nexaora | AI/ML Internship | WFH India | Internship ₹25K-30K/mo 3mo closes 2027-01-03 | Fit: Python/ML/Deep Learning/GenAI core stack; competitive WFH stipend; ⚠️ low hire ratio on Internshala | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-nexaora1796389855
 - [X] 2026-12-09 | LucentraCode | AI Engineer Intern | Remote worldwide (India eligible) | Internship ₹15K-35K/mo competition-based | Fit: Python/ML/GenAI/RAG/LLM agents/MCP — matches TriageForge multi-agent and FloatChat RAG pipeline | https://wellfound.com/jobs/4995200-ai-engineer-intern
@@ -509,6 +512,23 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-09 | TalentConnect Machine Learning Engineer (LinkedIn 4500260949) | certificate mill: performance-based stipend only; skip
+2026-12-09 | Zetheta Algorithms AI Engineer (LinkedIn 4499327317, Dec-9 posting) | UNPAID: certificate-only, no stipend; skip
+2026-12-09 | ThinkNovaa AI Intern (LinkedIn 4499348302) | certificate mill: performance-based ₹10K; skip
+2026-12-09 | ThinkNovaa ML Intern (LinkedIn 4499339650) | certificate mill: performance-based ₹10K; skip
+2026-12-09 | Jobs4PanIndia AI Intern (LinkedIn 4499315784) | certificate mill: performance-based ₹10K; skip
+2026-12-09 | JobSPhere Machine Learning Engineer (LinkedIn 4499335818) | certificate mill: performance-based ₹25K; skip
+2026-12-09 | MediNex Workforce AI Intern (LinkedIn 4499002887) | staffing agency; skip
+2026-12-09 | MediNex Workforce ML Intern (LinkedIn 4499005912) | staffing agency; skip
+2026-12-09 | Maxgen Technologies ML/AI Intern (LinkedIn 4500089570, Ahmedabad/Rajkot) | location gate: not remote/Blr; skip
+2026-12-09 | Maxgen Technologies ML Ahmedabad (LinkedIn 4499204472) | location gate: Ahmedabad on-site; skip
+2026-12-09 | Weskill Machine Learning Intern (LinkedIn 4497948803, Jharkhand) | location gate + training platform; skip
+2026-12-09 | Mente Consultancies ML Intern (LinkedIn 4499314540, New Delhi) | location gate: New Delhi on-site; skip
+2026-12-09 | ROVA AI Engineering Intern (LinkedIn 4499327681, Gurugram) | location gate: Gurugram only, not remote; skip
+2026-12-09 | Smart Data Solutions Intern AI Engineer (LinkedIn 4498434078, Chennai) | location gate: Sholinganallur Chennai on-site; skip
+2026-12-09 | Sparks To Ideas Free AI/ML Internship (LinkedIn 4497136050, Porbandar) | unpaid + location gate; skip
+2026-12-09 | Alchemyst AI Full Stack AI Engineer Intern (Wellfound 4126022) | recency gate: first indexed Oct 25 2026, >7 days; skip
+2026-12-09 | Blackcoffer AI Engineer (LinkedIn 4497721705) | unreadable: LinkedIn blocked in cloud session; skip
 2026-12-07 | Canda ads Agentic AI Intern (HireDoor 50c9f7) | closed: Nov 12, 2026; skip
 2026-12-07 | Enterpret ML Intern (HireDoor 8ddea1) | closed: Dec 3, 2026; skip
 2026-12-07 | Irth Solutions Data Scientist / ML Gen AI Engineer (Workable) | experience gate: requires 3–6 years; skip
