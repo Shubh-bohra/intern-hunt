@@ -515,6 +515,14 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ---
 - [ NA] 2026-10-25 | Blackcoffer | AI Engineer | India Remote / Hybrid | Full-time (6-mo probation → permanent); ₹10–12K/mo probation; LangChain/LLM APIs/RAG/FastAPI/Python/PostgreSQL; direct stack match; STRONG MATCH | https://jobfound.org/job/blackcoffer-is-hiring-for-ai-engineer-india-india-25-october-2026
 ---
+- [ ] 2026-12-10 | Delphi Consulting | Generative AI Intern | Remote India | Internship ₹20K/mo fresher 2026-2028 batch | Fit: exact LangChain+RAG+agents stack from TriageForge multi-agent + FloatChat ChromaDB pipeline | https://hiredoor.in/jobs/generative-ai-intern-6ef4a3
+- [ ] 2026-12-10 | Interstell.AI | Forward Deployed Engineer Intern | Remote India | Internship ₹25K/mo fresher 2026-2028 batch | Fit: AI voice agents = Tez Health voice chatbot (83% latency cut + Sarvam AI); backend APIs/PostgreSQL = FloatChat FastAPI | https://hiredoor.in/jobs/forward-deployed-engineer-intern-668c1e
+- [ ] 2026-11-28 | Lexsi Labs | AI Agent Engineer Intern | Remote Mumbai Metropolitan | Internship unpaid closes Dec 27 | Fit: agentic systems over enterprise workflows = TriageForge multi-agent + custom eval harness (0%→50%+ routing accuracy) | https://easyapply.jobs/r/QGXtFFQ27GIBdQ45UD0V?ref=interndoor
+- [ ] 2026-12-10 | Scaler | AI Automation Intern | Bengaluru on-site | Internship stipend TBD | Fit: LLM APIs + AI tools; all projects well above "built something with AI" bar | https://www.linkedin.com/jobs/view/4498380867/
+- [ ] 2026-12-07 | Baker Tilly US | AI Engineer Intern (Applied AI Platforms) | Bengaluru East on-site | Internship Big4-adjacent currently-enrolled students | Fit: Claude/ChatGPT familiarity; Python+SQL across all projects; strong brand for resume | https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/IND-KA-Bangalore---Cherry-Hills/Baker-Tilly-One---TDIO-Intern---Applied-AI-Platforms_JR109260
+- [ ] 2026-12-10 | ROVA AI | AI Engineering Intern (+PPO) | Gurugram on-site | Internship ₹30K/mo fresher 2026-2028 batch STRETCH (relocation) | Fit: AI agents + RAG workflows + LLMs; PPO path; Gurugram relocation required | https://hiredoor.in/jobs/ai-engineering-intern-ppo--b0f65d
+- [ ] 2026-12-10 | Tense AI | AI Developer Intern | Remote India | Internship ₹25K/mo fresher 2026-2028 batch STRETCH (verify company) | Fit: Python/LLMs/AI agents broadly align; ⚠️ verify company web presence before applying | https://hiredoor.in/jobs/ai-developer-intern-5292c2
+- [ ] 2026-12-09 | Ericsson | LLM Dataset Engineer | Chennai on-site | Full-time entry-level MNC STRETCH (relocation) | Fit: Python+LLMs+eval harness from TriageForge; dataset curation mindset from FloatChat 122K+ pipeline | https://jobs.ericsson.com/careers/job/563121777731522?domain=ericsson.com
 
 ## Rejected by filters (routine only, do not edit)
 
@@ -1195,3 +1203,15 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-09 | YO HR Consultancy ML Engineer (LinkedIn) | wrong type: contract role
 2026-12-09 | Pronative AI Associate (Internshala) | mislabeled: actual IT admin role (Microsoft 365/Intune/Entra ID); not AI engineering
 2026-12-09 | Naukri LangChain results (multiple listings) | experience gate: 2–13 years required across all results
+2026-12-10 | TechNET AI Engineer | experience gate: 5+ years required; hard gate
+2026-12-10 | YMinds.AI GenAI Engineer (hiredoor search result) | experience gate: 3–6 years required; hard gate
+2026-12-10 | HPE AI Research Intern | experience gate: PhD intern required; hard gate
+2026-12-10 | Lexsi Labs AI Research Internship (Nov 13 listing) | recency gate: posted Nov 13, >7 days for internships; skip
+2026-12-10 | OakNorth AI Intern (Nov 18) | recency gate: posted Nov 18, >7 days for internships; skip
+2026-12-10 | Aftershoot ML Intern (Nov 16) | recency gate: posted Nov 16, >7 days for internships; skip
+2026-12-10 | Codemonk ML Intern (Nov 20) | recency gate: posted Nov 20, >7 days for internships; skip
+2026-12-10 | Johnson Controls Graduate Engineer Trainee (Nov 25) | recency gate: posted Nov 25, >7 days for internships; skip
+2026-12-10 | Amazon Data Scientist I Intern (Nov 24) | recency gate: >7 days for internships; likely PhD-level; skip
+2026-12-10 | Microsoft Applied Sciences Intern (Nov 23) | recency gate: >7 days for internships; likely research-level; skip
+2026-12-10 | Google Research PhD Intern | experience gate: PhD required; hard gate
+2026-12-10 | Discover AI Engineer Intern (Oct 8) | recency gate: posted Oct 8, far outside 7-day intern freshness gate; skip
