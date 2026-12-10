@@ -13,6 +13,13 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-10 | NeoStats Analytics | AI Engineer Intern | Bengaluru on-site | Internship ₹30-40K/mo 2025-2027 batch CLOSES 2026-12-14 (selection challenge) | Fit: Python/SQL/ML/NumPy/Pandas/Scikit-learn + GenAI/LLM familiarity; exact stack from core resume | https://hiredoor.in/jobs/ai-engineer-intern-6968ef
+- [ ] 2026-12-10 | Vivusoft Technologies | AI Engineer Intern | Bengaluru (Hebbal) on-site | Internship ₹25K/mo 2026-2027 batch fresher | Fit: LangChain/LangGraph/RAG/Embeddings/REST APIs = TriageForge multi-agent + FloatChat hybrid RAG | https://hiredoor.in/jobs/ai-engineer-intern-3980af
+- [ ] 2026-12-10 | AccioJob (YC W19) | Junior AI Engineer (Internship ₹1L/mo + FT ₹10-25LPA) | India | Internship or Full-time 0-2yr CLOSES 2026-12-11 23:59 IST | Fit: Python/LLM APIs/RAG/agents; contest Round 1 Dec 12-13; TriageForge+FloatChat ideal for solo-build round | https://www.ycombinator.com/companies/acciojob/jobs/OMBahfy-junior-ai-engineer
+- [ ] 2026-12-10 | QuasysAI | AI/ML Engineer Intern | WFH India | Internship ₹10-15K/mo 6mo apply by Jan 3 2027 | Fit: LLM+agent dev + Voice AI + memory/context mgmt = Tez Health voice chatbot + TriageForge multi-agent | https://internshala.com/internship/detail/work-from-home-ai-ml-engineer-internship-at-quasysai1796388602
+- [ ] 2026-12-10 | GoAified | Artificial Intelligence Intern | WFH India | Internship ₹10-20K/mo 6mo job offer ₹10LPA; 14d old but still active | Fit: LangGraph/Google ADK/Claude agent building + LangChain/PostgreSQL/REST API = TriageForge+FloatChat | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-goaified1795060569
+- [ ] 2026-12-10 | Stealth Wealth-Tech Startup | Growth Engineer Intern (AI-Native) | Bengaluru on-site | Internship ₹30K/mo 3-6mo final-year students 2027 batch hackathons valued | Fit: AI-native + AI Agents + GenAI focus; low-barrier safe bet for 2027 batch | https://hiredoor.in/jobs/growth-engineer-intern-ai-native--5a32e3
+---
 - [ ] 2026-12-09 | Elip AI (YC W25) | Software Engineer Intern (6mo PPO) | Gurugram preferred / Remote India | Internship ₹75K/mo 6mo PPO 2026-2030 batch | Fit: LLM agents + semantic search over structured job data maps directly to TriageForge multi-agent + FloatChat RAG pipeline | https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity
 - [ ] 2026-12-09 | Quantum Strides LLC | GenAI Engineer Intern (Part-time, Remote) | Remote India | Internship stipend not stated ⚠️ posted ~20d ago but live on company ATS | Fit: RAG pipelines/LLM apps/voice agents/Playwright maps to Tez Health+TriageForge+FloatChat | https://www.careers-page.com/quantum-strides-llc/job/63R659WW
 - [ ] 2026-12-09 | CLO Virtual Fashion | Software Development Engineer – Intern | Bengaluru on-site | Internship 12mo stipend TBC ⚠️ CGPA 8.0+ required ⚠️ apply channel TBC | Fit: AI-native integration frameworks + LLM API + tool-calling = TriageForge agent-as-tool design | https://in.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-intern-at-clo-virtual-fashion-4499329798
@@ -512,6 +519,16 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-10 | AccioJob Senior AI Engineer (YC W19) | title gate: "Senior" in title; skip
+2026-12-10 | SigNoz Staff Backend Engineer (Wellfound) | title gate: "Staff" in title; skip
+2026-12-10 | SigNoz Sr Backend Engineer AI (Wellfound) | title gate: "Sr" in title; skip
+2026-12-10 | LiteLLM Forward Deployed Engineer India | recency gate: 4 months old for FT role; skip
+2026-12-10 | Archiot Digital AI Intern PPO (Internshala) | wrong domain: Civil/Structural/Mechanical engineering focus; skip
+2026-12-10 | TVS Next Data & AI Intern (Chennai) | location gate: Chennai only; skip
+2026-12-10 | AllySense Technologies Agentic Systems (Navi Mumbai) | location gate: Navi Mumbai only; skip
+2026-12-10 | Codeatrix AI/ML Intern (Internshala 1796713709) | dedup: same company+title applied 2026-10-30; skip
+2026-12-10 | Uniphore Full Stack AI Engineer Intern | dedup: existing 2026-11-25 TRACKER entry; skip
+2026-12-10 | Multiple Internshala unpaid NGO listings (batch) | stipend gate: unpaid NGO; skip
 2026-12-09 | TalentConnect Machine Learning Engineer (LinkedIn 4500260949) | certificate mill: performance-based stipend only; skip
 2026-12-09 | Zetheta Algorithms AI Engineer (LinkedIn 4499327317, Dec-9 posting) | UNPAID: certificate-only, no stipend; skip
 2026-12-09 | ThinkNovaa AI Intern (LinkedIn 4499348302) | certificate mill: performance-based ₹10K; skip
@@ -795,183 +812,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-14 | Rippling Software Engineer I (FullStack) | experience gate: 1+ years required
 2026-11-14 | https://hiredoor.in/jobs/ai-ml-intern-ppo--f92e54 | ML Engineer Intern @ Peakflo (HireDoor f92e54) — experience gate: 0.5–2 years required
 2026-11-14 | IBM Research Software Intern (Gurgaon) | location gate: Gurgaon on-site (separate from IBM SIL Bengaluru; different role)
-2026-11-07 | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-codeatrix1793717530 | AI Intern @ Codeatrix (new repost, ID 1793717530) — training/learning-org pattern: "technology-focused learning organisation helping students build practical, industry-relevant skills"; 1000+ applicants; prior Oct 30 listing (1793284129) already applied
-2026-11-07 | https://internshala.com/internship/detail/work-from-home-ai-agent-development-internship-at-tzuroni-ltd1793904343 | AI Agent Development Intern @ TZURONI LTD. (Kefar Sava, Israel) — stipend gate: ₹5K–7K/mo only; part-time; working hours 9:30 am–1:30 am IST required; crypto/trading niche
-2026-11-07 | AI/ML Intern, Document Intelligence @ unknown (Sholinganallur, Nov 1, LinkedIn Apify run offset 24) | location gate: Chennai area on-site; same as Smart Data Solutions already rejected 2026-11-02
-2026-11-07 | Artificial Intelligence Intern @ unknown company (Chennai, Nov 2, LinkedIn Apify run offset 26) | location gate: Chennai on-site; not remote/WFH or Bengaluru; no URL available from Apify
-2026-11-07 | ML AI Intern @ unknown company (Gurugram, Nov 3, LinkedIn Apify run offset 27) | location gate: Gurugram on-site; not remote/WFH or Bengaluru; no URL available from Apify
-2026-11-07 | AI Engineer Intern - Gen AI and Data @ unknown company (Hyderabad, Nov 2, LinkedIn Apify run offset 28) | location gate: Hyderabad on-site; not remote/WFH or Bengaluru; no URL available from Apify
-2026-11-01 | Quantum Strides LLC GenAI Engineer Intern (Himalayas, India Remote) | recency gate: posted Oct 10, 2026 — 22 days old; exceeds 7-day internship recency gate
-2026-11-01 | LawVriksh GenAI Intern (Wellfound, India Remote) | recency gate: listing shows "Reposted: 1 month ago"; far exceeds 7-day internship recency gate
-2026-11-01 | Mango Giraffe Labs AI Filmmaking Intern (Internshala, WFH) | profile mismatch: creative/film production role (Adobe Premiere, DaVinci Resolve, Blender 3D, storytelling); not software/AI engineering
-2026-11-01 | Sales Brigade Revenue Automation Engineer Intern (Internshala, WFH) | profile mismatch: marketing automation/CRM/WhatsApp campaigns; not AI/ML engineering
-2026-11-01 | InAmigos Foundation AI & Machine Learning Intern (Internshala, WFH) | unpaid; 2-week "explore AI fundamentals" program; not a real engineering role
-2026-11-01 | Arivula Technologies Foundational Internship (LinkedIn, Chennai) | location gate: Chennai on-site; not remote/WFH or Bengaluru
-2026-11-01 | AnvayuOne AI-Native Full Stack Developer Intern (LinkedIn, Hyderabad) | location gate: Hyderabad on-site; not remote/WFH or Bengaluru
-2026-11-01 | Soulstarr AI Founding AI Engineer Intern (Internshala, WFH) | recency gate: posted Sep 26, 2026 — 35 days old; exceeds 7-day internship recency gate
-2026-11-01 | Agile Vortex AI Engineer Intern (Internshala, WFH) | recency gate: posted Oct 6, 2026 — 26 days old; exceeds 7-day internship recency gate
-2026-11-01 | Stratnova Technologies Data Science & AI/ML Intern (Internshala, WFH) | recency gate: posted Oct 8, 2026 — 23 days old; exceeds 7-day internship recency gate
-2026-11-01 | KnowledgeCatch AI & Technology Intern part-time (Internshala, WFH) | recency gate: posted Oct 22, 2026 — 9.5 days old; exceeds 7-day internship recency gate
-2026-11-01 | Synergy Labs AI Research Intern (Internshala, Gurgaon) | location gate: Gurgaon on-site; not remote/WFH or Bengaluru
-2026-11-01 | Assetcues Solutions AI Intern (Internshala, Pune) | location gate: Pune on-site; not remote/WFH or Bengaluru
-2026-11-01 | https://www.linkedin.com/jobs/view/4482952066 | Site Reliability Engineer II @ Trimble Inc. — Chennai on-site; location gate
-2026-11-01 | https://www.linkedin.com/jobs/view/4465206509 | Associate Software Engineer (Full Stack & Applied AI) @ Kamineni Hospitals — Hyderabad on-site; location gate
-2026-11-01 | Trimble Inc. Site Reliability Engineer P1 (LinkedIn Chennai) | Chennai on-site; location gate
-2026-11-01 | https://www.linkedin.com/jobs/view/4475244316 | Data Scientist I @ Mastercard — Pune on-site; location gate
-2026-11-01 | Smart Data Solutions AI/ML Intern (LinkedIn, India Remote) | location gate: Chennai on-site only; not remote/WFH or Bengaluru
-2026-11-01 | Krunalkumar Shah AI/ML Trainee (LinkedIn, India Remote) | stipend gate: unpaid; no compensation stated
-2026-11-01 | DNV Data Science Intern (LinkedIn, Pune) | location gate: Pune on-site; not remote/WFH or Bengaluru
-2026-11-01 | Vortenza Systems Data Science Intern (LinkedIn, India Remote) | training-company pattern: IT training firm; no verifiable product
-2026-11-01 | Venture Launcher AI/ML Intern (LinkedIn, India Remote) | stipend gate: unpaid; performance-based only
-2026-11-01 | Polestar Analytics AI Engineer (LinkedIn, Bengaluru) | experience gate: 3–8 years required; hard gate
-2026-11-01 | Eli Lilly AI Developer (LinkedIn, India) | experience gate: 6–8 years required; hard gate
-2026-11-01 | Michael Page ML Engineer (LinkedIn, Bengaluru) | experience gate: 1.5–4 years required; hard gate
-2026-11-01 | KPMG India GenAI Engineer 6-10 yrs (LinkedIn, India) | experience gate: 6–10 years required; hard gate
-2026-11-01 | KPMG India GenAI Engineer 3-6 yrs (LinkedIn, India) | experience gate: 3–6 years required; hard gate
-2026-11-01 | Quest Global GenAI Engineer (LinkedIn, India) | experience gate: 5+ years required; hard gate
-2026-11-01 | MSD Sr. Specialist Data Scientist (LinkedIn, Bengaluru) | title gate: Senior + experience gate: 5 years required
-2026-11-01 | NTT DATA AI Advisor (LinkedIn, India) | title gate: Advisor-level title; experience gate
-2026-11-01 | UST ML Engineer I (LinkedIn, Bengaluru) | experience gate: 3–5 years required; hard gate
-2026-11-01 | Pfizer Intern (LinkedIn, Chennai) | location gate: Chennai on-site; not remote/WFH or Bengaluru
-2026-11-02 | Eightgen AI ML Intern (Internshala, WFH) | live check fail: careers page shows "Applications paused — not accepting applications at this time"
-2026-11-02 | HackerRank AI/ML Engineering Intern (+PPO) (HireDoor, Bengaluru) | full description unavailable — HireDoor Premium paywall; hard gate: must read full description
-2026-11-02 | HackerRank AI Researcher Intern (careers page, Bangalore on-site) | degree gate: M.S./Ph.D. required; experience gate: 2–3 years deep learning research; not an undergrad intern role
-2026-11-02 | Orangewood Labs Vision Engineer Intern (YC Work at a Startup, Noida on-site) | recency gate: posted 11 months ago; stale
-2026-11-02 | Innoknowvex AI Intern (Internshala, WFH) | training-company/edtech pattern; not a product engineering role
-2026-11-02 | https://in.linkedin.com/jobs/view/generative-ai-engineer-intern-at-margadeshaka-4485455380 | Generative AI Engineer Intern @ Margadeshaka — location gate: Chandigarh on-site; not remote/WFH or Bengaluru
-2026-11-02 | https://in.linkedin.com/jobs/view/ai-ml-intern-document-intelligence-at-smart-data-solutions-4485416052 | AI/ML Intern Document Intelligence @ Smart Data Solutions — location gate: Sholinganallur Tamil Nadu on-site; not remote/WFH or Bengaluru
-2026-11-02 | https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-optisol-business-solutions-4485452742 | AI Intern @ OptiSol Business Solutions — location gate: Chennai on-site; not remote/WFH or Bengaluru
-2026-11-02 | https://in.linkedin.com/jobs/view/ai-automation-intern-at-hextgen-ai-4484321727 | AI Automation Intern @ HextGen AI — location gate: Hyderabad on-site; not remote/WFH or Bengaluru
-2026-11-02 | https://in.linkedin.com/jobs/view/ai-and-ml-intern-at-vrt-management-group-llc-4483936920 | AI and ML Intern @ VRT Management Group — location gate: Hyderabad on-site; not remote/WFH or Bengaluru
-2026-11-02 | https://in.linkedin.com/jobs/view/backend-developer-python-%E2%80%93-genai-llm-applications-at-jobgether-4484517133 | Backend Developer (Python) – GenAI & LLM @ Jobgether — aggregator listing; undisclosed partner company; actual employer unverifiable; hard gate
-2026-11-02 | https://in.linkedin.com/jobs/view/ai-engineer-at-oati-4458501392 | AI Engineer @ OATI — location gate: Mohali Punjab on-site; not remote/WFH or Bengaluru
-2026-11-02 | https://in.linkedin.com/jobs/view/computer-vision-engineer-at-recrew-ai-4486130400 | Computer Vision Engineer @ Recrew AI — profile mismatch: astronomical image processing / ADCS for satellites; not LLM/AI engineering or backend
-2026-11-02 | https://in.linkedin.com/jobs/view/ai-research-engineer-mumbai-at-uplers-4484486493 | AI Research Engineer @ Uplers/Novyte Materials — location gate: Mumbai on-site; experience gate: 1+ year required; hard gate
-2026-11-02 | https://in.linkedin.com/jobs/view/ai-engineer-at-cornerstone-ondemand-4476356155 | AI Engineer @ Cornerstone OnDemand — experience gate: 1–2 years required (Java mandatory); location: Pune/Hyderabad hybrid; hard gate
-2026-11-02 | https://in.linkedin.com/jobs/view/associate-engineer-ai-services-at-ntt-data-inc-4474851008 | Associate Engineer AI Services @ NTT DATA — location gate: Chennai on-site; previously rejected Nov 1
-2026-11-03 | https://www.wayfair.com/careers/job/software-engineer-intern/2-20829 | SW Eng Intern (AI-First & GenAI Focus) @ Wayfair — recency gate: original posting Oct 25 (9 days old); exceeds 7-day internship gate
-2026-11-03 | https://cutshort.io/job/AI-ML-Bengaluru-Bangalore-Gemba-Concepts-cgSD0yeR | AI & ML Engineer @ Gemba Concepts — experience gate: 2–3 yrs required; posting Oct 15 (19d old); double fail
-2026-11-03 | Binance Web3 Accelerator Program | Recency gate: posted Oct 14 (20d old); exceeds internship recency gate
-2026-11-03 | https://wellfound.com/jobs/4872307-founding-ai-engineer | Founding AI Engineer @ Daxani Technologies — remote gate: "hires remotely in Gujarat" only; not India-wide or Bengaluru
-2026-11-03 | https://internshala.com/internship/detail/1793619475 | ML Intern @ OpalCode (new listing 1793619475) — live check fail: 404 not found
-2026-11-03 | https://cutshort.io/job/AI-Intern-Hyderabad-Zirodigital-yIllqX5j | AI Intern @ Zirodigital — location gate: Hyderabad on-site; not remote/WFH or Bengaluru
-2026-11-03 | https://in.linkedin.com/jobs/view/4423237-senior-executive-at-exl-4446731398 | "Senior Executive" (Data Scientist GenAI 0-2yr) @ EXL — title gate: "Senior" in LinkedIn title; Noida
-2026-11-03 | https://in.linkedin.com/jobs/view/eng-artificial-intelligence-at-kla-4427334560 | Eng, Artificial Intelligence @ KLA — location gate: Chennai on-site; not remote/WFH or Bengaluru
-2026-11-03 | https://in.linkedin.com/jobs/view/ai-developer-1-at-cencora-4478296443 | AI Developer 1 @ Cencora — location gate: Pune; recency gate: posted Oct 19 (15 days old); exceeds 14-day FT gate
-2026-11-03 | https://in.linkedin.com/jobs/view/ai-engineer-developer-at-ametek-4481275295 | AI Engineer/Developer @ AMETEK — recency gate: posted Oct 19 (15 days old); exceeds 14-day FT gate
-2026-11-03 | https://in.linkedin.com/jobs/view/ai-engineer-innovation-lab-at-egov-foundation-4477501637 | AI Engineer Innovation Lab @ eGov Foundation — recency gate: posted Oct 12 (22 days old); exceeds 14-day FT gate
-2026-11-03 | https://in.linkedin.com/jobs/view/ai-developer-at-rhaenise-talent-4486022824 | AI Developer @ Rhaenise Talent/BusinessNow — location gate: Jaipur on-site; not remote/WFH or Bengaluru
-2026-11-03 | https://careers.microsoft.com/us/en/job/200041777 | Applied Sciences Intern @ Microsoft — full description unreadable: official careers page returns 404; Hard Gate 1
-2026-11-02 | https://hiredoor.in/jobs/ai-enabled-engineering-intern-full-stack--72ff36 | AI-Enabled Engineering Intern (Full Stack) @ GE HealthCare — profile mismatch: Java/Spring Boot/Angular stack; Shubh's stack is Python/AI engineering
-2026-11-03 | https://hiredoor.in/jobs/ai-ml-engineering-intern-ppo--1ece44 | AI/ML Engineering Intern (+PPO) @ HackerRank — profile mismatch: requires PyTorch/JAX + neural network architecture from scratch + research paper reproduction; Shubh is application AI/LLM developer not deep-learning researcher
-2026-11-04 | https://in.linkedin.com/jobs/view/ai-ml-computational-science-associate-at-accenture-in-india-4466367627 | AI/ML Computational Science Associate @ Accenture (re-check 2026-11-04) — LinkedIn scraping blocked on re-check; cannot read full description; Hard Gate 1; removed from open list
-2026-11-04 | https://in.linkedin.com/jobs/view/ai-ml-intern-at-scyverge-4479956651 | AI/ML Intern @ Scyverge — recency gate: posted Oct 19 (16 days old); exceeds 7-day internship recency gate
-2026-11-04 | https://in.linkedin.com/jobs/view/backend-engineer-at-auric-ai-labs-4477588841 | Backend Engineer @ Auric AI — recency gate: posted Oct 12 (23 days old); experience gate: 1+ year required; double fail
-2026-11-04 | https://in.linkedin.com/jobs/view/research-intern-ai-at-ge-healthcare-4461088583 | Research Intern AI @ GE HealthCare — degree gate: PhD pursuing required; recency gate: posted Oct 14 (21 days old)
-2026-11-04 | https://in.linkedin.com/jobs/view/speech-recognition-intern-at-sony-research-india-4478019878 | Speech Recognition Intern @ Sony Research India — degree gate: PhD/Masters pursuing required; recency gate: posted Oct 10 (25 days old)
-2026-11-04 | https://in.linkedin.com/jobs/view/llm-research-intern-at-sony-research-india-4478061801 | LLM Research Intern @ Sony Research India — degree gate: PhD/Masters required; recency gate: posted Oct 10 (25 days old)
-2026-11-04 | https://in.linkedin.com/jobs/view/software-engineer-intern-at-vahan-ai-4484071621 | Software Engineer Intern @ Vahan.ai — recency gate: posted Oct 27 (8 days old); also requires prior internship completed; double fail
-2026-11-04 | https://in.linkedin.com/jobs/view/full-stack-software-engineer-intern-at-selah-digital-4475769875 | Full Stack SWE Intern @ Selah Digital — recency gate: posted Oct 7 (28 days old)
-2026-11-04 | https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357 | Software Engineer Intern @ Weekday (YC W21) — recency gate: posted Oct 19 (16 days old); also aggregator listing for undisclosed client
-2026-11-04 | https://in.linkedin.com/jobs/view/software-engineering-phd-intern-summer-2027-at-google-4462934581 | Software Engineering PhD Intern Summer 2027 @ Google — degree gate: PhD pursuing required
-2026-11-04 | https://in.linkedin.com/jobs/view/founder-s-office-intern-ai-tech-at-waterscience-4481683419 | Founder's Office Intern AI & Tech @ WaterScience — recency gate: posted Oct 23 (12 days old); experience gate: 6 months+ AI experience required
-2026-11-04 | https://in.linkedin.com/jobs/view/python-development-internship-in-bangalore-at-digitap-ai-4479232422 | Python Development Internship @ Digitap.ai — recency gate: posted Oct 14 (21 days old); on-site Bengaluru (acceptable location but too old)
-2026-11-04 | https://in.linkedin.com/jobs/view/ibm-research-research-software-intern-at-ibm-4480635433 | IBM Research/Research Software Intern @ IBM — recency gate: posted Oct 23 (12 days old); exceeds 7-day internship recency gate
-2026-11-04 | https://in.linkedin.com/jobs/view/intern-at-iqvia-4482952475 | Software Engineer Intern (AI) @ IQVIA — recency gate: posted Oct 26 (9 days old); exceeds 7-day internship recency gate
-2026-11-04 | https://in.linkedin.com/jobs/view/ai-engineer-intern-at-discover-dollar-inc-4476231706 | AI Engineer Intern (Agentic AI) @ Discover Dollar Inc — recency gate: posted Oct 9 (26 days old)
-2026-11-04 | https://in.linkedin.com/jobs/view/ai-data-science-apprentice-program-india-at-1clickaudit-4486317738 | AI & Data Science Apprentice Program @ 1clickaudit/Naukr AI — experience gate: track descriptions list 3+ years required; company name mismatch (1clickaudit vs Naukr AI/Microgcc Inc); ambiguous requirements; hard gate
-2026-11-04 | foundit.in listing (blocked) | ML Engineer Intern @ Myntoptics — full description unreadable; foundit.in domain blocked in this cloud session; hard gate: must read full description
-2026-11-04 | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-cornixe | Data Science Intern @ Cornixe — part-time only; recency: Oct 30 (5d old, passes gate) but part-time gate fail
-2026-11-04 | Internshala Nirmaan Aoudhyogik Rasayan via CareerNest | ML Intern @ CareerNest/Nirmaan Aoudhyogik Rasayan — company name mismatch: chemical company (Aoudhyogik Rasayan = industrial chemicals); not an AI/tech company; hard gate
-2026-11-04 | Internshala Hope Behind Tails Foundation | ML/AI Intern @ Hope Behind Tails Foundation — NGO/non-profit; unpaid
-2026-11-04 | Internshala Women First India Foundation | Python/ML Intern @ Women First India Foundation — NGO; unpaid; not a tech employer
-2026-11-04 | Internshala NayePankh Foundation | ML Intern @ NayePankh Foundation — NGO; unpaid
-2026-11-04 | Internshala InAmigos Foundation | ML Intern @ InAmigos Foundation — NGO; unpaid
-2026-11-04 | Internshala Queens Of Change Foundation | ML Intern @ Queens Of Change Foundation — NGO; unpaid
-2026-11-04 | Internshala Basti Ki Pathshala | AI/ML Intern @ Basti Ki Pathshala — NGO/education charity; unpaid
-2026-11-04 | Internshala Simpli Intern | ML Intern @ Simpli Intern — training/bootcamp company (Simpli.com brand); not a product engineering employer; part-time
-2026-11-05 | Coditude AI Engineering Intern (Pune on-site) | AI Engineering Intern @ Coditude — mandatory 4-year bond contractual obligation post-selection; unacceptable terms
-2026-11-05 | VRT Management Group LLC AI/ML Intern (+PPO) (Hyderabad on-site) | AI/ML Intern @ VRT Management Group LLC — profile mismatch: AI tools evaluation and documentation role, not engineering; Hyderabad on-site location gate
-2026-11-05 | Wipro AI Native (Fresher) (Bengaluru hybrid) | AI Native (Fresher) @ Wipro — IT services outsourcing; ₹3.5–4.5 LPA below target; vague role description
-2026-11-05 | Wellfound Magi AI Intern (WFH) | AI Intern @ Magi — recency gate: posted ~1 month ago; exceeds 7-day internship recency gate
-2026-11-05 | Naukri.com AI intern page 1 (batch) | AI Intern listings — stipend gate: all visible listings unpaid (Sparta Systems Intern Bachelors AI, Build Formula, Arham Web Works, Iconicpages, Revrag AI, Gokwik Voice AI-repost unpaid, Ametek, Softlabs, Tilicho)
-2026-11-05 | Himalayas India AI intern page (batch) | AI Intern listings @ Himalayas — all 21 visible listings rejected: either >1 month old, institution-restricted (IIT Delhi / BITS Pilani only), crypto/blockchain domains, or non-AI-engineering roles
-2026-11-05 | DeepIQ AI Engineer Intern | location gate: Hyderabad on-site; not remote/WFH or Bengaluru
-2026-11-05 | TalentXM AI Intern (Remote India) | stipend gate: unpaid
-2026-11-05 | Arivula Technologies Foundational Internship (Chennai) | stipend gate: unpaid + location gate: Chennai on-site
-2026-11-05 | ARKRAY Data Scientist Intern (Pune) | experience gate: 1+ year required; also Pune on-site; double fail
-2026-11-05 | Jobgether Senior AI Engineer (India Remote, via LinkedIn scraper) | title gate: "Senior" in title; experience gate: 4-5 years required; double fail
-2026-11-05 | Jobgether Senior ML Engineer (India Remote, via LinkedIn scraper) | title gate: "Senior" in title; experience gate: 5+ years required; double fail
-2026-11-06 | https://hiredoor.in/jobs/ai-full-stack-intern-d5f14c | AI Full Stack Intern @ DnyanAI Consultancy — full description behind HireDoor premium paywall; hard gate
-2026-11-06 | https://hiredoor.in/jobs/ai-ml-engineer-446de0 | AI/ML Engineer @ Prosperr.io — full description behind HireDoor premium paywall; hard gate
-2026-11-06 | https://hiredoor.in/jobs/gen-ai-engineer-93ee68 | Gen AI Engineer @ CareerXperts — batch gate: eligible batch 2022–2025 only; Shubh is 2027 batch
-2026-11-06 | https://hiredoor.in/jobs/software-engineering-intern-a48361 | Software Engineering Intern @ Visa — full description behind HireDoor premium paywall; hard gate
-2026-11-06 | https://wellfound.com/jobs/4696235-ai-engineer-intern | AI Engineer Intern @ CRUV (Wellfound) — recency gate: posted 1 month ago; exceeds 7-day internship recency gate (HireDoor listing d0363c rejected Oct 29 for same reason)
-2026-11-06 | https://hiredoor.in/jobs/ai-engineer-intern-109bc6 | AI Engineer Intern @ craftAI — live check fail: closed Oct 22, 2026
-2026-11-06 | https://hiredoor.in/jobs/generative-ai-intern-113b76 | Generative AI Intern @ 8peaks — live check fail: closed Oct 22, 2026
-2026-11-06 | https://hiredoor.in/jobs/ai-forward-deployed-engineer-intern-aea22b | AI Forward Deployed Engineer Intern @ Fundamento — live check fail: closed Oct 23, 2026; also Delhi on-site
-2026-11-06 | https://hiredoor.in/jobs/ai-engineer-intern-1b8fa3 | AI Engineer Intern @ Revrag AI — recency gate: posted Oct 15 (22 days ago); exceeds 7-day internship recency gate
-2026-11-06 | https://hiredoor.in/jobs/forward-deployed-engineer-fde--66fed7 | Forward Deployed Engineer @ Oodles Technologies — location gate: Gurugram on-site
-2026-11-06 | https://hiredoor.in/jobs/infrastructure-engineering-intern-c87ce5 | Infrastructure Engineering Intern @ Real Time Data Services — location gate: Gurugram on-site
-2026-11-06 | https://hiredoor.in/jobs/junior-ai-ml-engineer-3c376c | Junior AI/ML Engineer @ Unistring Tech Solutions — location gate: Hyderabad on-site
-2026-11-06 | Internshala AI WFH batch (NGOs) | Multiple unpaid AI/ML intern roles — stipend gate: unpaid (Basti Ki Pathshala, Queens of Change, Hope Behind Tails, Pledge India, Women First India, InAmigos, NayePankh)
-2026-11-06 | Internshala Generation Virtual AI & Automation Intern (Mumbai) | location gate: Mumbai on-site
-2026-11-06 | https://wellfound.com/jobs/3347585-3-ml-intern | ML Intern @ Entrupy — recency gate: reposted 2 months ago
-2026-11-06 | https://wellfound.com/jobs/3783438-ai-engineer-intern | AI Engineer Intern @ orqum.ai — recency gate: reposted 6 months ago
-2026-11-06 | https://in.linkedin.com/jobs/view/devops-cloud-engineering-intern-mlops-ai-ml-exposure-at-vegah-4487287744 | DevOps/Cloud Engineering Intern (MLOps) @ VEGAH — location gate: Telangana on-site; also requires USA CST business hours
-2026-11-06 | https://in.linkedin.com/jobs/view/intern-software-development-at-tammina-infotech-pvt-ltd-4485014304 | Intern – Software Development @ Tammina Infotech — location gate: Visakhapatnam on-site; generic SW intern
-2026-11-06 | https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-jobs4panindia-4486966640 | Artificial Intelligence Intern @ Jobs4PanIndia — training-company pattern; ₹10K performance-only stipend
-2026-11-06 | https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4486955861 | Back End Developer Intern @ Jobs4PanIndia — training-company pattern; ₹10K performance-only stipend
-2026-11-06 | https://in.linkedin.com/jobs/view/full-stack-engineer-at-zetheta-algorithms-private-limited-4486973084 | Full Stack Engineer @ Zetheta Algorithms — unpaid internship
-2026-11-06 | https://in.linkedin.com/jobs/view/ml-ai-intern-at-josh-talks-4486089402 | ML/AI Intern @ Josh Talks — location gate: Gurgaon on-site
-2026-11-06 | https://in.linkedin.com/jobs/view/ai-engineer-intern-autonomous-driving-at-kedge-systems-private-limited-4486952564 | AI Engineer Intern (Autonomous Driving) @ Kedge Systems — location gate: Chennai on-site
-2026-11-06 | https://in.linkedin.com/jobs/view/python-developer-entry-level-fresher-internship-python-flask-postgresql-at-medi-nex-workforce-4486976956 | Python Developer Entry Level @ Medi Nex Workforce — not AI/ML engineering (Flask + recruiting automation)
-2026-11-06 | https://in.linkedin.com/jobs/view/technical-services-intern-at-kaleris-4477923299 | Technical Services Intern @ Kaleris — location gate: Chennai on-site
-2026-11-06 | https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-4486965575 | Backend Developer Intern @ ThinkNovaa — training-company pattern; ₹10K performance-only stipend
-2026-11-06 | https://in.linkedin.com/jobs/view/artificial-intelligence-ai-internship-in-mumbai-at-taxosmart-4487578287 | AI Internship @ TAXOSMART — location gate: Mumbai on-site
-2026-11-06 | https://in.linkedin.com/jobs/view/python-developer-intern-at-skillzen-loop-4485856117 | Python Developer Intern @ Skillzen Loop — training-company pattern; generic Python execution tasks
-2026-11-06 | https://in.linkedin.com/jobs/view/backend-intern-at-zeroforg-4486574678 | Backend Intern @ ZeroForg — location gate: Gurgaon hybrid 3 days/week
-2026-11-06 | https://in.linkedin.com/jobs/view/python-ai-intern-at-techolution-4486936462 | Python AI Intern @ Techolution — location gate: Hyderabad on-site
-2026-11-07 | https://in.linkedin.com/jobs/view/associate-developer-agentic-ai-at-jaggaer-4486941234 | Associate Developer Agentic AI @ JAGGAER — location gate: Hyderabad on-site; closed June 2026 recruitment drive (positions filled)
-2026-11-07 | YTT Global Technology Intern (LinkedIn, Hyderabad) | Technology Intern @ YTT Global — location gate: Hyderabad on-site; recency gate: posted May 18 (too old, far exceeds gate)
-2026-11-08 | Target Engineer – Backend w/ Gen AI (LinkedIn, company unknown) | experience gate: 2–4 years required
-2026-11-08 | DiligenceVault – Software Engineer Backend Intern (LinkedIn) | batch gate: batch 2026 only; Shubh is 2027 batch
-2026-11-08 | Meril – ML/AI Research Intern (HireDoor) | batch gate: eligible batch 2026 and 2028; 2027 not listed
-2026-11-08 | DnyanAI – Full Stack Intern (HireDoor) | hard gate: full description behind HireDoor premium paywall; unreadable
-2026-11-08 | https://wellfound.com/jobs/4797056-ai-engineering-intern-agentic-systems-rapid-prototyping | AI Engineering Intern @ red6.ai (Wellfound) — recency gate: posted 1 month ago; exceeds 7-day internship recency gate
-2026-11-08 | https://wellfound.com/jobs/4696235-ai-engineer-intern | AI Engineer Intern @ CRUV (Wellfound) — recency gate: posted 1 month ago; exceeds 7-day internship recency gate
-2026-11-08 | https://himalayas.app/companies/snezzi/jobs/ai-visibility-engineer-intern | AI Visibility Engineer Intern @ Snezzi (Himalayas) — recency gate: posted Oct 13 (26 days ago); also SEO/marketing focus, not core AI engineering
-2026-11-08 | LinkedIn batch 2 all-caps titled listings (run 2 dataset GPT8ivRshbmkFEHdp) | training-company pattern: all-caps titles match Vortenza/Jobs4PanIndia type; no company names in Apify output to confirm individually
-2026-11-08 | Various LinkedIn (Chennai/Hyderabad/Gurugram) run 2 | location gate: not Remote/WFH or Bengaluru
-2026-11-08 | Vietnamese AI Evaluator + Dutch AI Evaluator (LinkedIn, Remote India) | annotation/evaluation role, not AI engineering
-2026-11-08 | Sony Research India (LinkedIn) | experience/qualification gate: PhD-level requirement
-2026-11-08 | GE Healthcare (LinkedIn) | experience/qualification gate: PhD-level requirement
-2026-11-08 | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-codeatrix1794124750 | AI Intern @ Codeatrix (ID 1794124750) — training/learning-org pattern; same company as Oct 30 and Nov 7 rejected entries; 3rd repost
-2026-11-08 | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-codeatrix1794124815 | AI/ML Intern @ Codeatrix (ID 1794124815) — same training-org pattern; different listing ID but same company
-2026-11-08 | https://internshala.com/internship/detail/1793619475 | ML Intern @ OpalCode (1793619475) — same as Nov 3 rejection (404 not found); resurfaced
-2026-11-08 | https://internshala.com/internship/detail/work-from-home-ai-internship-at-kartavya-technology-pvt-ltd1793858031 | AI Intern @ Kartavya Technology (1793858031) — stipend gate: ₹5K–6K/mo + part-time; stipend too low
-2026-11-08 | Pledge India Foundation ML/AI Intern (Internshala, WFH) | stipend gate: unpaid NGO; multiple listings
-2026-11-08 | Basti Ki Pathshala Foundation AI Intern (Internshala, ID 1793964189) | stipend gate: unpaid NGO
-2026-11-08 | Hope Behind Tails Foundation AI/ML Intern (Internshala, WFH) | stipend gate: unpaid NGO
-2026-11-08 | Queens Of Change Foundation AI Intern (Internshala, WFH) | stipend gate: unpaid NGO
-2026-11-08 | InAmigos Foundation AI Intern (Internshala, WFH) | stipend gate: unpaid NGO; same as Nov 1 and Oct 30 rejected entries
-2026-11-08 | NayePankh Foundation ML/Python Intern (Internshala, WFH) | stipend gate: unpaid NGO
-2026-11-08 | Women First India Foundation ML/AI Intern (Internshala, WFH) | stipend gate: unpaid NGO
-2026-11-08 | She Can Foundation Python Intern (Internshala, WFH) | stipend gate: unpaid NGO
-2026-11-08 | https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evolvra1793855538 | ML Intern @ Evolvra (1793855538) — dedup gate: same company+title as applied entries Oct 29, Oct 31, Nov 2; 3rd/4th repost
-2026-11-08 | https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-kidsneuron1794112455 | ML Intern @ Kidsneuron (1794112455) — dedup gate: same company+title as OPEN entries Nov 4 (1793770925) and Nov 7 (1793950791); 3rd repost
-2026-11-08 | https://ekacare.keka.com/careers/jobdetails/146684 | AI Engineer Intern @ Eka Care — CLOSED: Keka page shows "The Job posting is not available anymore"
-2026-11-08 | Luxoft Junior AI Engineer (LinkedIn) | experience gate: conflicting signals; one source says 3–5 years required; cannot confirm 0–1 year eligibility
-2026-11-08 | https://in.linkedin.com/jobs/view/4488778021 | Data Science Intern @ Dexter's Tech — training-org pattern; performance-based stipend up to ₹15K; traditional DS focus not AI engineering
-2026-11-08 | https://in.linkedin.com/jobs/view/4488768709 | ML Intern (new repost) @ Dexter's Tech — same training-org pattern as Nov 7 tracked entry; 2nd rejection
-2026-11-09 | Vortenza AI/ML Intern (LinkedIn) | training-org pattern: "FOR COLLEGE STUDENTS ONLY" performance-based stipend boilerplate
-2026-11-09 | Devryxa AI/ML Intern (LinkedIn) | training-org pattern: same boilerplate as Vortenza, no verifiable product
-2026-11-09 | Talent to Job AI Intern (LinkedIn) | training/placement agency, not a product company
-2026-11-09 | Jobs4PanIndia various AI roles (LinkedIn) | aggregator listings, not direct employer; rejected en masse
-2026-11-09 | ThinkNovaa AI Developer Intern (LinkedIn) | training-org pattern: performance-based stipend, college-student template
-2026-11-09 | Smart Data Solutions AI/ML Intern (HireDoor, Nov 5 listing) | location gate: Chennai on-site — not Remote/WFH or Bengaluru
-2026-11-09 | Matrice AI AI/ML Intern PPO (HireDoor, Nov 3 repost) | dedup gate: same company+title as prior Oct listing already tracked
-2026-11-09 | SkillZen Loop AI/ML Intern (LinkedIn scraper result) | dedup gate: same as Oct 26 Semesteria listing already applied/rejected; same company LinkedIn repost
 2026-11-10 | Target India Engineer Backend with Gen AI | experience gate: 2–4 years required
 2026-11-10 | Sgic Cloud Technologies AI Engineer Fresher / OpenAI Training Program | training-org pattern: recruiter-school; not a real hire
 2026-11-10 | AVYAM LABS AI/ML Intern (Wellfound #4829680) | recency gate: posted 3 weeks ago (~Oct 20); exceeds 7-day internship gate
