@@ -544,6 +544,11 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-11 | Infer AI Applied AI Engineer (YC W23, Bengaluru FT) | experience gate: "3+ years experience required"; skip
+2026-12-11 | Crosslynx US LLC AI/ML Engineer (remote India FT) | experience gate: "2+ years experience" explicitly stated; skip
+2026-12-11 | Terranox AI Fall Intern AI/ML Engineering (YC W26, San Francisco) | geography gate: San Francisco in-person only, not India-eligible; skip
+2026-12-11 | Terra API AI Engineer (YC W21, London UK FT) | recency gate: posted 2023, 3+ years old; wrong region; skip
+2026-12-11 | ProcWing AI Product Intern PPO (Bengaluru remote) | role gate: Product Management, not engineering; skip
 2026-12-11 | SAS Technical Intern AI & Industrial Analytics | discipline gate: requires Electronics/Instrumentation/Mechatronics, not CS; skip
 2026-12-11 | Devxyn RAG & LLM Engineer Intern | geography gate: Pakistan-based (geo.region=PK); India eligibility unconfirmed; skip
 2026-12-11 | Eightgen.ai AI Engineer Intern | live check: "Applications paused — not accepting any more applications"; skip
