@@ -13,6 +13,9 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-11 | Openbenchmarks | Founding Engineer (AI + Backend) | Remote India | FT ₹4M-4.5M/yr + 0.5-0.8% equity new grads ok YC F24 | Fit: eval harness in TriageForge (0%→50%+ routing accuracy) is direct match for LLM-as-judge + benchmark work; Python + ML + remote India | https://www.ycombinator.com/companies/openbenchmarks/jobs/ZCHAmPD-founding-engineer-ai-backend-remote-india
+- [ ] 2026-12-11 | Onified.ai | Software Developer Backend Intern | Gurugram on-site | Internship ₹30K/mo 2026-2028 batch fresher | Fit: Python + FastAPI + PostgreSQL = FloatChat backend direct; Java/Spring Boot also on resume; direct email info@onified.ai | https://hiredoor.in/jobs/software-developer-intern-backend--623dc7
+- [ ] 2026-12-11 | TVS Next | Data & AI Intern | Chennai on-site | Internship ₹25K/mo 2025-2027 batch fresher | Fit: STRETCH — GenAI/LLMs/RAG/AI Agents present but heavy data engineering (ETL/warehouse); TVS Group subsidiary | https://hiredoor.in/jobs/data-ai-intern-fde502
 - [ ] 2026-12-11 | Interstell.AI | Forward Deployed Engineer Intern | Remote India | Internship ₹25K/mo 2026-2028 batch fresher | Fit: AI voice agents + LLM evaluation + Claude Code listed; Tez Health direct match | https://hiredoor.in/jobs/forward-deployed-engineer-intern-668c1e
 - [ ] 2026-12-11 | Delphi Consulting | Generative AI Intern | Remote India | Internship ₹20K/mo 2026/2027/2028 batch fresher | Fit: RAG + AI agents + vector DBs + LangChain = FloatChat + TriageForge direct stack | https://hiredoor.in/jobs/generative-ai-intern-6ef4a3
 - [ ] 2026-12-11 | Uniphore | Full Stack AI Engineer Intern | Bengaluru on-site | Internship ₹30K/mo 2025-2027 batch fresher | Fit: Python + LLMs + RAG + AI Agents + MCP = FloatChat + TriageForge; enterprise voice AI company; prior NA listing was Nov 25 | https://hiredoor.in/jobs/full-stack-ai-engineer-intern-2697b6
@@ -561,6 +564,8 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-11 | AVYAM LABS AI/ML Intern (Wellfound) | stipend gate: unpaid internship; skip
 2026-12-11 | Dobbe AI AI Engineer Intern Full-Stack + Agentic AI (Wellfound) | recency gate: reposted 2 months ago (>7-day intern limit); skip
 2026-12-11 | InAmigos Foundation AI & Machine Learning (Internshala) | stipend gate: unpaid; skip
+2026-12-11 | Zarna AI Software Engineering Intern (YC) | geography gate: US citizen/visa ONLY — India candidates not eligible; skip
+2026-12-11 | Cervana AI AI Engineer | experience gate: "at least 1 year" hands-on AI experience required; skip
 2026-12-11 | VRT Management Group AI/ML Intern (Hyderabad) | low-quality listing: vague description ("learn and experiment"), employer profile verification pending; skip
 2026-12-10 | AccioJob Senior AI Engineer (YC W19) | title gate: "Senior" in title; skip
 2026-12-10 | SigNoz Staff Backend Engineer (Wellfound) | title gate: "Staff" in title; skip
