@@ -13,6 +13,14 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-12 | Lexsi Labs | AI Agent Engineer Intern | Mumbai (remote-friendly) | Internship | Fit: TriageForge multi-agent + eval harness = enterprise AI agents + eval frameworks direct match | https://in.linkedin.com/jobs/view/ai-agent-engineer-intern-at-lexsi-labs-4499329798
+- [ ] 2026-12-12 | Lexsi Labs | AI Research Intern | Mumbai (remote-friendly) | Internship STRETCH | Fit: RL/ML interpretability/alignment; Python/transformers present; 6mo + possible FTE | https://weekday.works/wkdyah8i1l
+- [ ] 2026-12-12 | Techolution | AI Python Full Stack Intern | Remote India | Internship | Fit: FloatChat hybrid RAG + FastAPI backend + LLM integrations = Inc 500 AI acceleration partner | https://in.linkedin.com/jobs/view/ai-python-full-stack-intern-at-techolution-4499329798
+- [ ] 2026-12-12 | NeuriX Learn | Full-Stack AI Engineering Intern | India (likely Remote) | Internship | Fit: Voice AI + WebSocket + FastAPI + AI agents + LangChain = Tez Health + TriageForge direct stack | https://in.linkedin.com/jobs/view/full-stack-ai-engineering-intern-at-neurix-learn-4499329798
+- [ ] 2026-12-12 | Revrag AI | AI Engineer Intern | Bengaluru on-site | Internship 6mo PPO | Fit: Voice AI systems + eval pipelines = Tez Health voice chatbot + TriageForge eval harness exact match | https://www.naukri.com/job-listings-ai-engineer-intern-revrag-ai-bengaluru-0-to-1-years-271026502608
+- [ ] 2026-12-12 | Revrag AI | Forward Deployed Engineer Intern | Bengaluru on-site | Internship 6mo PPO | Fit: Build AI agents from scratch = TriageForge Orchestrator + tool delegation; Tez Health production deployment | https://revrag.ai/careers/forward-deployed-engineer-intern
+- [ ] 2026-12-12 | SYplat Labs | AI & Cloud Engineering Intern | India (location unconfirmed) | Internship STRETCH | Fit: AI agents + RAG + MCP = TriageForge custom MCP server + FloatChat ChromaDB RAG; Azure is a gap | https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-4499329798
+- [ ] 2026-12-12 | Impacto Digifin Technologies | AI Intern (LLMs & Voice AI) | Bengaluru on-site (Brookfield) | Internship 6mo ₹15K/mo | Fit: LLMs + Voice AI = Tez Health multilingual voice chatbot (Gemini 2.0 Flash + Sarvam AI TTS) direct match | https://www.foundit.in/job/ai-intern-llms-and-voice-ai-6-months-onsite-impacto-digifin-technologies-bengaluru-bangalore-61173622
 - [ ] 2026-12-12 | OpalCode | Artificial Intelligence (AI) Intern | WFH India | Internship ₹15-20K+₹3-5K/mo 2mo freshers OK | Fit: Python/GenAI/ML = TriageForge+FloatChat AI stack; WFH today; closes Jan 10 2027 | https://internshala.com/internship/detail/work-from-home-ai-internship-at-opalcode1796998982
 - [ ] 2026-12-12 | Codeatrix | AI/ML Internship | WFH India | Internship ₹20-27K/mo 2mo freshers OK | Fit: Python/ML/NLP/AI = FloatChat NLP pipeline + TriageForge routing; highest intern stipend this run | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-ml-internship-at-codeatrix1796713709
 - [ ] 2026-12-12 | IdealLabs Digital | Agentic AI Developer Intern | Pune Hybrid | Internship ₹2-16K/mo 3mo 3rd/4th year | Fit: Agentic AI = TriageForge multi-agent + custom MCP server; STRETCH: Pune hybrid required | https://internshala.com/internship/detail/agentic-ai-developer-internship-at-idealabs-digital1796794981
@@ -1217,3 +1225,21 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-12 | OpalCode AI Intern (Internshala ID 1796400614) | live check: Apply by Dec 11 — expired; skip
 2026-12-12 | BillionNexus — Python Backend Intern (Wellfound) | live check: posted 11 months ago — expired; skip
 2026-12-12 | EveoAI — Backend Engineer Python (Wellfound) | multiple: in-office only + 15 days old (>7-day intern limit) + 1+ year minimum; skip
+2026-12-12 | MediNex Workforce AI Intern / ML Intern (LinkedIn) | staffing agency / placement firm; skip
+2026-12-12 | Jobs4PanIndia AI Intern (LinkedIn) | staffing agency / spam aggregator; skip
+2026-12-12 | Neo Tech AI AI Intern x2 (LinkedIn) | IgX Tech AI staffing agency; skip
+2026-12-12 | ThinkNovaa AI Intern / ML Intern / Backend Intern (LinkedIn) | training company, ₹10K performance-based, not a real internship; skip
+2026-12-12 | Maxgen Technologies ML/AI, GenAI interns (LinkedIn) | SAP/web dev training company, Ahmedabad on-site; skip
+2026-12-12 | Regal Land Clinic AI & Land Intelligence | location gate: Nashik only, not remote/Bengaluru; skip
+2026-12-12 | Mente Consultancies ML Internship | qualification gate: requires completed degree, candidate still pursuing; skip
+2026-12-12 | Kitron Group Trainee CV Engineer (Chennai) | profile mismatch: Computer Vision focus, Chennai on-site; skip
+2026-12-12 | IMESH AI Engineering Intern (Bhubaneswar) | location gate: Bhubaneswar only, not remote/Bengaluru; skip
+2026-12-12 | Google PhD Intern Summer 2027 | qualification gate: requires PhD enrollment; skip
+2026-12-12 | PopLotus AI Automation Intern (Kolkata) | location gate: Kolkata only, not remote/Bengaluru; skip
+2026-12-12 | PRONATIVE AI Agentic AI Engineer Intern | batch gate: explicitly requires 2025/2026 pass-outs only — 2027 batch ineligible; skip
+2026-12-12 | Infinity Brand Consultants AI Software Engineer Intern (Kolkata) | training program, Kolkata on-site; skip
+2026-12-12 | A4G Impact Collaborative Tech Systems Intern | stipend gate: ₹5–10K non-profit — too low; skip
+2026-12-12 | Abstrabit Technologies AI Engineering Intern | live check: posting age unverifiable, Aug 2026 deadline likely expired; skip
+2026-12-12 | Standard School of ML GenAI Intern (CutShort) | experience gate: 2–4 years required; skip
+2026-12-12 | Solvative Python AI/ML Intern (Himalayas) | live check: validity ended April 2026, confirmed closed; skip
+2026-12-12 | VectorShift Backend Engineer India (YC S23) | live check: multiple listings show closed/filled, liveness could not be confirmed; skip
