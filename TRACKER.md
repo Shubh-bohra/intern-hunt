@@ -563,6 +563,10 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-13 | MapleCare AI | Member of Technical Staff Intern | Bangalore | On-site ₹80-100K/mo Fresher ⚠️employer unverified | Fit: AI Agents+Claude Code+production software = TriageForge multi-agent + Tez Health deployment | https://hiredoor.in/jobs/member-of-technical-staff-intern-865185
 - [ ] 2026-12-13 | Zave | AI Research Intern | Bengaluru | On-site ₹40K/mo 2026-2028 batch STRETCH | Fit: voice models = Tez Health Sarvam AI TTS/STT; PyTorch ML training is gap | mailto:careers@zave.app
 - [ ] 2026-12-13 | Skit.ai | Builder - AI Agents | Bengaluru | On-site FT STRETCH (solutions role, min 1yr) | Fit: AI agent design = TriageForge orchestration; voice AI domain = Tez Health | https://hiredoor.in/jobs/builder-ai-agents-c3523f
+- [ ] 2026-12-13 | EarnIn | Gen AI Contractor | Bengaluru Hybrid | Internship 6mo ₹40-50K/mo Jan 2027 start A16Z-backed | Fit: LLM-as-judge + eval harness = TriageForge eval (0%→50%+ routing accuracy) direct match; analytics engineering = FloatChat 122K+ pipeline | https://job-boards.greenhouse.io/earnin/jobs/8457667
+- [ ] 2026-12-13 | Replaice.ai | AI + SDE Intern (+PPO) | Bengaluru On-site | Internship ₹30K/mo PPO ₹9LPA batch 2026-2028 | Fit: Python/FastAPI/PostgreSQL/MongoDB across all projects; JS/Node.js also on resume; AI agents/RAG mentioned | https://hiredoor.in/jobs/ai-sde-intern-ppo--53592a
+- [ ] 2026-12-13 | Binance | Accelerator - Applied AI Agent Developer | Asia Remote WFH ⚠️India eligibility unconfirmed | Internship STRETCH 3-6mo 2027 grad | Fit: LLM agents + tool-use + orchestration = TriageForge Orchestrator + 4 tools + custom MCP server | https://jobs.lever.co/binance/0b78f793-4313-4a2a-a4cb-8cbeb2bc7d7b/apply
+- [ ] 2026-12-13 | Algoleap Technologies | Junior Python with AI Engineer | Noida/Mumbai/Pune On-site | FT STRETCH 1-3yr min | Fit: Python/RAG/LLM APIs match FloatChat+TriageForge; GCP is gap; not Bengaluru/remote | https://hiredoor.in/jobs/junior-python-with-ai-engineer-448ab6
 
 ## Rejected by filters (routine only, do not edit)
 
@@ -888,35 +892,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-14 | Rippling Software Engineer I (FullStack) | experience gate: 1+ years required
 2026-11-14 | https://hiredoor.in/jobs/ai-ml-intern-ppo--f92e54 | ML Engineer Intern @ Peakflo (HireDoor f92e54) — experience gate: 0.5–2 years required
 2026-11-14 | IBM Research Software Intern (Gurgaon) | location gate: Gurgaon on-site (separate from IBM SIL Bengaluru; different role)
-2026-11-12 | Gravity AI AI Intern (Wellfound #4377335) | CLOSED — 410 Gone
-2026-11-12 | Eshal AI DS/Engineering Intern (Wellfound #4577999) | CLOSED — 410 Gone
-2026-11-12 | Ambitio AI Engineer Intern (Wellfound #4980139) | Tier 1 institute restriction (IIT/NIT/IIIT/BITS only); Bengaluru on-site
-2026-11-12 | LucentraCode AI Engineer Intern (Wellfound #4995200) | DEDUP — same role as Nov 4 LinkedIn TRACKER entry (4486085389)
-2026-11-12 | Codemonk ML Intern (LinkedIn, r604800) | dedup: already in tracker Nov 10 OPEN entry
-2026-11-12 | Skill2Source AI Developer (LinkedIn, r604800) | dedup: already in tracker Nov 11 OPEN entry
-2026-11-12 | BNP Paribas AI COE Intern (LinkedIn, r604800) | dedup: already in tracker Nov 11 OPEN entry
-2026-11-12 | iion AI/ML Intern (LinkedIn, r604800) | dedup: already in tracker Oct entry
-2026-11-12 | Daice Labs AI Intern (LinkedIn, r604800) | dedup: already in tracker Nov 7 OPEN entry
-2026-11-12 | Offshore Minds SWE Intern (LinkedIn, r604800) | dedup: already in tracker Nov 11 OPEN entry
-2026-11-12 | Innovfix AI Intern (LinkedIn, r604800) | dedup: already in tracker prior entry
-2026-11-12 | GE HealthCare Full Stack Intern (LinkedIn, r604800) | dedup: AI-Enabled Full Stack intern already tracked Nov 3 (different from Research Intern – AI)
-2026-11-12 | viamagus AI Dev Intern (LinkedIn, r604800) | dedup: already in tracker as AA entry
-2026-11-12 | AMETEK Software Intern (LinkedIn, r604800) | dedup: already in tracker prior entry
-2026-11-12 | SoftwareBrio AI Dev Intern (LinkedIn, r604800) | dedup: already in tracker
-2026-11-12 | Matrice AI ML Intern (LinkedIn, r604800) | dedup: already in tracker
-2026-11-12 | Vortenza Systems Data Science/AI Intern (LinkedIn, r604800) | training-org: "FOR COLLEGE STUDENTS ONLY" performance-stipend boilerplate
-2026-11-12 | Devryxa AI/ML Intern (LinkedIn, r604800) | training-org: same boilerplate as Vortenza
-2026-11-12 | Talent to Job ML/Data Science Intern (LinkedIn, r604800) | training/placement agency, not product company
-2026-11-12 | Jobs4PanIndia AI/Backend Intern (LinkedIn, r604800) | aggregator listings, not direct employer
-2026-11-12 | ThinkNovaa Data Science/AI/Backend Intern (LinkedIn, r604800) | training-org: ₹10K performance-based, college-student template
-2026-11-12 | NexStack Innovation AI Intern (LinkedIn, r604800) | IT staffing/training-org pattern
-2026-11-12 | Zycus AI Engineer (LinkedIn, r604800) | experience gate: M.Tech/PhD required + Mid-Senior level
-2026-11-12 | Allied Minds AI Developer Intern (LinkedIn, r604800) | location gate: UK/US only; not India-remote
-2026-11-12 | Tezhire AI Intern (LinkedIn, r604800) | training-org/HR-tech; no technical internship description
-2026-11-12 | HealSpan ML Intern (LinkedIn, r604800) | location gate: Hyderabad on-site
-2026-11-12 | Omnivoltaic Energy AI Intern (LinkedIn, r604800) | location gate: Delhi on-site
-2026-11-12 | Digital Roundabout Pte Ltd Jr. MLE (1st view Nov 11, 2nd view Nov 12) | NOTE: previously rejected Nov 11 as "profile mismatch: STT/TTS partial"; RE-EVALUATED today as STRETCH pass — entry added to open
-2026-11-12 | S18LabX AI/CV Intern (1st view Nov 10/11, re-evaluated Nov 12) | NOTE: previously rejected as "profile mismatch"; RE-EVALUATED today as STRETCH pass with remote option — entry added to open
 2026-11-13 | ImmunitoAI Software Engineering Intern (HireDoor f982c5) | CLOSED: page confirmed "ImmunitoAI is no longer accepting applications for this role"
 2026-11-13 | GXS Software Engineering Internship (HireDoor 0ffb70) | profile mismatch: Go/mobile/DevSecOps; not AI/ML/Python stack
 2026-11-13 | SimViz Labs Software Engineering Intern PPO (HireDoor ffa93b) | profile mismatch: Kotlin/React/AWS; not AI/ML stack
@@ -1256,3 +1231,10 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-13 | https://hiredoor.in/jobs/tech-ai-intern-447b54 | Economic Times Tech/AI Intern — location gate: Noida on-site only, not remote/Bengaluru
 2026-12-13 | HireDoor blog EaseMyResearch AI Intern | expired: "Posted 28 Jul 2026, Closed 27 Aug 2026" confirmed closed
 2026-12-13 | HireDoor blog eTeam AI Intern +PPO | expired: "Posted 5 Aug 2026, Closed 4 Sept 2026" confirmed closed
+2026-12-13 | Goodlight AI ML Intern (Peerlist) | live check: "This job post has been archived!" confirmed closed
+2026-12-13 | https://jobs.lever.co/binance/dc0c742c (Binance AI Backend Engineer) | live check: 404 Not Found on Lever; closed
+2026-12-13 | red6.ai AI Engineering Intern (Wellfound) | JD unreadable: wellfound.com DNS blocked; hard gate requires full JD read
+2026-12-13 | Fask Software Engineer Intern (joinsaarthi.com) | JD unreadable: joinsaarthi.com DNS blocked; hard gate requires full JD read
+2026-12-13 | Archiot Digital AI Intern (HireDoor) | skills mismatch: JD requires civil/mechanical/structural engineering degree; not CS
+2026-12-13 | HCLTech Analyst Generative AI (HireDoor 990433) | batch gate: requires 2023-2026 batch explicitly; Shubh is 2027
+2026-12-13 | Nosh Robotics GenAI Intern | JD unreadable: could not confirm remote India eligibility or access full description
