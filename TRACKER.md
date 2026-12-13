@@ -558,6 +558,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-10 | Tense AI | AI Developer Intern | Remote India | Internship ₹25K/mo fresher 2026-2028 batch STRETCH (verify company) | Fit: Python/LLMs/AI agents broadly align; ⚠️ verify company web presence before applying | https://hiredoor.in/jobs/ai-developer-intern-5292c2
 - [ ] 2026-12-09 | Ericsson | LLM Dataset Engineer | Chennai on-site | Full-time entry-level MNC STRETCH (relocation) | Fit: Python+LLMs+eval harness from TriageForge; dataset curation mindset from FloatChat 122K+ pipeline | https://jobs.ericsson.com/careers/job/563121777731522?domain=ericsson.com
 
+- [ ] 2026-12-13 | Steady Rabbit | AI Engineer Intern | Remote India | WFH ₹25K/mo 2026-2028 batch | Fit: LLM APIs+RAG+FastAPI+AI Agents = Tez Health+FloatChat+TriageForge exact stack | https://hiredoor.in/jobs/ai-engineer-intern-0594d7
+- [ ] 2026-12-13 | Flam | AI Intern | Bangalore | On-site ₹40K/mo 2026-2028 batch Series B $40M | Fit: GenAI+LLMs+Voice AI+RAG+STT+TTS = Tez Health voice chatbot + TriageForge exact stack | https://hiredoor.in/jobs/ai-intern-b6a130
+- [ ] 2026-12-13 | MapleCare AI | Member of Technical Staff Intern | Bangalore | On-site ₹80-100K/mo Fresher ⚠️employer unverified | Fit: AI Agents+Claude Code+production software = TriageForge multi-agent + Tez Health deployment | https://hiredoor.in/jobs/member-of-technical-staff-intern-865185
+- [ ] 2026-12-13 | Zave | AI Research Intern | Bengaluru | On-site ₹40K/mo 2026-2028 batch STRETCH | Fit: voice models = Tez Health Sarvam AI TTS/STT; PyTorch ML training is gap | mailto:careers@zave.app
+- [ ] 2026-12-13 | Skit.ai | Builder - AI Agents | Bengaluru | On-site FT STRETCH (solutions role, min 1yr) | Fit: AI agent design = TriageForge orchestration; voice AI domain = Tez Health | https://hiredoor.in/jobs/builder-ai-agents-c3523f
+
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
@@ -1243,3 +1249,10 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-12 | Standard School of ML GenAI Intern (CutShort) | experience gate: 2–4 years required; skip
 2026-12-12 | Solvative Python AI/ML Intern (Himalayas) | live check: validity ended April 2026, confirmed closed; skip
 2026-12-12 | VectorShift Backend Engineer India (YC S23) | live check: multiple listings show closed/filled, liveness could not be confirmed; skip
+2026-12-13 | https://hiredoor.in/jobs/ai-engineer-sde-1--654fd8 | Hoopr AI Engineer SDE-1 — batch gate: 2024-2026 only; 2027 ineligible
+2026-12-13 | AccuKnox AI Security Engineer Trainee | batch gate: "2025/2026 batch" explicitly required; 2027 ineligible
+2026-12-13 | https://hiredoor.in/jobs/analyst-generative-ai-990433 | HCLTech Analyst Generative AI — batch gate: 2023-2026 only; 2027 ineligible
+2026-12-13 | https://hiredoor.in/jobs/full-stack-ai-engineer-intern-2697b6 | Uniphore Full Stack AI Intern — CLOSED: "no longer accepting applications" confirmed on live check
+2026-12-13 | https://hiredoor.in/jobs/tech-ai-intern-447b54 | Economic Times Tech/AI Intern — location gate: Noida on-site only, not remote/Bengaluru
+2026-12-13 | HireDoor blog EaseMyResearch AI Intern | expired: "Posted 28 Jul 2026, Closed 27 Aug 2026" confirmed closed
+2026-12-13 | HireDoor blog eTeam AI Intern +PPO | expired: "Posted 5 Aug 2026, Closed 4 Sept 2026" confirmed closed
