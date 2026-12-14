@@ -13,6 +13,17 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-14 | Valura.AI | AI Engineering Intern (Python) | Chennai/GIFT City/Remote | Remote option | Fit: Python multi-agent microservice+FastAPI+LLMs = FloatChat+TriageForge; closes Dec 15 URGENT | https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f
+- [ ] 2026-12-14 | Karvo | AI Engineering Intern PPO | Remote India | Remote | Fit: AI agents+tool use+planning+guardrails = TriageForge exact arch; ₹25K/mo; closes Dec 19 | https://www.carrerlift.in/jobs/karvo-ai-engineering-intern-ppo-remote-14ee41c2
+- [ ] 2026-12-14 | Wayam AI | AI Engineering Intern PPO | Remote India | Remote | Fit: Enterprise AI agents in production = TriageForge multi-agent + Tez Health prod; 6mo | https://www.wayam.ai/careers/ai-engineering-intern
+- [ ] 2026-12-14 | Sarla Aviation | Applied AI Intern | Bengaluru | On-site | Fit: Python+LangChain+RAG+PostgreSQL+LLM APIs = FloatChat+TriageForge exact; 2027 batch explicit | https://in.linkedin.com/jobs/view/applied-ai-intern-at-sarla-aviation-4494378180
+- [ ] 2026-12-14 | Dxora Technologies | AI Engineer Intern | Remote India | Remote | Fit: Python+LLMs+GenAI+Pandas+NumPy+Scikit-learn = Tez Health+FloatChat+ML stack direct | https://www.flarebox.in/openings/6af7f20c5c5c271da52320ba
+- [ ] 2026-12-14 | CGI | Graduate Trainee – AI & ML Technologies | Bengaluru | On-site | Fit: GenAI+ML+Python+automation = FloatChat+TriageForge; FT fresher; closes Dec 31 | https://www.naukri.com/job-listings-graduate-trainee-ai-ml-technologies-cgi-information-systems-and-management-consultants-bengaluru-0-to-1-years-261126912555
+- [ ] 2026-12-14 | Ressl AI (YC W26) | Software Engineering Intern | Bengaluru/Remote India | Remote | Fit: AI benchmarks+eval tooling = TriageForge eval harness (0%→50%+); ₹25K-75K/mo STRETCH | https://www.rightfit.so/openroles/0c13b955-fb77-4f58-a22b-3ad5f46dfa0e
+- [ ] 2026-12-14 | Antyl_AI | AI Intern – LLM | India Remote | Remote | Fit: LLMs+Python = core TriageForge+FloatChat; STRETCH: data viz gap | https://in.linkedin.com/jobs/view/4500864507
+- [ ] 2026-12-14 | Tndrr | AI/ML Intern PPO | Remote India | Remote | Fit: LLMs+RAG+AI agents+GenAI = FloatChat+TriageForge; ₹20-25K/mo STRETCH | https://www.flarebox.in/openings/6af7f2105c5c271da52320c2
+- [ ] 2026-12-14 | Bodhan AI | AI Engineer Intern PPO | Chennai/Remote India | Remote | Fit: LLM apps+AI agents+RAG = TriageForge+FloatChat; PPO; STRETCH | https://www.carrerlift.in/jobs/bodhan-ai-ai-engineer-intern-ppo-chennai-remote-f2fbb4bf
+- [ ] 2026-12-14 | Antyl_AI | AI Intern – GenAI | Bengaluru | On-site | Fit: GenAI+Python = core stack; STRETCH: narrow listing | https://in.linkedin.com/jobs/view/4497472073
 - [ ] 2026-12-14 | EarnIn | Gen AI Contractor (Student) | Bengaluru | Hybrid | Fit: LLM eval harness + conversation simulation = TriageForge eval (0%→50%+) direct match; A16Z backed 6mo contract | https://job-boards.greenhouse.io/earnin/jobs/8457667
 - [ ] 2026-12-14 | Replaice.ai | AI + SDE Intern PPO | Bengaluru | On-site | Fit: RAG+FastAPI+MongoDB+AI agents = FloatChat+TriageForge exact stack; ₹30K+₹9LPA PPO | https://hiredoor.in/jobs/ai-sde-intern-ppo--53592a
 - [ ] 2026-12-14 | Steady Rabbit | AI Engineer Intern | Remote India | Remote | Fit: LLM APIs+RAG+FastAPI = FloatChat+TriageForge full stack; full remote India | https://hiredoor.in/jobs/ai-engineer-intern-0594d7
@@ -1227,3 +1238,5 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-14 | Thryve Germany AI Engineer | German C1 proficiency required; not India-eligible
 2026-12-14 | PM Accelerator AI/ML Software Engineer Intern | Unpaid internship excluded
 2026-12-14 | DBERT Generative AI & LLM Systems Internship | Requires paid program fee (₹499-₹7,999) — scam criterion
+2026-12-14 | GIVA — AI Engineer 1 (Bengaluru, Foundit 62295751) | Recency gate: posted August 2026, 56+ days old; exceeds 14-day FT recency gate
+2026-12-14 | LSEG — AI/ML Intern (Bengaluru Hybrid, LinkedIn 4489767043) | Recency gate: posted November 16, 2026, 28 days old; exceeds 7-day internship recency gate
