@@ -13,6 +13,16 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-14 | EarnIn | Gen AI Contractor (Student) | Bengaluru | Hybrid | Fit: LLM eval harness + conversation simulation = TriageForge eval (0%→50%+) direct match; A16Z backed 6mo contract | https://job-boards.greenhouse.io/earnin/jobs/8457667
+- [ ] 2026-12-14 | Replaice.ai | AI + SDE Intern PPO | Bengaluru | On-site | Fit: RAG+FastAPI+MongoDB+AI agents = FloatChat+TriageForge exact stack; ₹30K+₹9LPA PPO | https://hiredoor.in/jobs/ai-sde-intern-ppo--53592a
+- [ ] 2026-12-14 | Steady Rabbit | AI Engineer Intern | Remote India | Remote | Fit: LLM APIs+RAG+FastAPI = FloatChat+TriageForge full stack; full remote India | https://hiredoor.in/jobs/ai-engineer-intern-0594d7
+- [ ] 2026-12-14 | Flam | AI Intern (new listing) | Bengaluru | On-site | Fit: Voice AI+GenAI+AI Agents = Tez Health voice+TriageForge multi-agent; ₹40K/mo | https://hiredoor.in/jobs/ai-intern-b6a130
+- [ ] 2026-12-14 | insiderOne | Python Developer Intern PPO | Remote India | Remote | Fit: Python+FastAPI+SQL = FloatChat backend direct; closes Feb 13 2027 | https://hiredoor.in/jobs/python-developer-intern-ppo--f28b81
+- [ ] 2026-12-14 | Juspay | SDE Intern | Bengaluru | On-site | Fit: 2027 batch explicit; ₹60K/mo highest stipend; Bengaluru fintech infra | https://hiredoor.in/jobs/sde-intern-e69b09
+- [ ] 2026-12-14 | Peakflo | ML Engineer Intern (Paid) | India Remote | Remote | Fit: Voice AI+multi-agent+RAG+LLMs = Tez Health+TriageForge; YC W22; confirmed live 28d old STRETCH | https://jobs.dover.com/peakflo/f7345aa2-9bc2-4196-99e4-2c3f277f9bfb
+- [ ] 2026-12-14 | Zave | AI Research Intern | Bengaluru | On-site | Fit: Voice AI research = Tez Health 5-lang voice chatbot STRETCH: PyTorch gap | https://hiredoor.in/jobs/ai-research-intern-d9ad24
+- [ ] 2026-12-14 | Akshora AI Labs | Python/FastAPI Backend Intern PPO | Remote India/Noida | Remote | Fit: FastAPI+PostgreSQL = FloatChat backend; PPO; closes Dec 23 | https://hiredoor.in/jobs/python-fastapi-backend-intern-ppo--06085e
+- [ ] 2026-12-14 | Skit.ai | Builder – AI Agents | Bengaluru | On-site | Fit: AI agents+voice AI = TriageForge+Tez Health STRETCH: 1-2yr FT role | https://hiredoor.in/jobs/builder-ai-agents-c3523f
 - [ ] 2026-12-12 | Lexsi Labs | AI Agent Engineer Intern | Mumbai (remote-friendly) | Internship | Fit: TriageForge multi-agent + eval harness = enterprise AI agents + eval frameworks direct match | https://in.linkedin.com/jobs/view/ai-agent-engineer-intern-at-lexsi-labs-4499329798
 - [ ] 2026-12-12 | Lexsi Labs | AI Research Intern | Mumbai (remote-friendly) | Internship STRETCH | Fit: RL/ML interpretability/alignment; Python/transformers present; 6mo + possible FTE | https://weekday.works/wkdyah8i1l
 - [ ] 2026-12-12 | Techolution | AI Python Full Stack Intern | Remote India | Internship | Fit: FloatChat hybrid RAG + FastAPI backend + LLM integrations = Inc 500 AI acceleration partner | https://in.linkedin.com/jobs/view/ai-python-full-stack-intern-at-techolution-4499329798
@@ -892,41 +902,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-14 | Rippling Software Engineer I (FullStack) | experience gate: 1+ years required
 2026-11-14 | https://hiredoor.in/jobs/ai-ml-intern-ppo--f92e54 | ML Engineer Intern @ Peakflo (HireDoor f92e54) — experience gate: 0.5–2 years required
 2026-11-14 | IBM Research Software Intern (Gurgaon) | location gate: Gurgaon on-site (separate from IBM SIL Bengaluru; different role)
-2026-11-13 | ImmunitoAI Software Engineering Intern (HireDoor f982c5) | CLOSED: page confirmed "ImmunitoAI is no longer accepting applications for this role"
-2026-11-13 | GXS Software Engineering Internship (HireDoor 0ffb70) | profile mismatch: Go/mobile/DevSecOps; not AI/ML/Python stack
-2026-11-13 | SimViz Labs Software Engineering Intern PPO (HireDoor ffa93b) | profile mismatch: Kotlin/React/AWS; not AI/ML stack
-2026-11-13 | Digitals AI Generative AI Engineer Freshers 2026/27 (HireDoor eef85e) | location gate: Hyderabad hybrid; not remote or Bengaluru
-2026-11-13 | InspironLabs AI Engineer GenAI & Agentic AI (HireDoor 3a094c) | batch gate: 2024-2026 only; Shubh is 2027
-2026-11-13 | Dxora Technologies AI Engineer FT (HireDoor 1652fa) | batch gate: 2020-2025 only; Shubh is 2027
-2026-11-13 | LinkedIn ML/AI Intern ×6 pt I (ThinkNovaa ×2, Jobs4PanIndia, Skillzen Loop [dedup], Talent to Job, The Thinking Child Foundation) | hard gate: full description not available via API; Skillzen Loop already tracked Nov 7
-2026-11-13 | Ark Abroad AI Product Engineering Intern (LinkedIn, pt I) | NOTE: initially rejected (full description not available); RE-EVALUATED in pt II with full scraper — PROMOTED TO OPEN; see entry above
-2026-11-13 | Fujitsu AI & Automation Solutions Developer (LinkedIn, pt II) | location gate: role based in Portugal/Poland/Costa Rica; not India-remote despite India listing
-2026-11-13 | Joblet-AI Junior Data Scientist (India Remote, pt II) | experience gate: 1+ year required; also "English-speaking country" note in listing
-2026-11-13 | Advertflair AI Engineer (Chennai, pt II) | experience gate: 1–2 years required; location gate: Chennai on-site
-2026-11-13 | BINARY WORKS Software Intern (Chennai, pt II) | location gate: Chennai on-site
-2026-11-13 | Evangelist Apps Junior AI Developer (India Remote, pt II) | experience gate: 1–2 years required
-2026-11-13 | Neeyat AI Non-paid Tech Intern (India, pt II) | unpaid + part-time
-2026-11-13 | Zetheta Algorithms Data Analyst (India, pt II) | unpaid; dedup: same company as Nov 12 tracked entry
-2026-11-13 | Digital Aura AI Developer (Ahmedabad, pt II) | location gate: Ahmedabad on-site
-2026-11-13 | Shodh AI AI/ML Engineer (Jaipur, pt II) | experience gate: 1–2 years; location gate: Jaipur on-site
-2026-11-13 | Aranca Consultant Internship (Mumbai, pt II) | location gate: Mumbai; tier-1/2 college restriction
-2026-11-13 | CodeRound AI Junior ML Engineer (India, pt II) | experience gate: 1–2 years; Mid-Senior level listing
-2026-11-13 | PMGlide Software Intern (Delhi Remote, pt II) | profile mismatch: generic SW intern for PM platform; no AI/ML engineering
-2026-11-13 | Sandal Tree Soft Software Intern (Pune, pt II) | location gate: Pune on-site
-2026-11-13 | CBOSIT AI Business Consultant Intern (Dehradun, pt II) | profile mismatch: consulting/business role; first 3 months unpaid
-2026-11-13 | AzimuthForge Machine Learning Intern (India, pt II) | training-org pattern: ₹7,500/mo performance-based; basic DS/ML scope
-2026-11-13 | PrimrIQ Artificial Intelligence Intern (India, pt II) | training-org pattern: ₹7,500/mo performance-based; basic ML scope
-2026-11-13 | Voice Arena AI-ML Intern (Gurugram, pt II) | location gate: Gurugram on-site
-2026-11-13 | Medi Nex Workforce SOFTWARE DEVELOPER INTERN (India, pt II) | staffing/workforce company; no AI/ML engineering scope; dedup pattern
-2026-11-13 | Dolby PhD Research Intern (Bengaluru, pt II) | PhD required
-2026-11-13 | Product Manager Accelerator AI Engineer Intern (India, pt II) | PM bootcamp/training-org; not real engineering internship
-2026-11-13 | Kaleris Engineering Intern Transport Analytics (Chennai, pt II) | profile mismatch: transport/logistics analytics; Chennai on-site
-2026-11-13 | Kaleris Associate SWE Intern YMS (Chennai, pt II) | profile mismatch: YMS focus; Chennai on-site
-2026-11-13 | Adobe 2027 Intern Research PhD (Kolkata, pt II) | PhD required
-2026-11-13 | Cigna HIH Co-Op/Intern (Hyderabad, pt II) | location gate: Hyderabad on-site; dedup: rejected Nov 10
-2026-11-13 | Celonis Associate Technology Consultant (Bengaluru, pt II) | dedup: already tracked Nov 1 open entry
-2026-11-13 | F13 Technologies AWS Cloud Intern (India, pt II) | profile mismatch: cloud infra only; no AI/ML engineering
-2026-11-13 | Dexterz Technology Full Stack Developer ×2 (India, pt II) | profile mismatch: no AI/ML focus; generic web dev
 2026-11-14 | ClickPost AI Engineering Intern (pt I) | live check: listing closed Nov 1
 2026-11-14 | InspironLabs AI Engineer (pt I) | batch gate: "2024-2026 batch only"; Shubh is 2027 batch
 2026-11-14 | Dxora Technologies AI Engineer FT (pt I) | batch gate: "2020-2025 batch eligible"; Shubh is 2027 batch
@@ -1238,3 +1213,17 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-13 | Archiot Digital AI Intern (HireDoor) | skills mismatch: JD requires civil/mechanical/structural engineering degree; not CS
 2026-12-13 | HCLTech Analyst Generative AI (HireDoor 990433) | batch gate: requires 2023-2026 batch explicitly; Shubh is 2027
 2026-12-13 | Nosh Robotics GenAI Intern | JD unreadable: could not confirm remote India eligibility or access full description
+2026-12-14 | https://hiredoor.in/jobs/ai-engineer-intern-0d0c5e (Lexsi Labs AI Agent Eng Intern) | Closed/not live (Job not found on HireDoor)
+2026-12-14 | https://hiredoor.in/jobs/ai-intern-llms-voice-ai-6085a1 (Impacto Digifin AI Intern LLMs & Voice AI) | Closed/not live (Job not found on HireDoor)
+2026-12-14 | https://internshala.com/internship/detail/work-from-home-ai-internship-at-opalcode1796998982 (OpalCode AI Intern) | Closed/not live (404)
+2026-12-14 | https://revrag.ai/careers/forward-deployed-engineer-intern (Revrag AI FDE Intern) | Closed per company page (shows Closed badge)
+2026-12-14 | https://hiredoor.in/jobs/analyst-generative-ai-990433 (HCLTech Analyst Generative AI) | Batch 2023-2026 only; Shubh is 2027
+2026-12-14 | Hoopr AI Engineer SDE-1 (HireDoor) | Batch 2024-2026 only; Shubh is 2027
+2026-12-14 | 10decoders Junior AI Engineer Fresher (Madurai) | Batch 2025-2026 only + Madurai on-site; not remote/Bengaluru
+2026-12-14 | Atlassian SWE Intern (IIT Delhi/BITS campus) | 2028 batch only; Shubh is 2027 batch
+2026-12-14 | https://hiredoor.in/jobs/analyst-applied-ai-and-data-analytics-663d59 (Deloitte Applied AI Analytics) | Location gate: Mumbai only
+2026-12-14 | Algoleap Junior Python with AI Engineer (Noida/Mumbai/Pune) | experience gate: 1-3yr minimum
+2026-12-14 | London Success Academy AI Engineer | Geography gate: UK only + recruiting agency
+2026-12-14 | Thryve Germany AI Engineer | German C1 proficiency required; not India-eligible
+2026-12-14 | PM Accelerator AI/ML Software Engineer Intern | Unpaid internship excluded
+2026-12-14 | DBERT Generative AI & LLM Systems Internship | Requires paid program fee (₹499-₹7,999) — scam criterion
