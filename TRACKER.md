@@ -13,6 +13,11 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-15 | A-GOS | AI Research & ML Engineer Intern | India Remote | Remote | Fit: LLMs/RAG/MCP/Agentic AI/Python = TriageForge+FloatChat+custom MCP server direct stack match | https://www.linkedin.com/jobs/view/4499932843
+- [ ] 2026-12-15 | Kovaan | Software Engineering Intern (AI & Full-Stack) | Remote India | Internship 6mo PPO | Fit: LLMs/RAG/multi-agent/FastAPI = FloatChat+TriageForge; 6-month with PPO | https://www.linkedin.com/jobs/view/4499917364
+- [ ] 2026-12-15 | Lexsi Labs | Agent Engineer: Evals and Harness | Mumbai Remote | Full-time | Fit: eval pipelines+LLM harness = TriageForge eval harness (0%→50%+ routing accuracy) direct match; different from Dec 12 intern listing | https://easyapply.jobs/r/nIEKVYn27N81In3UQ02E
+- [ ] 2026-12-15 | Data Eminence | Generative AI Engineer | India Remote | Contract 0-2yr | Fit: FastAPI/LangChain/RAG = FloatChat+TriageForge exact; small firm (5 emp, 275K followers) — verify | https://www.linkedin.com/jobs/view/4501217930/
+- [ ] 2026-12-15 | ZS Associates | AI Engineering Associate | Bengaluru Hybrid | FT entry-level | Fit: Python/LLM/RAG for people who build via projects+hackathons = SIH win+TriageForge+FloatChat framing; MNC; Bengaluru hybrid | https://jobs.zs.com/jobs/68250
 - [ ] 2026-12-14 | Valura.AI | AI Engineering Intern (Python) | Chennai/GIFT City/Remote | Remote option | Fit: Python multi-agent microservice+FastAPI+LLMs = FloatChat+TriageForge; closes Dec 15 URGENT | https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f
 - [ ] 2026-12-14 | Karvo | AI Engineering Intern PPO | Remote India | Remote | Fit: AI agents+tool use+planning+guardrails = TriageForge exact arch; ₹25K/mo; closes Dec 19 | https://www.carrerlift.in/jobs/karvo-ai-engineering-intern-ppo-remote-14ee41c2
 - [ ] 2026-12-14 | Wayam AI | AI Engineering Intern PPO | Remote India | Remote | Fit: Enterprise AI agents in production = TriageForge multi-agent + Tez Health prod; 6mo | https://www.wayam.ai/careers/ai-engineering-intern
@@ -592,6 +597,18 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-15 | Zaldern AI Intern (LinkedIn) | unpaid internship + night shift hours; skip
+2026-12-15 | Zetheta AI Engineer Intern (LinkedIn 4500685286) | unpaid internship, Certificate of Completion only; skip
+2026-12-15 | HackerRank AI Researcher Intern (LinkedIn) | experience gate: requires MS/PhD + 2-3 years; skip
+2026-12-15 | Rolls-Royce Data Analytics Intern (LinkedIn) | profile mismatch: MATLAB/diesel engines domain, not AI engineering; skip
+2026-12-15 | InCommon Applied AI Software Engineer (LinkedIn 4499137426) | experience gate: 3-4 years required, recruiting agency; skip
+2026-12-15 | Aventra.AI AI Full Stack Developer (LinkedIn 4501918476) | experience gate: 3-7 years required; skip
+2026-12-15 | Adept Global AI Agent Engineer (LinkedIn 4498366157) | experience gate: 3-9 years, staffing agency; skip
+2026-12-15 | Paribus AI Python Backend Engineer (LinkedIn 4500658881) | experience gate: 4+ years, tier-1 university only, Bengaluru hybrid; skip
+2026-12-15 | YipitData AI Engineer (LinkedIn 4484465106) | experience gate: 3-4 years required; skip
+2026-12-15 | 367 Agency AI Engineer (LinkedIn 4499328958) | experience gate: 3-6 years required, marketing agency; skip
+2026-12-15 | ReViSense AI / TRIOGENX GROUPS LLP Full Stack Engineer Intern (LinkedIn 4500307144) | SUSPENDED + unpaid + on-site Tumkur; skip
+2026-12-15 | Newpage Solutions Forward Deployed Engineer (LinkedIn 4501314910) | experience gate: 2+ years required, Chennai on-site only; skip
 2026-12-11 | Infer AI Applied AI Engineer (YC W23, Bengaluru FT) | experience gate: "3+ years experience required"; skip
 2026-12-11 | Crosslynx US LLC AI/ML Engineer (remote India FT) | experience gate: "2+ years experience" explicitly stated; skip
 2026-12-11 | Terranox AI Fall Intern AI/ML Engineering (YC W26, San Francisco) | geography gate: San Francisco in-person only, not India-eligible; skip
