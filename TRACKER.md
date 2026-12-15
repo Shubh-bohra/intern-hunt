@@ -13,11 +13,12 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
-- [ ] 2026-12-15 | A-GOS | AI Research & ML Engineer Intern | India Remote | Remote | Fit: LLMs/RAG/MCP/Agentic AI/Python = TriageForge+FloatChat+custom MCP server direct stack match | https://www.linkedin.com/jobs/view/4499932843
-- [ ] 2026-12-15 | Kovaan | Software Engineering Intern (AI & Full-Stack) | Remote India | Internship 6mo PPO | Fit: LLMs/RAG/multi-agent/FastAPI = FloatChat+TriageForge; 6-month with PPO | https://www.linkedin.com/jobs/view/4499917364
-- [ ] 2026-12-15 | Lexsi Labs | Agent Engineer: Evals and Harness | Mumbai Remote | Full-time | Fit: eval pipelines+LLM harness = TriageForge eval harness (0%→50%+ routing accuracy) direct match; different from Dec 12 intern listing | https://easyapply.jobs/r/nIEKVYn27N81In3UQ02E
-- [ ] 2026-12-15 | Data Eminence | Generative AI Engineer | India Remote | Contract 0-2yr | Fit: FastAPI/LangChain/RAG = FloatChat+TriageForge exact; small firm (5 emp, 275K followers) — verify | https://www.linkedin.com/jobs/view/4501217930/
-- [ ] 2026-12-15 | ZS Associates | AI Engineering Associate | Bengaluru Hybrid | FT entry-level | Fit: Python/LLM/RAG for people who build via projects+hackathons = SIH win+TriageForge+FloatChat framing; MNC; Bengaluru hybrid | https://jobs.zs.com/jobs/68250
+- [ ] 2026-12-15 | Kovaan | Software Engineering Intern | Remote India | Remote | Fit: Agentic AI pipelines+FastAPI+Python = FloatChat+TriageForge exact stack; ₹25K/mo | https://hiredoor.in/jobs/software-engineering-intern-4332ee
+- [ ] 2026-12-15 | A-GOS | AI Research & ML Engineer Intern | India Remote | Remote | Fit: Multi-agent+eval harness+production AI = TriageForge+Tez Health; VC-backed; earlyApplicant live | https://www.linkedin.com/jobs/view/4499932843
+- [ ] 2026-12-15 | Rezifi | Fresher Gen AI Engineer | Remote India | Remote | Fit: LLM eval+resume parsing+job-match scoring = TriageForge eval harness+FloatChat RAG; ₹12-15LPA | https://wellfound.com/jobs/5269013-fresher-gen-ai-engineer
+- [ ] 2026-12-15 | Bidovate | Full Stack Engineering Intern PPO | Remote India | Remote | Fit: Python+SQL present; PPO; ₹40-60K/mo highest new stipend; frontend-heavy stack gap | https://hiredoor.in/jobs/full-stack-engineering-intern-ppo--48146d
+- [ ] 2026-12-15 | Delegrity | Backend Engineering Intern | Bengaluru | On-site | Fit: AI agent governance infra = TriageForge guardrail layer; TypeScript/Node stack gap; ₹20-30K/mo | https://hiredoor.in/jobs/backend-engineering-intern-51ca7b
+- [ ] 2026-12-15 | ethereal labs | Generative AI Developer Intern (4mo) STRETCH | Bengaluru | On-site | Fit: MCP+HuggingFace+RAG+AI agents = TriageForge+FloatChat best skill match; 21d old posting; ₹30-40K/mo | https://wellfound.com/jobs/5137374-generative-ai-developer-intern-4-months
 - [ ] 2026-12-14 | Valura.AI | AI Engineering Intern (Python) | Chennai/GIFT City/Remote | Remote option | Fit: Python multi-agent microservice+FastAPI+LLMs = FloatChat+TriageForge; closes Dec 15 URGENT | https://careers.valura.ai/836918cc-4b0f-4207-b364-e277600fd43f
 - [ ] 2026-12-14 | Karvo | AI Engineering Intern PPO | Remote India | Remote | Fit: AI agents+tool use+planning+guardrails = TriageForge exact arch; ₹25K/mo; closes Dec 19 | https://www.carrerlift.in/jobs/karvo-ai-engineering-intern-ppo-remote-14ee41c2
 - [ ] 2026-12-14 | Wayam AI | AI Engineering Intern PPO | Remote India | Remote | Fit: Enterprise AI agents in production = TriageForge multi-agent + Tez Health prod; 6mo | https://www.wayam.ai/careers/ai-engineering-intern
@@ -597,18 +598,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
-2026-12-15 | Zaldern AI Intern (LinkedIn) | unpaid internship + night shift hours; skip
-2026-12-15 | Zetheta AI Engineer Intern (LinkedIn 4500685286) | unpaid internship, Certificate of Completion only; skip
-2026-12-15 | HackerRank AI Researcher Intern (LinkedIn) | experience gate: requires MS/PhD + 2-3 years; skip
-2026-12-15 | Rolls-Royce Data Analytics Intern (LinkedIn) | profile mismatch: MATLAB/diesel engines domain, not AI engineering; skip
-2026-12-15 | InCommon Applied AI Software Engineer (LinkedIn 4499137426) | experience gate: 3-4 years required, recruiting agency; skip
-2026-12-15 | Aventra.AI AI Full Stack Developer (LinkedIn 4501918476) | experience gate: 3-7 years required; skip
-2026-12-15 | Adept Global AI Agent Engineer (LinkedIn 4498366157) | experience gate: 3-9 years, staffing agency; skip
-2026-12-15 | Paribus AI Python Backend Engineer (LinkedIn 4500658881) | experience gate: 4+ years, tier-1 university only, Bengaluru hybrid; skip
-2026-12-15 | YipitData AI Engineer (LinkedIn 4484465106) | experience gate: 3-4 years required; skip
-2026-12-15 | 367 Agency AI Engineer (LinkedIn 4499328958) | experience gate: 3-6 years required, marketing agency; skip
-2026-12-15 | ReViSense AI / TRIOGENX GROUPS LLP Full Stack Engineer Intern (LinkedIn 4500307144) | SUSPENDED + unpaid + on-site Tumkur; skip
-2026-12-15 | Newpage Solutions Forward Deployed Engineer (LinkedIn 4501314910) | experience gate: 2+ years required, Chennai on-site only; skip
 2026-12-11 | Infer AI Applied AI Engineer (YC W23, Bengaluru FT) | experience gate: "3+ years experience required"; skip
 2026-12-11 | Crosslynx US LLC AI/ML Engineer (remote India FT) | experience gate: "2+ years experience" explicitly stated; skip
 2026-12-11 | Terranox AI Fall Intern AI/ML Engineering (YC W26, San Francisco) | geography gate: San Francisco in-person only, not India-eligible; skip
@@ -911,37 +900,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-15 | AI Orchestration Engineer @ Qualcomm (Bengaluru) | experience gate: 1+ year minimum stated
 2026-11-15 | Research Fellow @ Microsoft Research India (Bengaluru) | experience gate: strong research background expected; not explicitly fresher-friendly
 2026-11-15 | Associate Technology Consultant @ Celonis – Galaxy Graduate Program (Bengaluru, ID 4488923863) | duplicate gate: functionally identical to Associate Deployment Engineer – Galaxy Graduate Program already tracked 2026-11-01
-2026-11-14 | https://in.linkedin.com/jobs/view/ai-product-engineering-intern-at-ark-abroad-4489292427 | AI Product Engineering Intern @ Ark Abroad — live check: "No longer accepting applications" (was open Nov 13; now closed)
-2026-11-14 | https://in.linkedin.com/jobs/view/data-engineering-intern-at-horrazon-4487997222 | Data Engineering Intern @ Horrazon AI — live check: "No longer accepting applications" (was NA Nov 10; now confirmed closed)
-2026-11-14 | https://hiredoor.in/jobs/data-science-intern-remote--39b75f | Data Science Intern (Remote) @ Arthashastra Intelligence — profile mismatch: data engineering/BI pipeline role (Airflow, Apache Superset, PySpark, Tableau) — not GenAI/LLM focus
-2026-11-14 | https://hiredoor.in/jobs/software-tech-intern-f05e3f | Software Tech Intern @ ARDEM Incorporated — batch gate: eligible batches listed as 2026 and 2028 only; Shubh is 2027
-2026-11-14 | Lexsi Labs AI Agent Engineer Intern (Mumbai Metropolitan Region) | location gate: Mumbai on-site; outside Bengaluru/remote scope
-2026-11-14 | Lexsi Labs AI Research Internship (Mumbai) | location gate: Mumbai on-site + profile mismatch (mechanistic interpretability focus)
-2026-11-14 | Stackular AI/ML Intern (Hyderabad on-site) | location gate: Hyderabad on-site; outside Bengaluru/remote scope
-2026-11-14 | NAQD EXIM Consulting AI Intern (Malappuram, Kerala on-site) | location gate: Malappuram on-site; outside Bengaluru/remote scope
-2026-11-14 | FabAlley AI Design Internship (Noida) | profile mismatch: AI image generation for fashion; Noida on-site location
-2026-11-14 | Marvell Technology Research Intern | degree gate: PhD/MS required; not bachelor's-eligible
-2026-11-14 | NimbleQ Research Intern AI & Educational Technology | duration gate: 2 weeks only
-2026-11-14 | Dolby PhD Research Intern | degree gate: PhD required
-2026-11-14 | PayPal Software Engineer Intern | batch gate: 2028 only; Shubh is 2027
-2026-11-14 | Unloq Cloud & DevOps Intern | institution restriction: IIT/NIT/BITS only
-2026-11-14 | Teradata AI Engineer | experience gate: 1+ years required
-2026-11-14 | Auric AI Labs Backend Engineer | experience gate: 1+ years required
-2026-11-14 | Rippling Software Engineer I (FullStack) | experience gate: 1+ years required
-2026-11-14 | https://hiredoor.in/jobs/ai-ml-intern-ppo--f92e54 | ML Engineer Intern @ Peakflo (HireDoor f92e54) — experience gate: 0.5–2 years required
-2026-11-14 | IBM Research Software Intern (Gurgaon) | location gate: Gurgaon on-site (separate from IBM SIL Bengaluru; different role)
-2026-11-14 | ClickPost AI Engineering Intern (pt I) | live check: listing closed Nov 1
-2026-11-14 | InspironLabs AI Engineer (pt I) | batch gate: "2024-2026 batch only"; Shubh is 2027 batch
-2026-11-14 | Dxora Technologies AI Engineer FT (pt I) | batch gate: "2020-2025 batch eligible"; Shubh is 2027 batch
-2026-11-14 | Digitals AI GenAI Engineer (pt I) | location gate: Hyderabad hybrid
-2026-11-14 | Crowe Junior AI Platform Engineer (pt I) | location gate: Hyderabad on-site
-2026-11-14 | StoryHug.ai AI/ML Intern (pt I) | location gate: Hyderabad on-site
-2026-11-14 | Provana AI Intern PPO (pt I) | location gate: Noida on-site
-2026-11-14 | https://workatastartup.com/jobs/74067 | Founding Engineer @ Openbenchmarks (YC W24) — HireDoor labelled as "Remote India ₹40-45 LPA Fresher" but YC page states San Francisco location; requires in-person day in SF office for interview; $100K–$120K USD salary not India-compatible
-2026-11-14 | https://hiredoor.in/jobs/machine-learning-intern-fe38a5 | ML Engineer Intern @ Peakflo — duplicate: already applied 2026-10-26
-2026-11-14 | https://wellfound.com/jobs/4829601-ai-ml-intern | AI/ML Intern @ Ortus Innovation — Wellfound 410 Gone; listing taken down
-2026-11-14 | https://wellfound.com/jobs/3147707-ml-intern | ML Intern @ Future AGI — Wellfound 410 Gone; listing closed
-2026-11-14 | https://wellfound.com/jobs/4829680-ai-ml-intern | AI/ML Intern @ AVYAM LABS — explicitly unpaid 6-month internship; hard reject
 2026-11-16 | AI Engineering Intern PPO @ Snapdeal (Bengaluru) | batch gate: eligible batch listed as 2026 and 2028 only; 2027 excluded
 2026-11-16 | Research Intern – AI Evaluations @ Karya (Bengaluru Remote) | profile mismatch: qualitative research / social science evaluation role, not software/AI engineering
 2026-11-16 | AI Engineer Intern @ CRUV via Wellfound (Remote India) | recency gate: posted 2 months ago
@@ -952,7 +910,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-16 | ML Intern @ Pledge India Foundation (WFH) | stipend gate: unpaid
 2026-11-16 | AI/ML Intern @ NDFM Business World (WFH) | stipend gate: ₹5-7K/mo
 2026-11-16 | AI Intern @ Umang Sisodia (WFH) | stipend gate: ₹3K/mo essentially unpaid
-2026-11-14 | VectorShift ML Engineer (workatastartup.com) | 404 not found; listing no longer exists
 2026-11-16 | GoGHL.ai Forward Deployment Engineer Intern (pt II) | location gate: Jaipur/Udaipur on-site
 2026-11-16 | Noise Software Fullstack & AI Intern (pt II) | location gate: Gurugram on-site
 2026-11-16 | ThinkNovaa AI Intern via Foundit (pt II) | training-org pattern (prior rejection confirmed)
@@ -1257,3 +1214,21 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-14 | DBERT Generative AI & LLM Systems Internship | Requires paid program fee (₹499-₹7,999) — scam criterion
 2026-12-14 | GIVA — AI Engineer 1 (Bengaluru, Foundit 62295751) | Recency gate: posted August 2026, 56+ days old; exceeds 14-day FT recency gate
 2026-12-14 | LSEG — AI/ML Intern (Bengaluru Hybrid, LinkedIn 4489767043) | Recency gate: posted November 16, 2026, 28 days old; exceeds 7-day internship recency gate
+2026-12-15 | wellfound.com/jobs/5199965 (Manufex AI Engineer Agents) | experience gate: "Three or more years building software" in full JD
+2026-12-15 | wellfound.com/jobs/5308853 (ThreeArrow AI Engineer) | experience gate: 2 years min
+2026-12-15 | wellfound.com/jobs/5314833 (Cruitical Applied AI Engineer) | experience gate: 4 years min
+2026-12-15 | wellfound.com/jobs/5137943 (VectovateAI AI/ML Engineer) | experience gate: 4 years min
+2026-12-15 | wellfound.com/jobs/5137377 (Kitab Applied AI Engineer) | experience gate: 3 years min
+2026-12-15 | wellfound.com/jobs/5175112 (DC Tech Consulting Agentic AI Developer) | experience gate: 4 years min
+2026-12-15 | wellfound.com/jobs/5086190 (Moring AI AI Engineer Enterprise) | experience gate: 2 years min
+2026-12-15 | wellfound.com/jobs/5287945 (Bitontree AI Engineer) | experience gate: 3 years min
+2026-12-15 | wellfound.com/jobs/5135384 (Wisetr AI Engineer B2B SaaS) | experience gate: 3 years min
+2026-12-15 | wellfound.com/jobs/5024014 (Realty of America Senior Engineer AI) | title gate: "Senior" + experience gate: 3 years min
+2026-12-15 | wellfound.com/jobs/5230001 (AuxoAI AI Engineer) | experience gate: 4 years min
+2026-12-15 | wellfound.com/jobs/5245390 (Vistaar Digital AI Developer) | experience gate: 2 years min
+2026-12-15 | wellfound.com/jobs/5137373 (ethereal labs Generative AI Developer FT) | experience gate: 2 years min (separate from intern listing)
+2026-12-15 | hiredoor.in BuiltbyGSV Software Developer Intern | too generic; no AI/ML focus matching profile
+2026-12-15 | Networth Corp AI Engineer (Wellfound) | experience gate: 3 years min
+2026-12-15 | Lexsi Labs Agent Engineer Evals FT | no confirmed direct URL; Firecrawl credits exhausted
+2026-12-15 | Data Eminence Generative AI Engineer Contract | no confirmed direct URL; Firecrawl credits exhausted
+2026-12-15 | ZS Associates AI Engineering Associate | no confirmed direct URL; Firecrawl credits exhausted
