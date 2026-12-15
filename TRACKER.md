@@ -13,6 +13,9 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-15 | Jobgether (partner co.) | Associate – GenAI Engineer | India | Hybrid | Fit: multi-agent workflows+RAG+final-year explicit = TriageForge Orchestrator+FloatChat ChromaDB pipeline; health benefits+certifications | https://in.linkedin.com/jobs/view/associate-genai-engineer-at-jobgether-4501418411
+- [ ] 2026-12-15 | Data Eminence | Generative AI Engineer | India | Remote | Fit: LangChain+LangGraph+FastAPI+RAG+ChromaDB/FAISS = FloatChat hybrid RAG+TriageForge exact stack; 0-2yr; contract | https://in.linkedin.com/jobs/view/generative-ai-engineer-at-data-eminence-4501217930
+- [ ] 2026-12-15 | AI Accountant | Intern-Engineering (VA) | Bengaluru | On-site | Fit: agentic workflows+Python+LLM APIs+agent frameworks = TriageForge multi-agent+MCP; final-year OK | https://in.linkedin.com/jobs/view/intern-engineering-va-at-ai-accountant-4501949460
 - [ ] 2026-12-15 | Kovaan | Software Engineering Intern | Remote India | Remote | Fit: Agentic AI pipelines+FastAPI+Python = FloatChat+TriageForge exact stack; ₹25K/mo | https://hiredoor.in/jobs/software-engineering-intern-4332ee
 - [ ] 2026-12-15 | A-GOS | AI Research & ML Engineer Intern | India Remote | Remote | Fit: Multi-agent+eval harness+production AI = TriageForge+Tez Health; VC-backed; earlyApplicant live | https://www.linkedin.com/jobs/view/4499932843
 - [ ] 2026-12-15 | Rezifi | Fresher Gen AI Engineer | Remote India | Remote | Fit: LLM eval+resume parsing+job-match scoring = TriageForge eval harness+FloatChat RAG; ₹12-15LPA | https://wellfound.com/jobs/5269013-fresher-gen-ai-engineer
@@ -1232,3 +1235,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-15 | Lexsi Labs Agent Engineer Evals FT | no confirmed direct URL; Firecrawl credits exhausted
 2026-12-15 | Data Eminence Generative AI Engineer Contract | no confirmed direct URL; Firecrawl credits exhausted
 2026-12-15 | ZS Associates AI Engineering Associate | no confirmed direct URL; Firecrawl credits exhausted
+2026-12-15 | Opvia — Software Engineer AI Automation (LinkedIn 4499991946) | experience gate: needs 2-4 years; skip
+2026-12-15 | TalentXM AI — AI Intern (LinkedIn) | stipend gate: unpaid internship; skip
+2026-12-15 | MediNex Workforce — AI/Python/ML Intern (LinkedIn) | staffing agency; 1-month only; skip
+2026-12-15 | Jobs4PanIndia — AI/Backend/Data Science Intern (LinkedIn) | certificate mill; performance-based ₹10K max; skip
+2026-12-15 | ThinkNovaa — AI/Backend/Full Stack/Data Science Intern (LinkedIn) | certificate mill; performance-based stipend; skip
+2026-12-15 | Zetheta Algorithms — Backend/AI/Software Eng (LinkedIn) | unpaid; certificate only; skip
+2026-12-15 | A4G Impact Collaborative (LinkedIn) | non-profit; ₹5-10K stipend only; skip
+2026-12-15 | Farmvaidya AI (LinkedIn) | agri domain; not engineering role; skip
+2026-12-15 | Learn AI by Building (LinkedIn) | volunteer/unpaid; skip
