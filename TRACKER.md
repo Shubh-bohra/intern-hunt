@@ -605,6 +605,17 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-16 | SkillsCapital (via Uplers) | Software Engineer Intern (AI/ML & Agentic AI) | Remote India | WFH STRETCH | Fit: Agentic AI + RAG + FastAPI + LangChain = TriageForge + FloatChat direct stack | https://platform.uplers.com/talent/opportunities/HR1179098084273322
 - [ ] 2026-12-16 | Mango Analytics | AI Engineer Backend | Noida | On-site FT STRETCH | Fit: Python+FastAPI+RAG+MongoDB+PostgreSQL+Gemini API = FloatChat+Tez Health exact stack; verify legitimacy | https://hiredoor.in/jobs/ai-engineer-backend-e05e58
 - [ ] 2026-12-16 | HCLTech | Analyst Generative AI | PAN India | Hybrid FT STRETCH (batch 2023-2026 only) | Fit: Python+GenAI+LLMs+LangChain+LangGraph = TriageForge+FloatChat; batch mismatch — apply with strong cover letter | https://hiredoor.in/jobs/analyst-generative-ai-990433
+- [ ] 2026-12-16 | Motorola Solutions | GenAI & Machine Learning Intern | Bengaluru | On-site | Fit: LangChain+CrewAI+AutoGen+Pandas+NumPy = TriageForge multi-agent + FloatChat ML stack; NYSE-listed MNC | https://in.linkedin.com/jobs/view/4502702606
+- [ ] 2026-12-16 | IQVIA | Intern (AI/ML) | Bengaluru | On-site | Fit: Python+ML+LLM APIs+no prior exp required explicit = Tez Health+FloatChat stack; global clinical research MNC | https://in.linkedin.com/jobs/view/4501845854
+- [ ] 2026-12-16 | Avanade | AI/ML Engineer – Generative AI | Bengaluru | On-site FT | Fit: LangChain+RAG+Gemini+MCP+vector DBs = TriageForge+FloatChat exact; Microsoft+Accenture JV; exp not stated | https://in.linkedin.com/jobs/view/4502664337
+- [ ] 2026-12-16 | OptiSol Business Solutions | Agentic AI & Data Engineer L1 | Chennai | Hybrid FT ₹8-15LPA | Fit: Claude Agent SDK+MCP+LangChain = TriageForge custom MCP server exact; official Anthropic Claude partner; Strong Freshers Welcome | https://in.linkedin.com/jobs/view/4500817073
+- [ ] 2026-12-16 | Ensignis Digital | AI/ML Intern | India | Remote STRETCH | Fit: LLM APIs+RAG+vector DBs+embeddings = FloatChat ChromaDB RAG+TriageForge exact; fully remote India; requires completed degree (Shubh is final-year) | https://in.linkedin.com/jobs/view/4501875191
+- [ ] 2026-12-16 | Ambilio | AI & DevOps Intern | Bengaluru | Hybrid STRETCH | Fit: LLM apps+agentic AI = TriageForge multi-agent; Azure/DevOps gap; final-year/recent grad explicit; 2mo → FT | https://in.linkedin.com/jobs/view/4501873513
+- [ ] 2026-12-16 | GE Vernova | Intern (AI/Automation) | Chennai | On-site STRETCH | Fit: Python+LLMs multimodal+AI/ML = Tez Health Gemini 2.0+FloatChat; global energy tech MNC; no yrs stated | https://in.linkedin.com/jobs/view/4500977840
+- [ ] 2026-12-16 | Kodo (YC) | Data Science + AI Intern | Mumbai | On-site STRETCH | Fit: FastAPI+PostgreSQL+MongoDB = FloatChat backend exact; YC-backed $14M; AI is a plus not core | https://in.linkedin.com/jobs/view/4501451604
+- [ ] 2026-12-16 | Monsoonfish Inc. | Full Stack Dev Intern (AI First) | Pune | On-site | Fit: Python+LLMs+RAG+vector DBs = FloatChat+TriageForge core; Pune on-site; ₹6-9K/mo low stipend | https://in.linkedin.com/jobs/view/4499169326
+- [ ] 2026-12-16 | Capgemini | FBS Agile Dev Team Member I | Hyderabad | On-site FT STRETCH | Fit: LangChain+ChromaDB+RAG+Hugging Face = FloatChat+TriageForge exact stack; exp framing 1-3yr entry level | https://in.linkedin.com/jobs/view/4492383895
+- [ ] 2026-12-16 | Hire Wings (stealth fintech) | AI Agent Developer | Hyderabad | On-site FT STRETCH | Fit: LangChain+LangGraph+guardrails+evals+FastAPI = TriageForge multi-agent exact; via recruiter; employer unverified | https://in.linkedin.com/jobs/view/4499926888
 
 ## Rejected by filters (routine only, do not edit)
 
@@ -1259,3 +1270,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-15 | A4G Impact Collaborative (LinkedIn) | non-profit; ₹5-10K stipend only; skip
 2026-12-15 | Farmvaidya AI (LinkedIn) | agri domain; not engineering role; skip
 2026-12-15 | Learn AI by Building (LinkedIn) | volunteer/unpaid; skip
+2026-12-16 | Cisco IT Software Engineer LinkedIn 4491804118 | experience gate: "Bachelors + 2 years OR Masters + 0 years" — minimum 2yr for Bachelor's
+2026-12-16 | Cigna Evernorth HIH Co-Op (LinkedIn) | expired — application deadline was November 16, 2026
+2026-12-16 | Red Hat Apprentice 2026 (LinkedIn) | batch mismatch — requires 2026 batch; Shubh is 2027
+2026-12-16 | Astrivya AI Engineering Intern (LinkedIn) | unpaid internship; no stipend
+2026-12-16 | JobSPhere Junior ML/AI Engineer (LinkedIn) | certificate mill — performance-based stipend; skip
+2026-12-16 | Axentriax Elevate Labs AIML Intern (LinkedIn) | certificate mill / learning platform; skip
+2026-12-16 | Maxgen Technologies Generative AI (LinkedIn) | training company only; not a real role
+2026-12-16 | Weskill (LinkedIn) | education/training platform; not a real role
+2026-12-16 | NeuraMach.AI AI Engineer Intern (Indeed, Pune) | low stipend ₹5-15K + Pune on-site; excluded
