@@ -597,12 +597,27 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-13 | Replaice.ai | AI + SDE Intern (+PPO) | Bengaluru On-site | Internship ₹30K/mo PPO ₹9LPA batch 2026-2028 | Fit: Python/FastAPI/PostgreSQL/MongoDB across all projects; JS/Node.js also on resume; AI agents/RAG mentioned | https://hiredoor.in/jobs/ai-sde-intern-ppo--53592a
 - [ ] 2026-12-13 | Binance | Accelerator - Applied AI Agent Developer | Asia Remote WFH ⚠️India eligibility unconfirmed | Internship STRETCH 3-6mo 2027 grad | Fit: LLM agents + tool-use + orchestration = TriageForge Orchestrator + 4 tools + custom MCP server | https://jobs.lever.co/binance/0b78f793-4313-4a2a-a4cb-8cbeb2bc7d7b/apply
 - [ ] 2026-12-13 | Algoleap Technologies | Junior Python with AI Engineer | Noida/Mumbai/Pune On-site | FT STRETCH 1-3yr min | Fit: Python/RAG/LLM APIs match FloatChat+TriageForge; GCP is gap; not Bengaluru/remote | https://hiredoor.in/jobs/junior-python-with-ai-engineer-448ab6
+- [ ] 2026-12-16 | Bolna AI | Voice AI Analyst Intern | Bengaluru | On-site | Fit: Voice AI debugging/STT-LLM-TTS pipeline = Tez Health voice chatbot (83% latency cut + Sarvam AI) direct match | https://hiredoor.in/jobs/voice-ai-analyst-intern-0e12f6
+- [ ] 2026-12-16 | Vivusoft Technologies | AI Engineer Intern | Bengaluru | On-site | Fit: LangChain+LangGraph+RAG+Vector DBs = TriageForge multi-agent + FloatChat ChromaDB pipeline exact stack | https://hiredoor.in/jobs/ai-engineer-intern-3980af
+- [ ] 2026-12-16 | TechNeutron | Python & AI/LLM Developer Intern | Pune | On-site | Fit: FastAPI+LangChain+LangGraph+RAG = Tez Health FastAPI + TriageForge orchestrator + FloatChat pipeline | https://hiredoor.in/jobs/python-ai-llm-developer-intern-16292a
+- [ ] 2026-12-16 | Economic Times (Bennett Coleman) | Tech/AI Intern | Noida | On-site | Fit: AI workflow prototyping = broad project portfolio; strong brand safe bet | https://hiredoor.in/jobs/tech-ai-intern-447b54
+- [ ] 2026-12-16 | Stealth Wealth-Tech Startup | Growth Engineer Intern (AI-Native) | Bengaluru | On-site STRETCH | Fit: AI-native growth engineering + LLM APIs = full-stack AI background across all projects; employer unverified | https://hiredoor.in/jobs/growth-engineer-intern-ai-native--5a32e3
+- [ ] 2026-12-16 | SkillsCapital (via Uplers) | Software Engineer Intern (AI/ML & Agentic AI) | Remote India | WFH STRETCH | Fit: Agentic AI + RAG + FastAPI + LangChain = TriageForge + FloatChat direct stack | https://platform.uplers.com/talent/opportunities/HR1179098084273322
+- [ ] 2026-12-16 | Mango Analytics | AI Engineer Backend | Noida | On-site FT STRETCH | Fit: Python+FastAPI+RAG+MongoDB+PostgreSQL+Gemini API = FloatChat+Tez Health exact stack; verify legitimacy | https://hiredoor.in/jobs/ai-engineer-backend-e05e58
+- [ ] 2026-12-16 | HCLTech | Analyst Generative AI | PAN India | Hybrid FT STRETCH (batch 2023-2026 only) | Fit: Python+GenAI+LLMs+LangChain+LangGraph = TriageForge+FloatChat; batch mismatch — apply with strong cover letter | https://hiredoor.in/jobs/analyst-generative-ai-990433
 
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
 2026-12-11 | Infer AI Applied AI Engineer (YC W23, Bengaluru FT) | experience gate: "3+ years experience required"; skip
 2026-12-11 | Crosslynx US LLC AI/ML Engineer (remote India FT) | experience gate: "2+ years experience" explicitly stated; skip
+2026-12-16 | Tradl AI Software Backend Intern (hiredoor.in) | CLOSED — posting expired Dec 12, 2026
+2026-12-16 | V-Patrol AI Python Web Backend (hiredoor.in) | too old — 29 days old, outside 7-day internship window; no AI focus
+2026-12-16 | PwC India Specialist AI/ML (hiredoor.in) | batch mismatch — posting states 2025-2026 only; Shubh is 2027
+2026-12-16 | Archiot Digital AI Intern PPO (internshala) | wrong degree — requires Civil/Mechanical/Electrical engineering, not CS
+2026-12-16 | EarnIn Gen AI Intern hiredoor URL (hiredoor.in/jobs/gen-ai-intern) | duplicate — same greenhouse link already listed in TRACKER Dec 13
+2026-12-16 | Fujitsu Research India AI/ML Intern (hiredoor.in) | unreadable — full description behind premium paywall; hard gate: cannot read full description
+2026-12-16 | LearnTube.ai Senior Backend FastAPI (hiredoor.in) | experience gate — 3 years required
 2026-12-11 | Terranox AI Fall Intern AI/ML Engineering (YC W26, San Francisco) | geography gate: San Francisco in-person only, not India-eligible; skip
 2026-12-11 | Terra API AI Engineer (YC W21, London UK FT) | recency gate: posted 2023, 3+ years old; wrong region; skip
 2026-12-11 | ProcWing AI Product Intern PPO (Bengaluru remote) | role gate: Product Management, not engineering; skip
