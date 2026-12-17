@@ -13,6 +13,9 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-17 | Interview Kickstart | Agentic AI Intern PPO | Remote India | Remote | Fit: LangChain+LangGraph+RAG+Vector DBs = TriageForge multi-agent + FloatChat ChromaDB pipeline exact match; ₹75K/mo | https://hiredoor.in/jobs/agentic-ai-intern-ppo--eb7da5
+- [ ] 2026-12-17 | ActiveLoc | AI & Workflow Automation Intern | WFH India | WFH | Fit: MCP+guardrails+PII redaction+multi-LLM routing = TriageForge guardrail layer + FloatChat fallback; ₹11-12K/mo | https://internshala.com/internship/detail/work-from-home-ai-workflow-automation-internship-at-activeloc1797329186
+- [ ] 2026-12-17 | Astrivya | AI Engineering Intern (Stretch-Unpaid) | Remote India | Remote | Fit: AI agents+LLM+MCP = TriageForge MCP server+multi-agent; unpaid open-source; 3mo | https://www.linkedin.com/jobs/view/4501149317
 - [ ] 2026-12-15 | Jobgether (partner co.) | Associate – GenAI Engineer | India | Hybrid | Fit: multi-agent workflows+RAG+final-year explicit = TriageForge Orchestrator+FloatChat ChromaDB pipeline; health benefits+certifications | https://in.linkedin.com/jobs/view/associate-genai-engineer-at-jobgether-4501418411
 - [ ] 2026-12-15 | Data Eminence | Generative AI Engineer | India | Remote | Fit: LangChain+LangGraph+FastAPI+RAG+ChromaDB/FAISS = FloatChat hybrid RAG+TriageForge exact stack; 0-2yr; contract | https://in.linkedin.com/jobs/view/generative-ai-engineer-at-data-eminence-4501217930
 - [ ] 2026-12-15 | AI Accountant | Intern-Engineering (VA) | Bengaluru | On-site | Fit: agentic workflows+Python+LLM APIs+agent frameworks = TriageForge multi-agent+MCP; final-year OK | https://in.linkedin.com/jobs/view/intern-engineering-va-at-ai-accountant-4501949460
@@ -620,6 +623,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-17 | JAGGAER Associate Developer Agentic AI (LinkedIn 4477823398) | unreadable: LinkedIn login wall; full description could not be verified; hard gate drop
+2026-12-17 | Zetheta AI Engineer Intern (LinkedIn 4500685286) | unreadable: LinkedIn login wall; full description could not be verified; hard gate drop
+2026-12-17 | TechNeutron Python & AI/LLM Developer Intern (HireDoor/agent) | location gate: Pune on-site only; not Bengaluru or remote
+2026-12-17 | Kodo Data Science + AI Intern (agent) | location gate: Mumbai on-site only; not Bengaluru or remote
+2026-12-17 | Domyn AI Engineering Intern PPO (HireDoor) | unreadable: full page behind paywall; hard gate drop
+2026-12-17 | iion AI Engineering Intern Agentic Workflows (HireDoor e1a6c8) | duplicate: same company+title as APPLIED Nov 6 (LinkedIn, [X] marked); skip
 2026-12-11 | Infer AI Applied AI Engineer (YC W23, Bengaluru FT) | experience gate: "3+ years experience required"; skip
 2026-12-11 | Crosslynx US LLC AI/ML Engineer (remote India FT) | experience gate: "2+ years experience" explicitly stated; skip
 2026-12-16 | Tradl AI Software Backend Intern (hiredoor.in) | CLOSED — posting expired Dec 12, 2026
