@@ -13,6 +13,12 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-17 | Express Analytics | Data Science Intern (Agentic AI & ML) | Remote India | Remote | Fit: MCP+LangGraph+eval harness = TriageForge exact stack; LangChain+FastAPI+PostgreSQL = FloatChat direct match; ₹10K/mo | https://in.linkedin.com/jobs/view/data-science-intern-agentic-ai-ml-at-express-analytics-4502137228
+- [ ] 2026-12-17 | Motorola Solutions | GenAI & Machine Learning Intern | Bengaluru | On-site | Fit: Agentic AI+multi-agent = TriageForge Orchestrator; LangChain production = FloatChat+TriageForge | https://in.linkedin.com/jobs/view/genai-machine-learning-intern-at-motorola-solutions-4502702606
+- [ ] 2026-12-17 | CloudZenia | AI Solution Intern | Bengaluru | On-site | Fit: LangChain+RAG+Agentic AI+Ollama = FloatChat+TriageForge direct match; ₹10K/mo 6mo | https://in.linkedin.com/jobs/view/ai-solution-intern-at-cloudzenia-4501659775
+- [ ] 2026-12-17 | Ambilio | AI & DevOps Intern | Bengaluru (remote start) | Hybrid | Fit: LLM+Agentic AI = TriageForge+FloatChat; Azure/DevOps gap; FT conversion | https://in.linkedin.com/jobs/view/ai-devops-intern-at-ambilio-4501873513
+- [ ] 2026-12-17 | Hima App | AI Developer Intern | Bengaluru | On-site | Fit: Claude Code+OpenAI Codex mandatory; Python+APIs = core stack; FT potential | https://in.linkedin.com/jobs/view/ai-developer-intern-at-hima-app-4502146643
+- [ ] 2026-12-17 | IQVIA | Intern (AI/ML) | Bengaluru | On-site | Fit: Safe MNC bet; no-experience explicitly stated; Python+AI/ML basics; healthcare context from Tez | https://in.linkedin.com/jobs/view/intern-at-iqvia-4501845854
 - [ ] 2026-12-17 | Interview Kickstart | Agentic AI Intern PPO | Remote India | Remote | Fit: LangChain+LangGraph+RAG+Vector DBs = TriageForge multi-agent + FloatChat ChromaDB pipeline exact match; ₹75K/mo | https://hiredoor.in/jobs/agentic-ai-intern-ppo--eb7da5
 - [ ] 2026-12-17 | ActiveLoc | AI & Workflow Automation Intern | WFH India | WFH | Fit: MCP+guardrails+PII redaction+multi-LLM routing = TriageForge guardrail layer + FloatChat fallback; ₹11-12K/mo | https://internshala.com/internship/detail/work-from-home-ai-workflow-automation-internship-at-activeloc1797329186
 - [ ] 2026-12-17 | Astrivya | AI Engineering Intern (Stretch-Unpaid) | Remote India | Remote | Fit: AI agents+LLM+MCP = TriageForge MCP server+multi-agent; unpaid open-source; 3mo | https://www.linkedin.com/jobs/view/4501149317
@@ -1288,3 +1294,31 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-16 | Maxgen Technologies Generative AI (LinkedIn) | training company only; not a real role
 2026-12-16 | Weskill (LinkedIn) | education/training platform; not a real role
 2026-12-16 | NeuraMach.AI AI Engineer Intern (Indeed, Pune) | low stipend ₹5-15K + Pune on-site; excluded
+2026-12-17 | EY Associate Consultant Tech Consulting (LinkedIn 4502122749) | experience gate: Backend Development "3+ years" stated
+2026-12-17 | Oxydata Software AI Full Stack Developer Remote (LinkedIn 4501874328) | experience gate: "1-5 years of hands-on production experience" explicitly stated
+2026-12-17 | Opvia Software Engineer AI Automation (LinkedIn 4499991946) | experience gate: "2-4 years" explicitly stated
+2026-12-17 | RecruitBots AI Python Developer (LinkedIn 4501894921) | experience gate: "1-3 years" stated
+2026-12-17 | Jobgether DevOps/MLOps Engineer (LinkedIn 4501416447) | experience gate: "1-2 years of professional experience" stated
+2026-12-17 | VGreen Technology AI Engineer Remote (LinkedIn 4503437933) | experience gate: minimum 1 year explicitly required
+2026-12-17 | Express Analytics AI/ML Engineer FT (LinkedIn 4502131465) | experience gate: "1-3 years" stated
+2026-12-17 | ABC Fitness Junior AI Engineer-1 (LinkedIn 4502356584) | location gate: Hyderabad on-site only; not Bengaluru or remote
+2026-12-17 | ABC Fitness Junior AI Engineer-2 (LinkedIn 4502370041) | location gate: Hyderabad on-site only
+2026-12-17 | Regal Land Clinic AI & Land Intelligence Intern (LinkedIn 4498798870) | location gate: Nashik on-site only
+2026-12-17 | Tecnod8.AI Full Stack Agentic AI Intern (LinkedIn 4502156261) | location gate: Delhi NCR/Gurgaon only
+2026-12-17 | Protoheim ML and AI Intern (LinkedIn 4502305138) | location gate: Kochi on-site only
+2026-12-17 | Seetharam Tech Services AI Engineer Intern (LinkedIn 4502347355) | location gate: Salem on-site only
+2026-12-17 | Sankar Group AI Agent Development Intern (LinkedIn 4503287854) | location gate: Gurgaon only
+2026-12-17 | Monsoonfish Full Stack Development Intern (LinkedIn 4499169326) | location gate: Pune on-site only
+2026-12-17 | Kodo Data Science + AI Intern (LinkedIn 4501451604) | location gate: Mumbai only
+2026-12-17 | Zephvion AI/Intelligence Engineer (LinkedIn 4502119623) | stipend gate: first 3 months explicitly unpaid
+2026-12-17 | Axentriax Elevate Labs AIML Intern (LinkedIn 4501124558) | low quality: certificate mill; no real skills requirement
+2026-12-17 | Talent to Job Junior AI Engineer (LinkedIn 4503484084) | low quality: performance-based stipend only; unclear employer
+2026-12-17 | JobSPhere Junior ML Engineer (LinkedIn 4503485330) | certificate mill: performance-based stipend; already rejected Dec 9
+2026-12-17 | Xander Continental Data Science Intern (LinkedIn 4502315943) | certificate mill: performance-based ₹10K
+2026-12-17 | Xander Continental ML Engineer (LinkedIn 4502343101) | certificate mill: performance-based ₹10K
+2026-12-17 | MediNex Workforce AI Intern (LinkedIn 4502116877) | staffing agency: already rejected Dec 9
+2026-12-17 | Jobs4PanIndia AI Intern (LinkedIn 4502377339) | certificate mill: performance-based ₹10K; already rejected Dec 9
+2026-12-17 | ThinkNovaa AI Intern (LinkedIn 4502359656) | certificate mill: performance-based ₹10K; already rejected Dec 9
+2026-12-17 | ThinkNovaa ML Intern (LinkedIn 4502362637) | certificate mill: performance-based ₹10K; already rejected Dec 9
+2026-12-17 | Graymatics Computer Vision AI Intern (LinkedIn 4502381125) | role gate: computer vision/video analytics focus; not AI/LLM/Python
+2026-12-17 | Arcwheel Applied ML Intern (LinkedIn 4501673950) | role gate: robotics/welding/manufacturing automation; not AI/LLM/Python
