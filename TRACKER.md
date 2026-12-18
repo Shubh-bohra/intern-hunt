@@ -13,6 +13,10 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-18 | ExamDuo.ai | Software Developer Intern - Django Backend | Remote India | Remote | Fit: production backend/SQL/APIs = Tez Health FastAPI+FloatChat; ₹20K/mo; also needs Google Form | https://in.linkedin.com/jobs/view/software-developer-intern-django-backend-at-examduo-ai-4503943554
+- [ ] 2026-12-18 | Mentorque | Software Engineer Intern | Remote | Remote | Fit: backend APIs+DB = FastAPI/Postgres work; generic JD | https://in.linkedin.com/jobs/view/software-engineer-intern-at-mentorque-4503948575
+- [ ] 2026-12-18 | SimForge | Scenario Internship | Remote | WFH | Fit: STRETCH prompt engineering/LLM validation, no-code role | https://in.linkedin.com/jobs/view/scenario-internship-remote-at-simforge-4503946261
+- [ ] 2026-12-18 | Think41 | Full Stack Development Internship | Bengaluru | On-site | Fit: GenAI shop, RAG/agents/vector DB = FloatChat+TriageForge | https://in.linkedin.com/jobs/view/full-stack-development-internship-in-bangalore-at-think41-4503005233
 - [ ] 2026-12-18 | Siemens Healthineers | AI Engineer | Bengaluru | On-site | Fit: Python+ML+NLP+healthcare = Tez Health context + Scikit-learn/Pandas stack; 0-3yr; STRETCH (less LLM) | https://www.naukri.com/job-listings-ai-engineer-siemens-healthcare-bengaluru-0-to-3-years-171226501856
 - [ ] 2026-12-18 | Novisync Solutions India | Python Developer | Bengaluru | On-site | Fit: Python backend+REST APIs = FastAPI work at Tez Health/FloatChat; 0-2yr; thin JD, check company | https://www.naukri.com/job-listings-python-developer-novisync-solutions-india-private-limited-bengaluru-0-to-2-years-171226500274
 - [ ] 2026-12-18 | Humanity Founders | AI Full Stack Engineer Intern | WFH India | WFH | Fit: FastAPI+LLM+PostgreSQL = FloatChat backend; ₹3-5K/mo; STRETCH; closes Jan 15 2027 | https://internshala.com/internship/detail/work-from-home-ai-full-stack-engineer-internship-at-humanity-founders1797396874
@@ -1291,3 +1295,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-17 | ThinkNovaa ML Intern (LinkedIn 4502362637) | certificate mill: performance-based ₹10K; already rejected Dec 9
 2026-12-17 | Graymatics Computer Vision AI Intern (LinkedIn 4502381125) | role gate: computer vision/video analytics focus; not AI/LLM/Python
 2026-12-17 | Arcwheel Applied ML Intern (LinkedIn 4501673950) | role gate: robotics/welding/manufacturing automation; not AI/LLM/Python
+2026-12-18 | Pirllabs Gen AI Engineer (LinkedIn 4501641915) | experience gate: 2-3 years
+2026-12-18 | Astra Security AI Engineer (LinkedIn 4502356603) | experience gate: 2+ years
+2026-12-18 | EloElo Applied AI Engineer Voice & TTS (LinkedIn 4502322721) | experience not stated, not fresher/intern
