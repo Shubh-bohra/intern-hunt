@@ -637,10 +637,16 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-19 | BrandStory Digital | Junior Associate - AI Agent Builder/Developer | Bengaluru | On-site | Fit: STRETCH LLM agents+RAG+FastAPI+guardrails = TriageForge+FloatChat; 1-3 yrs; agency | https://in.linkedin.com/jobs/view/junior-associate-ai-agent-builder-developer-at-brandstory-digital-4502662644
 - [ ] 2026-12-19 | SHIELD | Software Engineer (Backend) | Bengaluru | On-site | Fit: STRETCH backend+MySQL/MongoDB = FloatChat backend; Go stack gap; min 1 yr | https://in.linkedin.com/jobs/view/software-engineer-backend-at-shield-4502061822
 - [ ] 2026-12-19 | AKS Tech | AI/ML Intern | WFH (Noida) | WFH | Fit: Python+Pandas+GenAI = FloatChat+Tez Health; ₹25-30K/mo; generic IT-services JD; apply by Jan 17 2027 | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404
+- [ ] 2026-12-19 | AAVIL Inc | AI/ML - Full Stack Engineer (0-1 yr) | India | Remote | Fit: RAG/vector DB/FastAPI/agents = FloatChat+Tez Health+TriageForge; Easy Apply | https://in.linkedin.com/jobs/view/ai-ml-full-stack-engineer-remote-0-1-year-experience-at-aavil-inc-4503345977
+
 
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-19 | Amelia IT Services AI Developer Associate (LinkedIn 4504335051) | experience not stated, not fresher/intern
+2026-12-19 | ThinkNovaa / Xander Continental / Jobs4PanIndia / JobSPhere / TalentConnect intern and junior reposts (LinkedIn) | mass recruiter
+2026-12-19 | Cyclotron AI Intern (Remotive 5955990) | closed: archived
+2026-12-19 | Huzzle Remote AI Engineer (Workable B6E57F3CCA) | closed: 404
 2026-12-18 | Datafrond AI Solutions Engineer (Indeed f3cb4190ebddd176) | experience gate: needs 2-5 years
 2026-12-18 | Microcom Generative AI Engineer (HN 50723810) | experience gate: 3+ years
 2026-12-18 | IIFL AI Engineer (Naukri 171226017678) | experience gate: 2-5 years
