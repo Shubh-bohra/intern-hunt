@@ -633,6 +633,10 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-16 | Monsoonfish Inc. | Full Stack Dev Intern (AI First) | Pune | On-site | Fit: Python+LLMs+RAG+vector DBs = FloatChat+TriageForge core; Pune on-site; ₹6-9K/mo low stipend | https://in.linkedin.com/jobs/view/4499169326
 - [ ] 2026-12-16 | Capgemini | FBS Agile Dev Team Member I | Hyderabad | On-site FT STRETCH | Fit: LangChain+ChromaDB+RAG+Hugging Face = FloatChat+TriageForge exact stack; exp framing 1-3yr entry level | https://in.linkedin.com/jobs/view/4492383895
 - [ ] 2026-12-16 | Hire Wings (stealth fintech) | AI Agent Developer | Hyderabad | On-site FT STRETCH | Fit: LangChain+LangGraph+guardrails+evals+FastAPI = TriageForge multi-agent exact; via recruiter; employer unverified | https://in.linkedin.com/jobs/view/4499926888
+- [ ] 2026-12-19 | Kiksy.ai | AI Applications Engineer | Bengaluru | On-site | Fit: LangChain+LangGraph+RAG+Redis/PostgreSQL+voice agent = TriageForge+FloatChat+Tez Health; 1-2 yrs; verify company, odd contact domain | https://in.linkedin.com/jobs/view/ai-applications-engineer-at-kiksy-ai-4501687562
+- [ ] 2026-12-19 | BrandStory Digital | Junior Associate - AI Agent Builder/Developer | Bengaluru | On-site | Fit: STRETCH LLM agents+RAG+FastAPI+guardrails = TriageForge+FloatChat; 1-3 yrs; agency | https://in.linkedin.com/jobs/view/junior-associate-ai-agent-builder-developer-at-brandstory-digital-4502662644
+- [ ] 2026-12-19 | SHIELD | Software Engineer (Backend) | Bengaluru | On-site | Fit: STRETCH backend+MySQL/MongoDB = FloatChat backend; Go stack gap; min 1 yr | https://in.linkedin.com/jobs/view/software-engineer-backend-at-shield-4502061822
+- [ ] 2026-12-19 | AKS Tech | AI/ML Intern | WFH (Noida) | WFH | Fit: Python+Pandas+GenAI = FloatChat+Tez Health; ₹25-30K/mo; generic IT-services JD; apply by Jan 17 2027 | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404
 
 ## Rejected by filters (routine only, do not edit)
 
@@ -945,26 +949,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-19 | Tripmojo AI Software Engineering Intern (tracker Nov 17 entry) | company defunct: tripmojo.com domain is for sale on GoDaddy as of Nov 19
 2026-11-19 | RagaAI AI Agent Developer Intern (jobs.weekday.works/ragaai-ai-intern) | CLOSED: 410 Gone on Weekday
 2026-11-19 | Micoworks Agentic AI Engineer Intern (jobs.weekday.works/micoworks-internship---agentic-ai-engineer) | CLOSED: 404 Not Found on Weekday
-2026-11-18 | Signify Digital Traineeship (LinkedIn 4491714464, Bengaluru) | unreadable full description — linkedin.com blocked in cloud session; manual check recommended
-2026-11-18 | NURY AI/ML Model Engineer Intern (LinkedIn 4490479277, Remote) | unreadable full description — linkedin.com blocked in cloud session; manual check recommended
-2026-11-18 | thinkbridge AI-Native Product Engineer – Generalist (HireDoor f572b4, Chennai) | location gate: Chennai on-site; outside Bengaluru/Remote target; otherwise strong fit (0–2yr, LLMs/agents/Python)
-2026-11-18 | Honeywell Intern Masters AI (pt II) | degree gate: requires Master's pursuit; not Bachelor's
-2026-11-18 | Zycus Walkin AI Interns (pt II) | batch gate: 2026 graduates only; Shubh is 2027 batch
-2026-11-18 | REVERSE Cleantech Tech Intern (pt II) | profile mismatch: CV/robotics/packaging, not AI/LLM engineering
-2026-11-18 | JobSPhere ML Intern (pt II) | training-org pattern: performance-based stipend only
-2026-11-18 | Crossing Infotech ML/AI/Backend (pt II) | no verifiable web presence; prior rejection Oct 26 confirmed
-2026-11-18 | ThinkNovaa ML/AI/Backend/Full Stack (pt II) | training-org: ₹10K performance-based; college-student template
-2026-11-18 | MediNex Workforce ML/SW/Backend (pt II) | staffing agency pattern; repeated rejection
-2026-11-18 | Infineo AI Engineer Intern (pt II) | unpaid internship
-2026-11-18 | Napster Corp AI/ML (pt II) | location gate: Trivandrum on-site
-2026-11-18 | HPE Intern/External Intern (pt II) | profile mismatch: not AI-specific role
-2026-11-18 | Carrier AI/ML Intern (pt II) | location gate: Hyderabad on-site
-2026-11-18 | Bluebex Software Engineer (pt II) | location gate: Noida on-site
-2026-11-18 | The Wedding Company AI/ML Research (pt II) | degree gate: M.Tech/MS required
-2026-11-18 | Stackular AI/ML Intern Agentic AI (pt II) | location gate: Hyderabad on-site (prior rejection)
-2026-11-18 | AIONDATA AI Engineering (pt II) | location gate: Noida on-site (prior rejection Nov 15)
-2026-11-18 | NextGen Digital Solutions AI/ML (pt II) | location gate: Mumbai on-site
-2026-11-18 | Jobs4PanIndia AI/Backend (pt II) | training-org/low stipend pattern
 2026-11-21 | ThinkNovaa AI Intern (pt II) (LinkedIn 4492886353) | training-org pattern; performance-based ₹10K max stipend
 2026-11-21 | Innovfix Private Limited AI Intern (pt II) (LinkedIn 4491127886) | full description blocked/unreadable via scraper; unverifiable
 2026-11-21 | Bynry Inc FDE Intern (pt II) (LinkedIn 4492558817) | location gate: Pune on-site only
@@ -1298,3 +1282,13 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-18 | Pirllabs Gen AI Engineer (LinkedIn 4501641915) | experience gate: 2-3 years
 2026-12-18 | Astra Security AI Engineer (LinkedIn 4502356603) | experience gate: 2+ years
 2026-12-18 | EloElo Applied AI Engineer Voice & TTS (LinkedIn 4502322721) | experience not stated, not fresher/intern
+2026-12-19 | Brainwonders AI Application Engineer (LinkedIn 4503076636) | experience gate: 3+ years
+2026-12-19 | RingCentral Agentic Systems Engineer (LinkedIn 4497169809) | experience gate: 3+ years
+2026-12-19 | TE Connectivity Technology Stack Engineer (LinkedIn 4501966243) | experience gate: 3-6 years
+2026-12-19 | Google Cloud Web Application Engineer (LinkedIn 4501899528) | experience gate: 2 years
+2026-12-19 | BlueOrbit Tech Innovations Software Developer (LinkedIn 4502394237) | experience not stated, not fresher/intern
+2026-12-19 | MyCareernet Associate AI/ML Engineer (LinkedIn 4501680102) | experience not stated, not fresher/intern
+2026-12-19 | TrueOps Vision AI Intern Fresher (LinkedIn 4503445235) | location gate: Bareilly on-site
+2026-12-19 | Mercari India Internship Jan-Jun 2027 (LinkedIn 4502094632) | role gate: talent acquisition, not engineering
+2026-12-19 | Amazon SDE I Intern 2027 (LinkedIn 4502213792) | batch gate: graduation year 2028 only
+2026-12-19 | Meta Results AI Agent Development intern (Internshala 1797574474) | role gate: 1-month part-time platform testing at a training firm
