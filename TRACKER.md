@@ -13,6 +13,7 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-20 | Plumo | FDE Intern | Bengaluru (HSR) | On-site | Fit: enterprise AI agents + LLM apps = TriageForge multi-agent + Tez Health; 200+ applicants, apply early | https://in.linkedin.com/jobs/view/fde-intern-at-plumo-4502958075
 - [ ] 2026-12-20 | Wayfair | Software Engineer Intern (AI-First & GenAI) | Bengaluru | On-site | Fit: 7th-sem B.Tech CS eligible (2027 batch); GenAI+search/ML platforms+SQL/Python = FloatChat+Tez Health | https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4504392062
 - [ ] 2026-12-20 | Finflock Systems | AI Full Stack Developer Intern (WFH) | India | WFH | Fit: FastAPI+LangChain+RAG/vector DB+WebSockets = FloatChat+Tez Health; ₹14-20K/mo; 6-day week; closes Dec 25 | https://internshala.com/internship/detail/work-from-home-ai-full-stack-developer-internship-at-finflock-systems-private-limited1795589203
 - [ ] 2026-12-18 | ExamDuo.ai | Software Developer Intern - Django Backend | Remote India | Remote | Fit: production backend/SQL/APIs = Tez Health FastAPI+FloatChat; ₹20K/mo; also needs Google Form | https://in.linkedin.com/jobs/view/software-developer-intern-django-backend-at-examduo-ai-4503943554
@@ -645,6 +646,11 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-20 | Ecolab AI Engineer (LinkedIn 4488153027) | needs 2-4 years
+2026-12-20 | Flexiple AI Engineer (LinkedIn 4504353625) | needs 3-7 years
+2026-12-20 | Zimmer Biomet Agentic AI Engineer (LinkedIn 4495308828) | needs 2+ years
+2026-12-20 | 16 Alpha AI Engineer Intern (LinkedIn 4503369696) | location gate: New Delhi on-site
+2026-12-20 | Onit India AI Engineer (LinkedIn 4485895846) | experience not stated, not intern or fresher
 2026-12-20 | Weekday AI Machine Learning Engineer (Workable mr98poaxXi2o9nb19uDA8s) | unreadable: description could not be fetched
 2026-12-20 | GoTymeX Scorecard Developer ML Specialist (Workable oBH7qtAuzaUifsAorCzXQC) | unreadable: description could not be fetched
 2026-12-20 | Sherlock Senior ML Research Engineer (LinkedIn 4500583606) | title gate: Senior
