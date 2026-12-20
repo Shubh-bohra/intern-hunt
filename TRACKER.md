@@ -13,6 +13,8 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-20 | Wayfair | Software Engineer Intern (AI-First & GenAI) | Bengaluru | On-site | Fit: 7th-sem B.Tech CS eligible (2027 batch); GenAI+search/ML platforms+SQL/Python = FloatChat+Tez Health | https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4504392062
+- [ ] 2026-12-20 | Finflock Systems | AI Full Stack Developer Intern (WFH) | India | WFH | Fit: FastAPI+LangChain+RAG/vector DB+WebSockets = FloatChat+Tez Health; ₹14-20K/mo; 6-day week; closes Dec 25 | https://internshala.com/internship/detail/work-from-home-ai-full-stack-developer-internship-at-finflock-systems-private-limited1795589203
 - [ ] 2026-12-18 | ExamDuo.ai | Software Developer Intern - Django Backend | Remote India | Remote | Fit: production backend/SQL/APIs = Tez Health FastAPI+FloatChat; ₹20K/mo; also needs Google Form | https://in.linkedin.com/jobs/view/software-developer-intern-django-backend-at-examduo-ai-4503943554
 - [ ] 2026-12-18 | Mentorque | Software Engineer Intern | Remote | Remote | Fit: backend APIs+DB = FastAPI/Postgres work; generic JD | https://in.linkedin.com/jobs/view/software-engineer-intern-at-mentorque-4503948575
 - [ ] 2026-12-18 | SimForge | Scenario Internship | Remote | WFH | Fit: STRETCH prompt engineering/LLM validation, no-code role | https://in.linkedin.com/jobs/view/scenario-internship-remote-at-simforge-4503946261
@@ -643,6 +645,18 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-20 | Weekday AI Machine Learning Engineer (Workable mr98poaxXi2o9nb19uDA8s) | unreadable: description could not be fetched
+2026-12-20 | GoTymeX Scorecard Developer ML Specialist (Workable oBH7qtAuzaUifsAorCzXQC) | unreadable: description could not be fetched
+2026-12-20 | Sherlock Senior ML Research Engineer (LinkedIn 4500583606) | title gate: Senior
+2026-12-20 | Idealabs Digital Agentic AI Developer Internship (Internshala 1796794981) | location gate: Pune hybrid
+2026-12-20 | Imperion Data Systems AI Backend Platform Engineering Internship (Internshala 1795606723) | location gate: Pune hybrid
+2026-12-20 | GyanDhan AI and Automation Intern (LinkedIn 4503338850) | location gate: Noida
+2026-12-20 | Teradata CAO Innovation and Automation Intern (LinkedIn 4502968415) | location gate: Hyderabad
+2026-12-20 | Talent Corner HR Founders Office Tech Intern (LinkedIn 4502505663) | staffing agency; location gate: Mumbai
+2026-12-20 | Wonder Worth Solutions L1 Junior Machine Learner (LinkedIn 4502665757) | location gate: Vellore on-site
+2026-12-20 | NVIDIA PhD Intern AI/ML Wireless (LinkedIn 4460088429) | degree gate: PhD only
+2026-12-20 | Google Research Scientist PhD Intern (LinkedIn 4502927918) | degree gate: PhD only
+2026-12-20 | Macquarie 2027 Summer Internship Program (LinkedIn 4500368779) | other: finance/risk roles, not a target role
 2026-12-19 | Amelia IT Services AI Developer Associate (LinkedIn 4504335051) | experience not stated, not fresher/intern
 2026-12-19 | ThinkNovaa / Xander Continental / Jobs4PanIndia / JobSPhere / TalentConnect intern and junior reposts (LinkedIn) | mass recruiter
 2026-12-19 | Cyclotron AI Intern (Remotive 5955990) | closed: archived
@@ -945,16 +959,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-20 | Flex Associate Software Engineer Chennai (hiredoor.in/jobs/associate-software-engineer-it-374ed8) | location gate: Chennai on-site
 2026-11-20 | Unloq® Moonshot AI Engineer Decision Engine (LinkedIn 4492729642) | institution restriction: IIT/IIIT/NIT/BITS + JEE rank <1000 + CGPA 8.5+ required
 2026-11-20 | Swik AI Engineer Intern IIT Grads (LinkedIn 4492771471) | institution restriction: IIT Grads only
-2026-11-19 | HPE AI Research Lab Intern (LinkedIn 4490602573, Bengaluru) | experience gate: PhD/Research degree required
-2026-11-19 | Sankar Group AI Agent Internship Bhubaneswar (LinkedIn 4492231816 & 4492227926) | location gate: Bhubaneswar on-site only; outside Bengaluru/Remote target
-2026-11-19 | Lexsi Labs AI Research Intern (hiredoor.in/jobs/ai-research-intern-3da93e) | CLOSED: role closed Nov 15, 2026 (batch was 2026/2028 anyway)
-2026-11-19 | Thermo Fisher IT Intern – Business Analyst Salesforce & AI (hiredoor.in/jobs/it-intern-business-analyst-salesforce-ai--5d1581) | title gate: Business Analyst/Salesforce role, not AI engineering
-2026-11-19 | KronosX AI Research Engineer Intern (jobs.weekday.works/ai-research-engineer-intern-at-kronosx-ai-4385831237) | batch gate: 2025/2026 graduates only; Shubh is 2027
-2026-11-19 | VE3 LLM Engineering Intern (globaltalentjobs.technation.io) | recency gate: posted Feb 2026 (9+ months old)
-2026-11-19 | AGRATI Tech Labs AI Engineer Intern | unverifiable: no online presence found, careers page unavailable
-2026-11-19 | Tripmojo AI Software Engineering Intern (tracker Nov 17 entry) | company defunct: tripmojo.com domain is for sale on GoDaddy as of Nov 19
-2026-11-19 | RagaAI AI Agent Developer Intern (jobs.weekday.works/ragaai-ai-intern) | CLOSED: 410 Gone on Weekday
-2026-11-19 | Micoworks Agentic AI Engineer Intern (jobs.weekday.works/micoworks-internship---agentic-ai-engineer) | CLOSED: 404 Not Found on Weekday
 2026-11-21 | ThinkNovaa AI Intern (pt II) (LinkedIn 4492886353) | training-org pattern; performance-based ₹10K max stipend
 2026-11-21 | Innovfix Private Limited AI Intern (pt II) (LinkedIn 4491127886) | full description blocked/unreadable via scraper; unverifiable
 2026-11-21 | Bynry Inc FDE Intern (pt II) (LinkedIn 4492558817) | location gate: Pune on-site only
