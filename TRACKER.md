@@ -647,11 +647,24 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 - [ ] 2026-12-19 | SHIELD | Software Engineer (Backend) | Bengaluru | On-site | Fit: STRETCH backend+MySQL/MongoDB = FloatChat backend; Go stack gap; min 1 yr | https://in.linkedin.com/jobs/view/software-engineer-backend-at-shield-4502061822
 - [ ] 2026-12-19 | AKS Tech | AI/ML Intern | WFH (Noida) | WFH | Fit: Python+Pandas+GenAI = FloatChat+Tez Health; ₹25-30K/mo; generic IT-services JD; apply by Jan 17 2027 | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404
 - [ ] 2026-12-19 | AAVIL Inc | AI/ML - Full Stack Engineer (0-1 yr) | India | Remote | Fit: RAG/vector DB/FastAPI/agents = FloatChat+Tez Health+TriageForge; Easy Apply | https://in.linkedin.com/jobs/view/ai-ml-full-stack-engineer-remote-0-1-year-experience-at-aavil-inc-4503345977
+- [ ] 2026-12-21 | ValueNexus | Forward Deployed Engineer Intern | Bengaluru | Not stated | Fit: MCP+tool calling+evals+PII masking = TriageForge MCP server+guardrails+eval harness; FT offer after internship; small 2024 startup, verify | https://in.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-valuenexus-4503663629
+- [ ] 2026-12-21 | Autodesk | Software Engineer - Intelligent Experiences | Bengaluru | Not stated | Fit: entry-level, little or no experience; AI features via APIs = Tez Health FastAPI+Gemini integration; check batch eligibility | https://in.linkedin.com/jobs/view/software-engineer-intelligent-experiences-at-autodesk-4503668667
+- [ ] 2026-12-21 | Unscene | Software Engineer (Remote) | Remote (Mumbai office) | Remote | Fit: STRETCH backend+PostgreSQL/MongoDB+LLM APIs; Shopify e-commerce focus; 1-2 yrs; Rs35K/mo; Tally form apply | https://in.linkedin.com/jobs/view/software-engineer-remote-at-unscene-4500740029
+- [ ] 2026-12-21 | YASH Technologies | Trainee - AI Job | Bengaluru | Not stated | Fit: STRETCH agents+MCP+RAG+vector DB = TriageForge+FloatChat; generic IT-services JD; experience not stated | https://in.linkedin.com/jobs/view/trainee-ai-job-at-yash-technologies-4503662659
 
 
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-21 | MSD Associate Specialist AI Engineer Agentic Products-FDE (LinkedIn 4503973673) | needs 2-3 years
+2026-12-21 | Applied Systems AI/Software Engineer (LinkedIn 4501472836) | needs 3-5 years
+2026-12-21 | Crewlia Associate Forward Deployed Engineer (LinkedIn 4504582316) | experience not stated, not intern/fresher
+2026-12-21 | Visteon AI Forward Deployed Engineer (LinkedIn 4486973631) | experience not stated, not intern/fresher
+2026-12-21 | Tether Machine Learning Engineer Intern (LinkedIn 4503996771) | requires PhD enrolment
+2026-12-21 | Zycus Agentic AI Research Engineer (LinkedIn 4504559813) | M.Tech/PhD only
+2026-12-21 | Cornerstone OnDemand Associate AI Engineer (LinkedIn 4504525750) | location gate: Hyderabad
+2026-12-21 | Scoutit Generative AI Engineer (LinkedIn 4503645737) | location gate: Chennai/Hyderabad; staffing style
+2026-12-21 | Galaxigo AI Chatbot & Automation Engineer (LinkedIn 4502574789) | location gate: New Delhi; 1-3 yrs
 2026-12-21 | Adorebits Generative AI Engineer Intern (LinkedIn 4502844314) | unreadable: page blocked
 2026-12-21 | Parspec Software Engineer 1 Backend (LinkedIn 4491702018) | posted 2026-11-17, over 14 days; wants leadership
 2026-12-21 | Potpie AI Forward-Deployed Engineer (LinkedIn 4498569736) | posted 2026-12-04, over 14 days; customer-site deployment
