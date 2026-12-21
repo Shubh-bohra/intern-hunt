@@ -13,6 +13,12 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-21 | SolvusAI Technologies | AI Engineer Intern (Remote) | Remote India | Remote | Fit: FastAPI+WebSockets+LLM structured outputs+MongoDB = Tez Health+FloatChat; ₹8-10K/mo, full-time commitment, 0-1 yr | http://in.indeed.com/job/ai-engineer-intern-949c63b33cc26e2b
+- [ ] 2026-12-21 | Seekho | AI Intern - 6 Months Onsite Internship | Bengaluru | On-site | Fit: agents+evals+guardrails+Indian-language AI = TriageForge+Tez Health; final-year eligible, PPO | https://jobs.workable.com/view/tb66PjA8tooJzzB7x5Grcr/ai-intern---6-months-onsite-internship-in-bengaluru-at-seekho
+- [ ] 2026-12-21 | Accenture in India | AI/ML Computational Science Analyst (RDE Developer) | Bengaluru | On-site | Fit: LangChain+LangGraph+MCP+RAG+guardrails = TriageForge+FloatChat; 1-2 yrs; full-time | https://in.linkedin.com/jobs/view/ai-ml-computational-science-analyst-at-accenture-in-india-4502064443
+- [ ] 2026-12-21 | Zoca | Forward Deployed Engineer | Bengaluru | Not stated | Fit: STRETCH Python+APIs+SQL, customer-facing; 1-2 yrs; Accel-backed | https://in.linkedin.com/jobs/view/forward-deployed-engineer-at-zoca-4500127371
+- [ ] 2026-12-21 | AppXcess Technologies | Forward Deployed Engineer - AI & Full Stack | Remote | Remote | Fit: STRETCH RAG+MCP+multi-agent+guardrails = TriageForge; heavy DevOps/GPU gap; 1-5 yrs; verify company | https://in.linkedin.com/jobs/view/forward-deployed-engineer-%E2%80%93-ai-full-stack-aws-nvidia-gpu-devsecops-remote-at-appxcess-technologies-4503386406
+- [ ] 2026-12-21 | Curriculum Associates | Intern (Software Engineer) | Bengaluru | On-site | Fit: SAFE mentored SDE intern, light AI; says recently completed degree, check eligibility | https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1
 - [ ] 2026-12-20 | Plumo | FDE Intern | Bengaluru (HSR) | On-site | Fit: enterprise AI agents + LLM apps = TriageForge multi-agent + Tez Health; 200+ applicants, apply early | https://in.linkedin.com/jobs/view/fde-intern-at-plumo-4502958075
 - [ ] 2026-12-20 | Wayfair | Software Engineer Intern (AI-First & GenAI) | Bengaluru | On-site | Fit: 7th-sem B.Tech CS eligible (2027 batch); GenAI+search/ML platforms+SQL/Python = FloatChat+Tez Health | https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4504392062
 - [ ] 2026-12-20 | Finflock Systems | AI Full Stack Developer Intern (WFH) | India | WFH | Fit: FastAPI+LangChain+RAG/vector DB+WebSockets = FloatChat+Tez Health; ₹14-20K/mo; 6-day week; closes Dec 25 | https://internshala.com/internship/detail/work-from-home-ai-full-stack-developer-internship-at-finflock-systems-private-limited1795589203
@@ -646,6 +652,15 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-21 | Adorebits Generative AI Engineer Intern (LinkedIn 4502844314) | unreadable: page blocked
+2026-12-21 | Parspec Software Engineer 1 Backend (LinkedIn 4491702018) | posted 2026-11-17, over 14 days; wants leadership
+2026-12-21 | Potpie AI Forward-Deployed Engineer (LinkedIn 4498569736) | posted 2026-12-04, over 14 days; customer-site deployment
+2026-12-21 | TalentRabbit Associate Software Engineer (LinkedIn 4502829244) | staffing agency
+2026-12-21 | Onified.ai AI/ML Intern (LinkedIn 4499302992) | location gate: Gurugram
+2026-12-21 | Farmvaidya AI Intern (LinkedIn 4497920728) | location gate: Hyderabad
+2026-12-21 | NextGen Digital Solutions AI/ML Intern (LinkedIn 4491129578) | location gate: Mumbai
+2026-12-21 | ReleaseIQ Intern AI Engineer (Indeed d10ba40d8c4a4c3f) | location gate: Chennai
+2026-12-21 | Cummins AI Engineer (Indeed c224b0f75d10a7dc) | location gate: Pune
 2026-12-20 | Ecolab AI Engineer (LinkedIn 4488153027) | needs 2-4 years
 2026-12-20 | Flexiple AI Engineer (LinkedIn 4504353625) | needs 3-7 years
 2026-12-20 | Zimmer Biomet Agentic AI Engineer (LinkedIn 4495308828) | needs 2+ years
@@ -948,23 +963,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-21 | Milestone Technologies AI Intern | company website mismatch (milestonetech.com = US IT procurement); employer verification pending; cannot verify
 2026-11-21 | Network of Creative Thinkers AI Tinkerer Intern | insufficient description; design agency; only "Communication" skill listed
 2026-11-21 | Icertis Intern AI Engineering | location gate: Pune WFO 5 days/week only
-2026-11-20 | Wayam AI AI Engineering Intern PPO (hiredoor.in/jobs/ai-engineering-intern-ppo--c95442) | batch gate: 2026/2028 only; Shubh is 2027
-2026-11-20 | eTeam AI Engineering Intern PPO (hiredoor.in/jobs/ai-engineering-intern-ppo--7162c3) | experience gate: "Prior Full-Time AI/ML Internship Required"
-2026-11-20 | Coinbase Machine Learning Engineer (hiredoor.in/jobs/machine-learning-engineer-ea5af0) | experience gate: 2+ years required
-2026-11-20 | Poshmark Machine Learning Engineer Chennai (hiredoor.in/jobs/machine-learning-engineer-738019) | experience gate: 2+ years required
-2026-11-20 | Cisco AI Operations Engineer Bengaluru (hiredoor.in/jobs/ai-operations-engineer-2500cd) | experience gate: Bachelor's + 2 years required
-2026-11-20 | Nestack Technologies Tech Intern Hyderabad (hiredoor.in/jobs/tech-intern-full-stack-data-devops-cybersecurity--eda9ea) | location gate: Hyderabad on-site
-2026-11-20 | Crowe MSFT AI Business Solutions Technical Intern Hyderabad | location gate: Hyderabad on-site
-2026-11-20 | Thelios AI Machine Learning Intern Pune (hiredoor.in/jobs/machine-learning-intern-fbd220) | location gate: Pune on-site
-2026-11-20 | Robic Rufarm India Software & AI Internship Hyderabad (hiredoor.in/jobs/software-ai-internship-program-3437fa) | location gate + unpaid
-2026-11-20 | CynLr Fresher or Internship Roles Bengaluru (hiredoor.in/jobs/fresher-or-internship-roles-b8ec9a) | profile mismatch: generic title, no AI scope stated
-2026-11-20 | Wabtec Test Engineer Specialist Bengaluru (hiredoor.in/jobs/test-engineer-specialist-automation-45d34e) | profile mismatch: test automation, not AI/ML
-2026-11-20 | Level AI Analyst Noida (hiredoor.in/jobs/ai-analyst-443ae4) | location gate: Noida on-site
-2026-11-20 | Dendrite.ai Data Scientist Intern (hiredoor.in/jobs/data-scientist-intern-masters-ph-d-candidates--7d06f1) | experience gate: Masters/PhD candidates required
-2026-11-20 | Daloopa Software Engineering Intern PPO (hiredoor.in/jobs/software-engineering-intern-ppo--e88bfb) | profile mismatch: generic SWE (Python/TS/React/SQL), no AI/ML scope
-2026-11-20 | Flex Associate Software Engineer Chennai (hiredoor.in/jobs/associate-software-engineer-it-374ed8) | location gate: Chennai on-site
-2026-11-20 | Unloq® Moonshot AI Engineer Decision Engine (LinkedIn 4492729642) | institution restriction: IIT/IIIT/NIT/BITS + JEE rank <1000 + CGPA 8.5+ required
-2026-11-20 | Swik AI Engineer Intern IIT Grads (LinkedIn 4492771471) | institution restriction: IIT Grads only
 2026-11-21 | ThinkNovaa AI Intern (pt II) (LinkedIn 4492886353) | training-org pattern; performance-based ₹10K max stipend
 2026-11-21 | Innovfix Private Limited AI Intern (pt II) (LinkedIn 4491127886) | full description blocked/unreadable via scraper; unverifiable
 2026-11-21 | Bynry Inc FDE Intern (pt II) (LinkedIn 4492558817) | location gate: Pune on-site only
