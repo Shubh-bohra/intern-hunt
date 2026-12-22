@@ -14,6 +14,13 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-22 | Plex (PlexHQ) | AI Engineer | Bengaluru | On-site | Fit: LLM workflows+RAG+agents+evals+PostgreSQL = TriageForge+FloatChat; needs 1+ yr (internships count) | https://in.linkedin.com/jobs/view/ai-engineer-at-plex-4503108692
+- [ ] 2026-12-22 | Lyzr AI | Core Engineer | Bengaluru | Not stated | Fit: agent runtime+guardrails+eval harness+FastAPI+MongoDB = TriageForge+Tez Health; 1-4 yrs band, AWS gap | https://in.linkedin.com/jobs/view/core-engineer-at-lyzr-ai-4504457197
+- [ ] 2026-12-22 | Think41 | Full Stack Development Internship | Bengaluru | Not stated | Fit: GenAI RAG+agents+evals startup (HashedIn founders) = TriageForge+FloatChat; frontend gap | https://in.linkedin.com/jobs/view/full-stack-development-internship-in-bangalore-at-think41-4503005233
+- [ ] 2026-12-22 | Curriculum Associates | Intern (Software Engineer) | Bengaluru | Not stated | Fit: SAFE; product co, fundamentals+Python/SQL+LLM API projects; general SWE | https://in.linkedin.com/jobs/view/intern-software-engineer-at-curriculum-associates-4503108576
+- [ ] 2026-12-22 | GenoAI Software | AI Engineer internship (listed as Full Stack Engineer) | Bengaluru co | Remote | Fit: STRETCH; NLP+embeddings+Python = FloatChat; title mismatch, no stipend shown | https://in.linkedin.com/jobs/view/full-stack-engineer-at-genoai-software-private-limited-4503629895
+- [ ] 2026-12-22 | SYplat Labs | AI & Cloud Engineering Intern | India | Not stated | Fit: STRETCH; AI agents+RAG+evals = TriageForge; Azure/SAP BTP gap; final-year eligible, FT conversion | https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4502869413
+---
 - [ ] 2026-12-21 | Seekho | AI Intern - 6 Months Onsite Internship | Bengaluru | On-site | Fit: agents+evals+guardrails+Indian-language AI = TriageForge+Tez Health; final-year eligible, PPO | https://jobs.workable.com/view/tb66PjA8tooJzzB7x5Grcr/ai-intern---6-months-onsite-internship-in-bengaluru-at-seekho
 - [ ] 2026-12-17 | Ambilio | AI & DevOps Intern | Bengaluru (remote start) | Hybrid | Fit: LLM+Agentic AI = TriageForge+FloatChat; Azure/DevOps gap; FT conversion | https://in.linkedin.com/jobs/view/ai-devops-intern-at-ambilio-4501873513
 - [ ] 2026-12-17 | Interview Kickstart | Agentic AI Intern PPO | Remote India | Remote | Fit: LangChain+LangGraph+RAG+Vector DBs = TriageForge multi-agent + FloatChat ChromaDB pipeline exact match; ₹75K/mo | https://hiredoor.in/jobs/agentic-ai-intern-ppo--eb7da5
@@ -548,6 +555,16 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-22 | Archer LLM Model Developer (LinkedIn 4503398476) | needs 2-4 years
+2026-12-22 | Sherlock Senior ML Research Engineer (LinkedIn 4500583606) | title: Senior
+2026-12-22 | SuperKalam (YC) AI Applied Engineer Voice-first Internship | closed (404)
+2026-12-22 | red6.ai AI Engineer Intern (wellfound 4797056) | closed
+2026-12-22 | Third AI AI Engineer (Naukri 181226501368) | unreadable, 1-4 yrs
+2026-12-22 | Ascendion Python AI Engineer (foundit 70358198) | unreadable, IT services
+2026-12-22 | Clifyx Technology AI Engineer x2 + Agentic AI Engineer (Naukri) | staffing/consulting
+2026-12-22 | Hack And Grow Consultancy AI Engineer (Naukri 161226019676) | staffing/consulting
+2026-12-22 | Blackcoffer AI Engineer (LinkedIn 4504429695) | experience not stated, no intern/fresher wording
+2026-12-22 | Ciffly Forward Deployment Engineer Intern (LinkedIn 4503687012) | unpaid, work type unverified
 2026-12-22 | Ecolab AI Engineer (LinkedIn 4488153027) | needs 2-4 years
 2026-12-22 | Optum India Associate AI/ML Engineer (LinkedIn 4505100895) | needs 3+ years
 2026-12-22 | Konovo Software Engineer (LinkedIn 4504110671) | needs 3-5 years
