@@ -13,6 +13,13 @@ draw a line after every day's run
 ## To apply / applied
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
+- [ ] 2026-12-22 | RecruitBots AI | Python Developer (AI) | Remote India | Remote | Fit: FastAPI+LLM API integration w/ retries+fallbacks+PostgreSQL/vector DB = Tez Health+FloatChat; 1-3 yrs (stretch for fresher); verify company; Rs6-12 LPA | https://in.linkedin.com/jobs/view/python-developer-ai-at-recruitbots-ai-4501894921
+- [ ] 2026-12-22 | Canonical | Software Engineer - Python - Cloud - graduate level | Remote (listed Argentina) | Remote | Fit: STRETCH strong Python, Ubuntu cloud images; experience not stated; India eligibility unconfirmed | https://ar.linkedin.com/jobs/view/software-engineer-python-cloud-graduate-level-at-canonical-4433358937
+- [ ] 2026-12-22 | Saturn Labs | Machine Learning Researcher | Bengaluru | Not stated | Fit: STRETCH ML fundamentals; computer vision/robotics gap; 0-3 yrs | https://in.linkedin.com/jobs/view/machine-learning-researcher-at-saturn-labs-4502041349
+- [ ] 2026-12-22 | Honeywell Technologies | Software Engr I | Bengaluru | Not stated | Fit: STRETCH Java+Spring Boot; React/.NET industrial software, no AI; 1+ yrs | https://in.linkedin.com/jobs/view/software-engr-i-at-honeywell-technologies-4495514388
+- [ ] 2026-12-22 | peopleHum | Agentic AI Java Developer (Backend) | Bengaluru | Not stated | Fit: SAFE 0-1 yrs; Java/Spring Boot+LLM orchestration/RAG/agents = TriageForge+FloatChat | https://in.linkedin.com/jobs/view/agentic-ai-java-developer-at-peoplehum-4501687269
+- [ ] 2026-12-22 | Target | Engineer - Target India | Bengaluru East | Not stated | Fit: SAFE Fortune 50 brand; generic SWE, no AI angle; 1+ yrs | https://in.linkedin.com/jobs/view/engineer-target-india-at-target-4503667479
+---
 - [ ] 2026-12-21 | SolvusAI Technologies | AI Engineer Intern (Remote) | Remote India | Remote | Fit: FastAPI+WebSockets+LLM structured outputs+MongoDB = Tez Health+FloatChat; ₹8-10K/mo, full-time commitment, 0-1 yr | http://in.indeed.com/job/ai-engineer-intern-949c63b33cc26e2b
 - [ ] 2026-12-21 | Seekho | AI Intern - 6 Months Onsite Internship | Bengaluru | On-site | Fit: agents+evals+guardrails+Indian-language AI = TriageForge+Tez Health; final-year eligible, PPO | https://jobs.workable.com/view/tb66PjA8tooJzzB7x5Grcr/ai-intern---6-months-onsite-internship-in-bengaluru-at-seekho
 - [ ] 2026-12-21 | Accenture in India | AI/ML Computational Science Analyst (RDE Developer) | Bengaluru | On-site | Fit: LangChain+LangGraph+MCP+RAG+guardrails = TriageForge+FloatChat; 1-2 yrs; full-time | https://in.linkedin.com/jobs/view/ai-ml-computational-science-analyst-at-accenture-in-india-4502064443
@@ -656,6 +663,34 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-22 | Ecolab AI Engineer (LinkedIn 4488153027) | needs 2-4 years
+2026-12-22 | Optum India Associate AI/ML Engineer (LinkedIn 4505100895) | needs 3+ years
+2026-12-22 | Konovo Software Engineer (LinkedIn 4504110671) | needs 3-5 years
+2026-12-22 | Equifax AI Engineer - Intermediate (LinkedIn 4495092744) | needs 2+ years
+2026-12-22 | Zimmer Biomet Agentic AI Engineer (LinkedIn 4495308828) | needs 2+ years
+2026-12-22 | Flexiple AI Engineer Healthcare RCM (LinkedIn 4504819141) | needs 2-5 years
+2026-12-22 | Creativ Technologies AI Engineer (LinkedIn 4504515620) | needs 3-6 years
+2026-12-22 | Cisco Software Engineer Delivery Platform (LinkedIn 4442560017) | needs 2 years
+2026-12-22 | JioStar SDE II (LinkedIn 4494533103) | needs 2-4 years
+2026-12-22 | Amazon SDE II UTR Tech + Global Trade (LinkedIn 4503259008, 4503755271) | needs 3+ years
+2026-12-22 | HuntingCube SDE2 (LinkedIn 4503741938) | needs 2-4 years
+2026-12-22 | Deloitte Microservices Java SE II (LinkedIn 4424689169) | needs 4-7 years
+2026-12-22 | Citi Java Full Stack Developer (LinkedIn 4502968273) | needs 2 years
+2026-12-22 | EloElo Applied AI Engineer Integrations (LinkedIn 4502335116) | experience not stated, not intern/fresher
+2026-12-22 | BairesDev AI Engineer Remote (LinkedIn 4504070349) | experience not stated, not intern/fresher
+2026-12-22 | Goldman Sachs Associate Software Engineering (LinkedIn 4502117690) | experience not stated, not intern/fresher
+2026-12-22 | VGreenTek AI Engineer 100% Remote (LinkedIn 4503437933) | staffing agency, 6-month contract
+2026-12-22 | Jobgether AI Engineer Computer Vision (LinkedIn 4502095553) | recruiter/aggregator
+2026-12-22 | Gini Talent Junior Software Engineer x2 (LinkedIn 4504584471, 4504592121) | staffing agency
+2026-12-22 | Farooq77/micro1 Associate Forward Deployed Engineer (LinkedIn 4503345553) | talent platform, hourly contract, eligibility unspecified
+2026-12-22 | Alignerr Machine Learning Engineer (LinkedIn 4503023604) | data-labeling contract, not an engineering role
+2026-12-22 | Info Origin Gen AI Developer (LinkedIn 4503983803) | location gate: Dehradun
+2026-12-22 | Brio Technologies AI Engineer LLM Research (LinkedIn 4504566776) | location gate: Hyderabad
+2026-12-22 | NIIT Associate Software Engineer (LinkedIn 4503997746) | location gate: Gurugram, contract
+2026-12-22 | Red Hat Apprentice Associate Data Scientist (LinkedIn 4501463554) | location gate: Pune
+2026-12-22 | Oracle Core Infrastructure Engineer 2 (LinkedIn 4504320574) | role out of scope (infra security)
+2026-12-22 | Valura.AI AI Engineering Intern Python (careers.valura.ai) | posting dated 27 Jul 2026, stale; already tracked
+2026-12-22 | ThinkNovaa Backend/AI/ML/Full Stack Intern + Jobs4PanIndia AI/Backend/DS Intern + JobSPhere Junior AI Engineer (LinkedIn) | mass recruiter / certificate mill, already rejected
 2026-12-21 | MSD Associate Specialist AI Engineer Agentic Products-FDE (LinkedIn 4503973673) | needs 2-3 years
 2026-12-21 | Applied Systems AI/Software Engineer (LinkedIn 4501472836) | needs 3-5 years
 2026-12-21 | Crewlia Associate Forward Deployed Engineer (LinkedIn 4504582316) | experience not stated, not intern/fresher
@@ -966,51 +1001,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-23 | Gravity AI AI Engineer FT | Wellfound | ₹3-5L PA annual too low for FT
 2026-11-23 | Volga Partners AI/ML Engineer Production AI & LLM Systems | WeWorkRemotely | 3+ years required (fails ≤1yr gate)
 2026-11-23 | Samora AI YC W26 Prompt Engineering Intern | Foundit | Posted March 2026 (8 months stale)
-2026-11-21 | ThinkNovaa ML Intern | performance-based stipend only (₹10K max); training org pattern
-2026-11-21 | Swik AI Engineer Intern | institution restriction: "IIT Grads" only
-2026-11-21 | Sorsiri SWE Intern | unpaid internship
-2026-11-21 | Axentriax by Elevate Labs AI & ML Intern | training org (Elevate Labs brand)
-2026-11-21 | Unloq® Moonshot Internship AI Engineer | institution restriction: IIT/IIIT/NIT/BITS + JEE rank under 1,000 required
-2026-11-21 | Bravens Inc. Backend Agent Engineer AI/Agentic Automation | batch gate: 2023–2026 only; Shubh is 2027
-2026-11-21 | Vianaar Homes AI Forward Deployed Engineer Intern | location gate: Delhi on-site only
-2026-11-21 | Milestone Technologies AI Intern | company website mismatch (milestonetech.com = US IT procurement); employer verification pending; cannot verify
-2026-11-21 | Network of Creative Thinkers AI Tinkerer Intern | insufficient description; design agency; only "Communication" skill listed
-2026-11-21 | Icertis Intern AI Engineering | location gate: Pune WFO 5 days/week only
-2026-11-21 | ThinkNovaa AI Intern (pt II) (LinkedIn 4492886353) | training-org pattern; performance-based ₹10K max stipend
-2026-11-21 | Innovfix Private Limited AI Intern (pt II) (LinkedIn 4491127886) | full description blocked/unreadable via scraper; unverifiable
-2026-11-21 | Bynry Inc FDE Intern (pt II) (LinkedIn 4492558817) | location gate: Pune on-site only
-2026-11-21 | Qelp AI Research Intern (pt II) (LinkedIn 4492574021) | location gate: Guwahati on-site only
-2026-11-21 | Arvya Technologies AI Engineer Intern (pt II) (LinkedIn 4491900473) | location gate: Vijayawada on-site only
-2026-11-21 | Duck Creek Technologies Associate SWE (pt II) (LinkedIn 4483435561) | recency gate: posted Oct 30 (22 days old); exceeds 14-day FT gate
-2026-11-21 | Agoda SWE Internship 2027 (pt II) (LinkedIn 4492551807) | location gate: Gurgaon on-site only
-2026-11-21 | Crazy for Success Foundation AI Prompt Engineer (pt II) (LinkedIn 4493236317) | NGO; Pune on-site only
-2026-11-21 | Futureacad AI Agent Developer Intern (pt II) (zohorecruit.in) | experience gate: 0-5 years listed; exceeds 1-year max gate
-2026-11-21 | LegalSeva.org AI Agent Development (pt II) (Internshala) | recency gate: posted 3 weeks ago; exceeds 7-day internship gate
-2026-11-21 | Zenith AI Agent Development (pt II) (Internshala) | stipend gate: Rs.1,000-2,000/mo too low
-2026-11-21 | Enlight Lab AI Engineer Intern (pt II) (Internshala) | recency gate: posted 3 weeks ago; exceeds 7-day internship gate
-2026-11-21 | SmartBridge Educational Services Generative AI Intern (pt II) (Internshala) | on-site description despite WFH listing; educational company pattern
-2026-11-21 | TZURONI LTD. AI Agent Development (pt II) (Internshala) | recency gate: posted 2 weeks ago; exceeds 7-day internship gate
-2026-11-21 | Queens Of Change Foundation AI Agent Development (pt II) (Internshala) | stipend gate: unpaid
-2026-11-21 | myinternships.in AI Agent Engineer Intern batch (pt II) | synthetic/template listings for HDFC AMC, ICICI Prudential, Ola Cabs, SuperGaming etc.; apply links redirect to myinternships.in internal pages only; unverifiable
-2026-11-21 | Metasys AI/ML Engineer Internship (pt II) (himalayas.app) | recency gate: posted Oct 24 (28 days old); exceeds 7-day internship gate
-2026-11-21 | Snezzi AI Visibility Engineer Intern (pt II) (himalayas.app) | recency gate: posted Oct 13 (39 days old); exceeds 7-day internship gate
-2026-11-21 | Sankar Group AI Agent Dev Intern (pt II) (LinkedIn/Internshala) | location gate: Bhubaneswar hybrid only; not WFH/Bengaluru
-2026-11-21 | SoftwareBrio AI Engineer Internship Paid (pt II) (LinkedIn) | location gate: Indore, MP on-site
-2026-11-21 | LEAD Group Product Intern Fluento (pt II) (LinkedIn) | profile mismatch: Product internship, not AI engineering
-2026-11-21 | Napster Corp Junior AI Solutions Architect (pt II) (LinkedIn) | location gate: Thiruvananthapuram on-site
-2026-11-21 | Honasa Consumer Analytics AI Engineer (pt II) (LinkedIn) | profile mismatch: FMCG analytics, not LLM/agentic engineering
-2026-11-21 | Optum Associate AI ML Engineer (pt II) (LinkedIn) | location gate: Noida on-site
-2026-11-21 | Qualcomm Associate Engineer CAD AI ML (pt II) (LinkedIn) | specialty mismatch: chip design AI (CAD), not LLM/agentic
-2026-11-21 | KLA Eng AI (pt II) (LinkedIn) | location gate: Chennai + semiconductor equipment specialty
-2026-11-21 | PayPal MLE Fraud Crypto Debit (pt II) (LinkedIn) | specialty mismatch: financial fraud ML; Bengaluru + Chennai; likely 2+ yr experience
-2026-11-21 | Jobgether MLE (pt II) (LinkedIn) | type: job aggregator, not direct employer
-2026-11-21 | Joblet-AI Fullstack SWE (pt II) (LinkedIn) | experience gate: senior role 5-7 yr; fresher version unconfirmed
-2026-11-21 | Albertsons Advanced Engineer AI Agentic (pt II) (LinkedIn) | title gate: "Advanced Engineer" = senior level
-2026-11-21 | HuntingCube Associate ML Engineer (pt II) (LinkedIn) | location gate: Itanagar, Arunachal Pradesh (non-remote)
-2026-11-21 | NTT DATA Associate Engineer AI services (pt II) (LinkedIn) | location gate: Chennai on-site
-2026-11-21 | Fujitsu AI Automation Solutions Developer (pt II) (LinkedIn) | experience unconfirmed; consulting focus; Bangalore + Chennai
-2026-11-21 | TerraTern AI Engineer Bengaluru (pt II) (LinkedIn) | requirements unverifiable this run; unknown company
-2026-11-21 | Data Eminence AI ML Engineer India (pt II) (LinkedIn) | completely unknown company; requirements unverifiable
 2026-11-22 | Talent to Job ML Intern (pt II) (LinkedIn 4493328400) | placement-company: IT staffing/training, performance-based stipend only
 2026-11-22 | JobSphere ML Analyst (pt II) (LinkedIn 4493322540) | placement-company: performance-based stipend only
 2026-11-22 | JobSphere ML Engineer (pt II) (LinkedIn 4493195349) | placement-company: performance-based ₹25K only
