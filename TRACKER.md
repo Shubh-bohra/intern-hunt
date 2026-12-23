@@ -14,6 +14,8 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-23 | HypeOn AI | AI Engineer Intern (India) | India | Remote | Fit: LLM agents+tool calling+NL-to-SQL+FastAPI = TriageForge+FloatChat; INR 15-25K/mo; final-year ok; exp not stated | https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india
+---
 - [ ] 2026-12-22 | Plex (PlexHQ) | AI Engineer | Bengaluru | On-site | Fit: LLM workflows+RAG+agents+evals+PostgreSQL = TriageForge+FloatChat; needs 1+ yr (internships count) | https://in.linkedin.com/jobs/view/ai-engineer-at-plex-4503108692
 - [ ] 2026-12-22 | Lyzr AI | Core Engineer | Bengaluru | Not stated | Fit: agent runtime+guardrails+eval harness+FastAPI+MongoDB = TriageForge+Tez Health; 1-4 yrs band, AWS gap | https://in.linkedin.com/jobs/view/core-engineer-at-lyzr-ai-4504457197
 - [ ] 2026-12-22 | Think41 | Full Stack Development Internship | Bengaluru | Not stated | Fit: GenAI RAG+agents+evals startup (HashedIn founders) = TriageForge+FloatChat; frontend gap | https://in.linkedin.com/jobs/view/full-stack-development-internship-in-bangalore-at-think41-4503005233
@@ -555,6 +557,13 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-23 | Weekday AI Machine Learning Engineer (Workable 8GYNyUxypPBwBUnoiHBZFZ) | needs 3+ yrs
+2026-12-23 | Ortus Innovation AI/ML Intern (wellfound 4829601) | closed (410)
+2026-12-23 | KLA AI/ML Software Engineer Intern (Chennai) | location: Chennai on-site
+2026-12-23 | PayPal Machine Learning, AI Intern (Chennai) | location: Chennai
+2026-12-23 | Comprinno Sr. AI Engineer (Indeed 7dd81175a43f518f) | title: Sr
+2026-12-23 | Indeed Senior AI Engineer (Chennai, 7fdb2fc665740764) | title: Senior
+2026-12-23 | Quantiphi Associate Architect - ML Engineer (Bengaluru) | title: Architect
 2026-12-22 | Archer LLM Model Developer (LinkedIn 4503398476) | needs 2-4 years
 2026-12-22 | Sherlock Senior ML Research Engineer (LinkedIn 4500583606) | title: Senior
 2026-12-22 | SuperKalam (YC) AI Applied Engineer Voice-first Internship | closed (404)
@@ -903,21 +912,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-23 | Gravity AI AI Engineer FT | Wellfound | ₹3-5L PA annual too low for FT
 2026-11-23 | Volga Partners AI/ML Engineer Production AI & LLM Systems | WeWorkRemotely | 3+ years required (fails ≤1yr gate)
 2026-11-23 | Samora AI YC W26 Prompt Engineering Intern | Foundit | Posted March 2026 (8 months stale)
-2026-11-22 | Talent to Job ML Intern (pt II) (LinkedIn 4493328400) | placement-company: IT staffing/training, performance-based stipend only
-2026-11-22 | JobSphere ML Analyst (pt II) (LinkedIn 4493322540) | placement-company: performance-based stipend only
-2026-11-22 | JobSphere ML Engineer (pt II) (LinkedIn 4493195349) | placement-company: performance-based ₹25K only
-2026-11-22 | SVH Enterprise AI-Assisted Full Stack Intern (pt II) (LinkedIn 4491909949) | part-time + low stipend ₹7,500/mo
-2026-11-22 | MediNex Workforce AI & ML Intern (pt II) (LinkedIn 4493101104) | staffing-company: repeated pattern
-2026-11-22 | MediNex Workforce Artificial Intelligence Intern (pt II) (LinkedIn 4492882769) | staffing-company: repeated pattern
-2026-11-22 | MediNex Workforce Machine Learning Intern (pt II) (LinkedIn 4492878914) | staffing-company: repeated pattern
-2026-11-22 | Crossing Infotech Artificial Intelligence Intern (pt II) (LinkedIn 4493186504) | staffing-company: no verifiable product; repeated pattern
-2026-11-22 | Crossing Infotech Machine Learning Intern (pt II) (LinkedIn 4493168981) | staffing-company: no verifiable product; repeated pattern
-2026-11-22 | Xenalys Research Intern Quantitative AI (pt II) (LinkedIn 4492320744) | unpaid: explicitly states no stipend
-2026-11-22 | Jobs4PanIndia Artificial Intelligence Intern (pt II) (LinkedIn 4493193436) | placement-company: repeated pattern
-2026-11-22 | Jobs4PanIndia Artificial Intelligence Intern (pt II) (LinkedIn 4493194426) | placement-company: repeated pattern
-2026-11-22 | Axentriax by Elevate Labs AI&ML Intern (pt II) (LinkedIn 4491694412) | training-org: "College Students Only" program; repeated pattern
-2026-11-22 | ThinkNovaa Artificial Intelligence Intern (pt II) (LinkedIn 4493183870) | training-org: performance-based ₹10K; repeated pattern
-2026-11-22 | Thermo Fisher IT Intern AI Engineering (pt II) (LinkedIn 4491691626) | dedup: 3 existing TFS applications already in tracker (Nov 19/20/21)
 2026-11-23 | Trexo Global AI Engineering Intern (hiredoor.in/jobs/ai-engineering-intern-0d39a1) | location gate: Noida onsite (not Bengaluru or remote)
 2026-11-23 | Icertis Intern AI Engineering (hiredoor.in/jobs/intern-ai-engineering-948e1c) | location gate: Pune onsite 5 days/week (not Bengaluru or remote); dedup of rejected 2026-11-21
 2026-11-23 | SOL9X AI/ML Research Intern PPO (hiredoor.in/jobs/ai-ml-research-intern-ppo--6b7753) | location gate: New Delhi onsite (not Bengaluru or remote)
