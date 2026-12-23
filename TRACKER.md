@@ -14,6 +14,12 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-23 | PayPal | Machine Learning, AI Intern | Bengaluru | Hybrid | Fit: LLM agents+multi-agent+RAG+eval frameworks = TriageForge+FloatChat; no prior exp required | https://in.linkedin.com/jobs/view/machine-learning-ai-intern-at-paypal-4505425607
+- [ ] 2026-12-23 | RecruitBots AI | Generative AI Intern | India | Remote | Fit: LangChain+embeddings+vector DB = FloatChat; 0 yrs, INR 15-25K/mo; below level | https://in.linkedin.com/jobs/view/generative-ai-intern-at-recruitbots-ai-4504422858
+- [ ] 2026-12-23 | Dumroo.ai | Dev Intern | India | Remote | Fit: STRETCH; FastAPI+LLM integration; US hours 5:30PM-2:30AM IST; exp not stated | https://in.linkedin.com/jobs/view/dev-intern-at-dumroo-ai-ai-ecosystem-for-education-4503535877
+- [ ] 2026-12-23 | CoinsLive | AI Automation & AI Agents Intern | India | Remote | Fit: STRETCH; agents+automation, 2027 grads ok; month 1 unpaid, INR 5K after | https://in.linkedin.com/jobs/view/ai-automation-ai-agents-intern-at-coinslive-4504641560
+- [ ] 2026-12-23 | Skit.ai | Builder - AI Agents | Bengaluru | On-site | Fit: STRETCH; conversational voice agents = Tez Health+TriageForge; 1-2 yrs exp | https://in.linkedin.com/jobs/view/builder-%E2%80%93-ai-agents-at-skit-ai-4499689388
+---
 - [ ] 2026-12-23 | HypeOn AI | AI Engineer Intern (India) | India | Remote | Fit: LLM agents+tool calling+NL-to-SQL+FastAPI = TriageForge+FloatChat; INR 15-25K/mo; final-year ok; exp not stated | https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india
 ---
 - [ ] 2026-12-22 | Plex (PlexHQ) | AI Engineer | Bengaluru | On-site | Fit: LLM workflows+RAG+agents+evals+PostgreSQL = TriageForge+FloatChat; needs 1+ yr (internships count) | https://in.linkedin.com/jobs/view/ai-engineer-at-plex-4503108692
@@ -557,6 +563,10 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-23 | Zycus Agentic AI Research Engineer (LinkedIn 4504559813) | needs M.Tech/PhD research profile
+2026-12-23 | Pragyan-ai AI Engineer Intern training-cum-internship (LinkedIn 4504688068) | unreadable, likely paid training
+2026-12-23 | Tecnod8.AI Intern Full Stack Agentic AI (LinkedIn 4502156261) | location: Delhi NCR on-site
+2026-12-23 | Cornerstone OnDemand Associate AI Engineer (LinkedIn 4504525750) | location: Hyderabad
 2026-12-23 | Weekday AI Machine Learning Engineer (Workable 8GYNyUxypPBwBUnoiHBZFZ) | needs 3+ yrs
 2026-12-23 | Ortus Innovation AI/ML Intern (wellfound 4829601) | closed (410)
 2026-12-23 | KLA AI/ML Software Engineer Intern (Chennai) | location: Chennai on-site
