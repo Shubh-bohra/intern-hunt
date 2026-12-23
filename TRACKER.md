@@ -24,7 +24,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ---
 - [ ] 2026-12-22 | Plex (PlexHQ) | AI Engineer | Bengaluru | On-site | Fit: LLM workflows+RAG+agents+evals+PostgreSQL = TriageForge+FloatChat; needs 1+ yr (internships count) | https://in.linkedin.com/jobs/view/ai-engineer-at-plex-4503108692
 - [ ] 2026-12-22 | Lyzr AI | Core Engineer | Bengaluru | Not stated | Fit: agent runtime+guardrails+eval harness+FastAPI+MongoDB = TriageForge+Tez Health; 1-4 yrs band, AWS gap | https://in.linkedin.com/jobs/view/core-engineer-at-lyzr-ai-4504457197
-- [ ] 2026-12-22 | Think41 | Full Stack Development Internship | Bengaluru | Not stated | Fit: GenAI RAG+agents+evals startup (HashedIn founders) = TriageForge+FloatChat; frontend gap | https://in.linkedin.com/jobs/view/full-stack-development-internship-in-bangalore-at-think41-4503005233
 - [ ] 2026-12-22 | Curriculum Associates | Intern (Software Engineer) | Bengaluru | Not stated | Fit: SAFE; product co, fundamentals+Python/SQL+LLM API projects; general SWE | https://in.linkedin.com/jobs/view/intern-software-engineer-at-curriculum-associates-4503108576
 - [ ] 2026-12-22 | GenoAI Software | AI Engineer internship (listed as Full Stack Engineer) | Bengaluru co | Remote | Fit: STRETCH; NLP+embeddings+Python = FloatChat; title mismatch, no stipend shown | https://in.linkedin.com/jobs/view/full-stack-engineer-at-genoai-software-private-limited-4503629895
 - [ ] 2026-12-22 | SYplat Labs | AI & Cloud Engineering Intern | India | Not stated | Fit: STRETCH; AI agents+RAG+evals = TriageForge; Azure/SAP BTP gap; final-year eligible, FT conversion | https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4502869413
@@ -563,6 +562,7 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-23 | Think41 Full Stack Development Internship (LinkedIn 4503005233) | full-stack role removed at Shubh's request
 2026-12-23 | Zycus Agentic AI Research Engineer (LinkedIn 4504559813) | needs M.Tech/PhD research profile
 2026-12-23 | Pragyan-ai AI Engineer Intern training-cum-internship (LinkedIn 4504688068) | unreadable, likely paid training
 2026-12-23 | Tecnod8.AI Intern Full Stack Agentic AI (LinkedIn 4502156261) | location: Delhi NCR on-site
