@@ -14,6 +14,12 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-24 | MySivi (YC W22) | AI Engineer Intern | Bengaluru | Not stated | Fit: voice AI STT/TTS+FastAPI+agents = Tez Health+TriageForge; upto Rs 50K/mo, full-time conversion possible, CTC unverified | https://in.linkedin.com/jobs/view/ai-engineer-intern-at-mysivi-yc-w22-4504973757
+- [ ] 2026-12-24 | Cisco | Software Engineer (Webex Developer Platform) | Bengaluru | Hybrid | Fit: backend+agent harness+evals = TriageForge+FloatChat; no prior experience required, CTC unverified | https://in.linkedin.com/jobs/view/software-engineer-004-at-cisco-4506173142
+- [ ] 2026-12-24 | Avanade | Intern, AI/ML and Agentic AI | Bengaluru | Not stated | Fit: SAFE; final-year, agents+Python = TriageForge; stipend unverified, conversion possible, CTC unverified | https://www.avanade.com/en/career/job-details/R00383734
+- [ ] 2026-12-24 | Healium Intelliscan | Machine Learning Intern (Medical Imaging) | Bangalore | Not stated | Fit: STRETCH; Python+medical domain, CV gap; stipend unverified, considered for full-time, CTC unverified | https://in.linkedin.com/jobs/view/machine-learning-intern-medical-imaging-at-healium-intelliscan-4504971569
+- [ ] 2026-12-24 | InstaVision | Junior Applied AI Engineer | Bengaluru | Not stated | Fit: STRETCH; RAG+vector DB+evals = FloatChat+TriageForge, CV/AWS gap; 0-3 yrs, CTC unverified | https://in.linkedin.com/jobs/view/junior-applied-ai-engineer-at-instavision-inc-4504955907
+---
 - [ ] 2026-12-24 | Primenumbers Technologies | Data Engineering Intern | Bangalore | On-site | Fit: Python+PostgreSQL data pipelines = FloatChat; Rs 50K/mo, job offer from 22 LPA; start by 19 Jan | https://internshala.com/internship/detail/data-engineering-internship-in-bangalore-at-primenumbers-technologies1797312666
 - [ ] 2026-12-24 | Contineu | Machine Learning Intern | Bengaluru | Remote | Fit: STRETCH; 3D vision+agentic AI, PyTorch; stipend unverified, PPO, CTC unverified | https://in.linkedin.com/jobs/view/machine-learning-intern-at-contineu-4503193769
 - [ ] 2026-12-24 | Cognite | Software Engineer | Bengaluru | Not stated | Fit: STRETCH; Python/Java backend+REST = FloatChat/Tez Health; 1-3 yrs, CTC unverified | https://in.linkedin.com/jobs/view/software-engineer-at-cognite-4450239176
@@ -567,6 +573,87 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-24 | SKIPP - skip the wait Next js full stack intern (LinkedIn 4494537502) | full stack
+2026-12-24 | NexonaTech Solutions Full Stack Development Internship (LinkedIn 4503897912) | full stack
+2026-12-24 | Oracle Data Engineer 2 (LinkedIn 4503869258) | needs 2+ years
+2026-12-24 | Airbound Hardware Test Automation Engineer (LinkedIn 4468619154) | needs 2+ years
+2026-12-24 | Point72 Software Engineer, BPA (LinkedIn 4506163443) | needs 3+ years
+2026-12-24 | Lam Research Software Engineer Sr. (LinkedIn 4480448721) | title: senior/lead/staff/manager
+2026-12-24 | Aditi Consulting Software Engineer, Applied AI & Platform Integrations (LinkedIn 4497619638) | needs 3+ years
+2026-12-24 | HARMAN India Software Engineer - Python Automation (LinkedIn 4495185577) | needs 3+ years
+2026-12-24 | Aptiv Data Analytics Engineer (LinkedIn 4505965635) | needs 2+ years
+2026-12-24 | Prosperity Wealth Management Pvt. Ltd. (India) Junior Full Stack Developer (MERN Stack) (LinkedIn 4503656438) | full stack
+2026-12-24 | QualityAI Python Test Analyst (LinkedIn 4506153815) | needs 3+ years
+2026-12-24 | Tieto Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) (LinkedIn 4496780041) | needs 2+ years
+2026-12-24 | greytHR SDE (LinkedIn 4504959728) | needs 6+ years
+2026-12-24 | Archer AI / ML Engineer (Large Language Models, 2-4 yrs) (LinkedIn 4502090206) | needs 3+ years
+2026-12-24 | PwC Acceleration Center India AI Engineers (AI coding)  - Senior Associate (LinkedIn 4494525555) | title: senior/lead/staff/manager
+2026-12-24 | Deloitte FIRM SOFTWARE ENGINEER II- APPLIED AI ENGINEER (LinkedIn 4504698812) | needs 2+ years
+2026-12-24 | NextWave Consulting Junior AI Engineer (LinkedIn 4502434671) | needs 2+ years
+2026-12-24 | Solvative AI/ML Engineer (LinkedIn 4506148629) | needs 2+ years
+2026-12-24 | Magna International Engineer Software Testing (LinkedIn 4496743020) | needs 4+ years
+2026-12-24 | GlobalLogic FDE Computer Vision (NVIDIA Metropolis) IRC309461 (LinkedIn 4496946115) | needs 2+ years
+2026-12-24 | Euphoric Software Engineer (Applied AI) (LinkedIn 4499346078) | needs 2+ years
+2026-12-24 | Acuity Analytics Senior Associate-QA (LinkedIn 4503842254) | title: senior/lead/staff/manager
+2026-12-24 | Protective Life JR and SR AI Developer (LinkedIn 4496129672) | title: senior/lead/staff/manager
+2026-12-24 | Adentis Portugal Azure Machine Learning Engineer (Full Remote) (LinkedIn 4504988456) | needs 10+ years
+2026-12-24 | Lumen Technologies AI Technologist - Data Engineer (LinkedIn 4504161665) | needs 2+ years
+2026-12-24 | Adentis Portugal Azure AI Engineer - Azure AI Foundry / Cognitive Services (Full Remote) (LinkedIn 4504974956) | needs 10+ years
+2026-12-24 | Versatile Club Employer of Record Agentic AI Engineer (LinkedIn 4504965575) | needs 2+ years
+2026-12-24 | State Street Python Implementation & Liquidity Analytics, Manager (LinkedIn 4496761031) | title: senior/lead/staff/manager
+2026-12-24 | Walmart Global Tech India (IND) Software Engineer III (LinkedIn 4503881641) | needs 2+ years
+2026-12-24 | PwC Acceleration Center India Pricing Technology Configuration Engineer-Associate-Bangalore (LinkedIn 4504210244) | needs 2+ years
+2026-12-24 | Amazon Business Intelligence Engineer, Risk and Compliance Solutions (RCS) (LinkedIn 4505938484) | needs 2+ years
+2026-12-24 | Archer Software Engineer III -Technofunctional Quality Engineer (Asset & Wealth Management) (LinkedIn 4504982067) | needs 3+ years
+2026-12-24 | Lowe's India Engineer, Information Security_Java_Springboot_Microservices (LinkedIn 4488316529) | needs 2+ years
+2026-12-24 | CS FOR ALL Product-Engineers 2-Bengaluru (LinkedIn 4504992531) | needs 3+ years
+2026-12-24 | Amazon Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP (LinkedIn 4506117126) | needs 2+ years
+2026-12-24 | WSP in India Data Consultant (LinkedIn 4496643003) | needs 3+ years
+2026-12-24 | emagine Full Stack Developer with Python and Alteryx (LinkedIn 4504987387) | full stack
+2026-12-24 | Datacultr Trainee/Engineer - MERN STACK (LinkedIn 4504451453) | needs 5+ years
+2026-12-24 | Infosys AI Driven_Full Stack (LinkedIn 4504926629) | full stack
+2026-12-24 | PwC Acceleration Center India Full Stack Engineers - Senior Associate (LinkedIn 4504206372) | title: senior/lead/staff/manager
+2026-12-24 | QAD Support AI Operations Manager (LinkedIn 4497089890) | title: senior/lead/staff/manager
+2026-12-24 | Microsoft Software Engineer 2 (LinkedIn 4490746107) | needs 3+ years
+2026-12-24 | Leading MNC Freelance Forward Deployed Engineer (LinkedIn 4503867879) | needs 2+ years
+2026-12-24 | Ford Motor Company AI Engineer (Data Scientist) (LinkedIn 4506167202) | needs 4+ years
+2026-12-24 | MongoDB Software Engineer 3 - Enterprise Architecture (LinkedIn 4472494318) | needs 2+ years
+2026-12-24 | Rippling Software Engineer II (LinkedIn 4489159809) | needs 3+ years
+2026-12-24 | MiQ ML Engineer II (LinkedIn 4488665306) | needs 2+ years
+2026-12-24 | NuPlay AI Machine Learning Engineer (LinkedIn 4504679723) | needs 2+ years
+2026-12-24 | Invenio Senior Associate Consultant - AI Full stack Developer (LinkedIn 4474129588) | title: senior/lead/staff/manager
+2026-12-24 | CodeRound AI Full-Stack AI Engineer (Up to 15LPA) (LinkedIn 4506157291) | full stack
+2026-12-24 | PDI Technologies Software Engineer II (AI-First Engineer) (LinkedIn 4496661179) | needs 4+ years
+2026-12-24 | Huron AI Engineer (LinkedIn 4503852465) | needs 2+ years
+2026-12-24 | Weekday AI (YC W21) AI Engineer (LinkedIn 4505956590) | needs 3+ years
+2026-12-24 | Marketing Mojito Software Developer Intern (LinkedIn 4504589720) | full stack
+2026-12-24 | Polymath AI Software Engineering Intern (LinkedIn 4502504596) | closed (apply-by 22 Dec passed)
+2026-12-24 | Gyandhan AI and Automation Intern (Naukri 211226504833) | unreadable: no description
+2026-12-24 | PlanetSpark Ruby on Rails Internship (LinkedIn 4503641541) | stipend <=15K
+2026-12-24 | Domesly Kotlin / Android Internship (LinkedIn 4504423616) | stipend <=15K
+2026-12-24 | Domesly iOS / Swift Internship (LinkedIn 4504429266) | stipend <=15K
+2026-12-24 | Technik Spirits AI and Process Automation Intern (LinkedIn 4502958109) | stipend <=15K
+2026-12-24 | Roma Junior Engineer (LinkedIn 4503315222) | CTC <12 LPA
+2026-12-24 | Talent to Opportunity Junior AI Engineer (LinkedIn 4506164427) | CTC <12 LPA
+2026-12-24 | Xander Continental Machine Learning Engineer (LinkedIn 4504958714) | CTC <12 LPA
+2026-12-24 | Xander Continental Back End Developer (LinkedIn 4504964508) | CTC <12 LPA
+2026-12-24 | Nxtwave Disruptive Technologies AI Engineer (Naukri 241226018483) | CTC <12 LPA
+2026-12-24 | Indeed Agentic AI Engineer - Privacy and Security http://in.indeed.com/job/agentic-ai-engineer-privacy-and-security-5a48f25c502de7 | CTC <12 LPA
+2026-12-24 | ThinkNovaa Backend Developer Intern (LinkedIn 4504954670) | no PPO
+2026-12-24 | College KakshA Backend Developer Intern Python (LinkedIn 4504988261) | no PPO
+2026-12-24 | Jobs4PanIndia Back End Developer Intern (LinkedIn 4504972072) | no PPO
+2026-12-24 | CoinsLive Software Development & Testing Intern (LinkedIn 4504629940) | no PPO
+2026-12-24 | Thales Software Intern (LinkedIn 4489615629) | no PPO
+2026-12-24 | Exostar India Software Engineer-Intern (Indeed) | no PPO
+2026-12-24 | CodeRound AI Applied AI Engineer (LinkedIn 4506147628) | other: recruiter for unnamed client
+2026-12-24 | Uplers Security AI Engineer (LinkedIn 4505158526) | other: staffing agency
+2026-12-24 | Codefeast Software Development Engineer hourly (LinkedIn 4504971242) | other: hourly contract marketplace
+2026-12-24 | Hirely Software Engineer hourly (LinkedIn 4503892148) | other: hourly AI-training gig
+2026-12-24 | Hirely ML & RL Research Engineer hourly (LinkedIn 4503881576) | other: hourly AI-training gig
+2026-12-24 | IntouchCX Junior Software Developer (LinkedIn 4504978877) | other: C#/.NET role, off-target
+2026-12-24 | Resollect Product Development Intern (LinkedIn 4503341419) | other: product role, not engineering
+2026-12-24 | LogicSpice AI & Growth Automation Engineer (LinkedIn 4504961626) | other: marketing automation role
+2026-12-24 | AeroLeads AI Expert Growth Hacking (Internshala 1796988844) | other: growth role, stipend floor 15K
 2026-12-24 | MapleCare AI Member of Technical Staff, Intern https://binary.so/nTG7KHv | title: contains Staff
 2026-12-24 | Domyn AI Engineering and Research Intern https://jobs.deel.com/domyn-spa/job-details/6c9a29a9-46f5-4aa3-ba62-7b51a14fae2e/overview | no PPO
 2026-12-24 | Interview Kickstart Intern - Agentic AI https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916 | no PPO
