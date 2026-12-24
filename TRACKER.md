@@ -14,6 +14,11 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-24 | Primenumbers Technologies | Data Engineering Intern | Bangalore | On-site | Fit: Python+PostgreSQL data pipelines = FloatChat; Rs 50K/mo, job offer from 22 LPA; start by 19 Jan | https://internshala.com/internship/detail/data-engineering-internship-in-bangalore-at-primenumbers-technologies1797312666
+- [ ] 2026-12-24 | Contineu | Machine Learning Intern | Bengaluru | Remote | Fit: STRETCH; 3D vision+agentic AI, PyTorch; stipend unverified, PPO, CTC unverified | https://in.linkedin.com/jobs/view/machine-learning-intern-at-contineu-4503193769
+- [ ] 2026-12-24 | Cognite | Software Engineer | Bengaluru | Not stated | Fit: STRETCH; Python/Java backend+REST = FloatChat/Tez Health; 1-3 yrs, CTC unverified | https://in.linkedin.com/jobs/view/software-engineer-at-cognite-4450239176
+- [ ] 2026-12-24 | Nokia | Applied R&D Engineer SW | Bengaluru | Hybrid | Fit: SAFE; Java+Spring Boot+REST; up to 3 yrs, CTC unverified | https://in.linkedin.com/jobs/view/applied-r-d-engineer-sw-at-nokia-4502504668
+---
 - [x ] 2026-12-23 | PayPal | Machine Learning, AI Intern | Bengaluru | Hybrid | Fit: LLM agents+multi-agent+RAG+eval frameworks = TriageForge+FloatChat; no prior exp required | https://in.linkedin.com/jobs/view/machine-learning-ai-intern-at-paypal-4505425607
 - [x ] 2026-12-23 | RecruitBots AI | Generative AI Intern | India | Remote | Fit: LangChain+embeddings+vector DB = FloatChat; 0 yrs, INR 15-25K/mo; below level | https://in.linkedin.com/jobs/view/generative-ai-intern-at-recruitbots-ai-4504422858
 - [x ] 2026-12-23 | Dumroo.ai | Dev Intern | India | Remote | Fit: STRETCH; FastAPI+LLM integration; US hours 5:30PM-2:30AM IST; exp not stated | https://in.linkedin.com/jobs/view/dev-intern-at-dumroo-ai-ai-ecosystem-for-education-4503535877
@@ -562,6 +567,87 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 ## Rejected by filters (routine only, do not edit)
 
 (jobs the routines checked and dropped, one line each: date | link | reason)
+2026-12-24 | MapleCare AI Member of Technical Staff, Intern https://binary.so/nTG7KHv | title: contains Staff
+2026-12-24 | Domyn AI Engineering and Research Intern https://jobs.deel.com/domyn-spa/job-details/6c9a29a9-46f5-4aa3-ba62-7b51a14fae2e/overview | no PPO
+2026-12-24 | Interview Kickstart Intern - Agentic AI https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916 | no PPO
+2026-12-24 | Motorola Solutions GenAI & Machine Learning Intern R69256 | no PPO
+2026-12-24 | Rubrik Software Engineer (CPD) Winter Intern (LinkedIn 4464058017) | no PPO
+2026-12-24 | biolab.run Software Engineer Intern (LinkedIn 4504023637) | no PPO
+2026-12-24 | Tether.io Machine Learning Engineer Intern (LinkedIn 4503996767) | no PPO
+2026-12-24 | GetCrux Junior Founding Engineer Backend/Analytics (YC) | closed (404)
+2026-12-24 | GetCrux Junior Founding Engineer Backend/Competitor Analysis (YC) | closed (404)
+2026-12-24 | Varicash Software Developer Intern (LinkedIn 4504673819) | full stack
+2026-12-24 | Tecavy Forward Deployed AI Engineer Internship (LinkedIn 4503866490) | full stack
+2026-12-24 | Whipl Software Engineer (LinkedIn 4503671629) | full stack
+2026-12-24 | Greendzine Software Engineer PTP (Indeed f953b761bd0844d1) | full stack
+2026-12-24 | PayPal Software Engineer (LinkedIn 4505970626) | full stack
+2026-12-24 | Cisco Cloud Engineer (LinkedIn 4496538677) | full stack
+2026-12-24 | Energia Baccello Full Stack Development Internship (Internshala) | full stack
+2026-12-24 | ClearTax Integration Engineer Internship (Internshala 1797246388) | CTC <12 LPA
+2026-12-24 | SubSpace Software Development Internship (Internshala 1796270892) | CTC <12 LPA
+2026-12-24 | CollabAdda AI Data Mining & Automation Internship (Internshala 1798021298) | CTC <12 LPA
+2026-12-24 | AKS Tech AI/ML Internship (Internshala 1797580404) | CTC <12 LPA
+2026-12-24 | AKS Tech Data Science Internship (Internshala 1797580421) | CTC <12 LPA
+2026-12-24 | Isourse Backend Development Internship (Internshala 1795601297) | CTC <12 LPA
+2026-12-24 | RecruitBots AI Software Developer(AI) (LinkedIn 4504429366) | CTC <12 LPA
+2026-12-24 | AdVogue AI Junior AI Automation Developer (LinkedIn) | CTC <12 LPA
+2026-12-24 | JobSphere Junior AI Engineer (LinkedIn) | CTC <12 LPA
+2026-12-24 | Astra Capital Software Engineer Intern (LinkedIn 4503610160) | other: location New Delhi
+2026-12-24 | Groxifi Software Engineer Intern (LinkedIn 4504608226) | other: location Indore
+2026-12-24 | Trafigura Associate Forward Deployed Engineer (LinkedIn 4502568820) | other: location Mumbai
+2026-12-24 | PayPal Machine Learning, AI Intern Chennai (LinkedIn) | other: location Chennai
+2026-12-24 | BiteSpeed AI-APM Intern (LinkedIn 4504431436) | other: product role
+2026-12-24 | Echo Initiative Product Marketing & Brand Intern (LinkedIn) | other: marketing role
+2026-12-24 | PayPal Cyber Security Engineer Intern (LinkedIn 4505428470) | other: security role
+2026-12-24 | PayPal Data Scientist (LinkedIn 4504116987) | other: Masters required
+2026-12-24 | American Express Analyst-Data Science (LinkedIn 4504423480) | other: Masters/MBA required
+2026-12-24 | EloElo Applied AI Engineer, Agent Systems (LinkedIn 4502314980) | other: experience not stated, not fresher/intern
+2026-12-24 | Linde Software Engineer - AI Hub (LinkedIn 4494105867) | other: experience not stated, not fresher/intern
+2026-12-24 | Arm Engineer - CAD SW (LinkedIn 4469459069) | other: experience not stated, not fresher/intern
+2026-12-24 | IBM Application Developer-Open Source (LinkedIn 4501666836) | other: experience not stated, not fresher/intern
+2026-12-24 | Infineon Junior Software Developer contract (LinkedIn 4466307106) | other: third-party contract, CTC not stated
+2026-12-24 | RemoteJobsOne Backend Engineer Remote (LinkedIn 4504637576) | other: aggregator, not the employer
+2026-12-24 | Zoca Forward Deployed Engineer (LinkedIn 4500127371) | other: outside target roles, CTC not stated
+2026-12-24 | MSD Associate Specialist - AI Engineer, Agentic Products-FDE (LinkedIn 4503724782) | needs 2+ years
+2026-12-24 | Interviewfi AI Full-Stack Developer – SDET (Next.js / React & Node.js) – Intern (LinkedIn 4503638579) | full stack
+2026-12-24 | TVL MEDIA Full Stack Development Intern (LinkedIn 4504658222) | full stack
+2026-12-24 | Xander Continental LLP Full Stack Engineer (LinkedIn 4504696104) | full stack
+2026-12-24 | Talent to Opportunity FULLSTACK WEB DEVELOPMENT INTERN (LinkedIn 4505975910) | full stack
+2026-12-24 | Accenture in India AI / ML Engineer (LinkedIn 4493220285) | needs 3+ years
+2026-12-24 | Script Studio Technology Private Limited Full Stack Development Internship in Delhi (LinkedIn 4503795847) | full stack
+2026-12-24 | Dexterz Technology Full Stack Web Developer Intern (LinkedIn 4504681313) | full stack
+2026-12-24 | PearlThoughts 🚀 Fullstack Developer Internship / PearlThoughts / Remote (LinkedIn 4502875886) | full stack
+2026-12-24 | Spartis Full Stack Engineer Intern (LinkedIn 4502863115) | full stack
+2026-12-24 | ThinkNovaa Full Stack Developer Intern (LinkedIn 4504653861) | full stack
+2026-12-24 | Strategic Ventures-in Full Stack Engineer INTERN (LinkedIn 4505958417) | full stack
+2026-12-24 | ASPIRE10X Lead AI Intern (LinkedIn 4503875563) | title: seniority
+2026-12-24 | Ascend Group AI-Augmented and Full stack Engineer Internship (LinkedIn 4503931138) | full stack
+2026-12-24 | Banyan Cloud Cloud Engineer (LinkedIn 4500548852) | needs 2+ years
+2026-12-24 | Los Alamos National Laboratory Graduate Student Intern - Space Remote Sensing and Data Science (LinkedIn 4462718150) | needs 18+ years
+2026-12-24 | MSD Associate Specialist, Data Science - AI Engineer, Agentic Products - FDE (LinkedIn 4503735473) | needs 2+ years
+2026-12-24 | Flexiple Member of Technical Staff (LinkedIn 4506104342) | title: seniority
+2026-12-24 | IGEN WORLD - www.igenworld.com BUSINESS ANALYST & GROWTH ANALYST INTERNSHIP at VIKSIT BHARAT WORLD and IGEN WORLD AI DIGITAL PLATFORMS (for MBA Students & Engineers) (LinkedIn 4503758974) | needs 30+ years
+2026-12-24 | EY GDS Cyber - Frontier AI Layered Defense - Staff Consultant (LinkedIn 4499721852) | title: seniority
+2026-12-24 | Consolidated Private Limited Telecalling - Internship (Internshala https://internshala.com/internship/detail/telecalling-internship-in-coimbatore-at-consolidated-private-limited1797066920) | needs 50+ years
+2026-12-24 | BDO India CA Fresher - Associate - Accounting Advisory - Ahmedabad (Naukri https://www.naukri.com/job-listings-ca-fresher-associate-accounting-advisory-ahmedabad-bdo-india-ahmedabad-0-to-1-years-171126024534) | needs 3+ years
+2026-12-24 | Tata Projects Assistant Manager (Naukri https://www.naukri.com/job-listings-assistant-manager-tata-projects-hyderabad-0-to-3-years-151226025960) | title: seniority
+2026-12-24 | Axis Bank Credit Analyst-Working Capital - Kochi-Manager (Naukri https://www.naukri.com/job-listings-credit-analyst-working-capital-kochi-manager-axis-bank-kochi-ernakulam-0-to-5-years-201126022372) | title: seniority
+2026-12-24 | Hdfc Bank Sr. Auditor- DBC Audit (Naukri https://www.naukri.com/job-listings-sr-auditor-dbc-audit-hdfc-bank-mumbai-all-areas-0-to-5-years-221226028760) | title: seniority
+2026-12-24 | KPMG India CA Fresher(0-6Months) (Naukri https://www.naukri.com/job-listings-ca-fresher-0-6months-kpmg-india-bengaluru-0-to-0-years-191126031352) | needs 2+ years
+2026-12-24 | Easemytrip Generative AI Engineer (Naukri https://www.naukri.com/job-listings-generative-ai-engineer-easemytrip-com-gurugram-1-to-4-years-120525010837) | needs 2+ years
+2026-12-24 | None Full Stack Developer Intern / Fresher (Indeed https://in.indeed.com/viewjob?jk=e7c3ea2d7a66aae8) | full stack
+2026-12-24 | None Full Stack Developer Intern (Indeed https://in.indeed.com/viewjob?jk=6d2da45e8b4ee21b) | full stack
+2026-12-24 | Hairscope Software Private Limited Full Stack Developer Intern (MERN) (Indeed https://in.indeed.com/viewjob?jk=7a6c4634c1bd5396) | full stack
+2026-12-24 | nature craft organica Full Stack Intern (Indeed https://in.indeed.com/viewjob?jk=4e3e21ef5c423490) | full stack
+2026-12-24 | Echo Initiative by Joveo Account Manager Intern (LinkedIn 4503577859) | title: seniority
+2026-12-24 | HuntingCube Distributed Systems Engineer (LinkedIn 4503762248) | needs 3+ years
+2026-12-24 | Astra Security SDE 2 Backend (LinkedIn 4504442474) | needs 3+ years
+2026-12-24 | Jobgether Software Development Engineer - Backend (LinkedIn 4503682152) | needs 2+ years
+2026-12-24 | Playpower Labs Backend Software Engineer (LinkedIn 4503475001) | needs 2+ years
+2026-12-24 | Jobgether Backend Software Engineer (LinkedIn 4502488640) | needs 2+ years
+2026-12-24 | HighLevel Staff Engineer - Backend (LinkedIn 4467377546) | title: seniority
+2026-12-24 | JobSPhere Full Stack Developer (LinkedIn 4504964172) | full stack
+2026-12-24 | SynergisticIT Junior Data Scientist/Junior Full-Stack Engineer – Remote (LinkedIn 4502917723) | full stack
 2026-12-23 | Think41 Full Stack Development Internship (LinkedIn 4503005233) | full-stack role removed at Shubh's request
 2026-12-23 | Zycus Agentic AI Research Engineer (LinkedIn 4504559813) | needs M.Tech/PhD research profile
 2026-12-23 | Pragyan-ai AI Engineer Intern training-cum-internship (LinkedIn 4504688068) | unreadable, likely paid training
@@ -908,28 +994,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-24 | Sankar Group AI Agent Dev Intern (LinkedIn 4492231816) | Location gate: Bhubaneswar Hybrid only
 2026-11-24 | ENPOINTE AI/ML Engineer Intern (LinkedIn 4493944661) | Location gate: Mumbai only
 2026-11-24 | Neo Tech AI Intern (LinkedIn 4492377667) | Profile mismatch: basic AI training org
-2026-11-23 | InAmigos Foundation AI & ML / AI Web Dev / AI Data Analytics (3 listings) | Internshala | Unpaid + NGO template internships
-2026-11-23 | Hope Behind Tails Foundation AI / ML / Data Science (3 listings) | Internshala | Unpaid + NGO template internships
-2026-11-23 | Women First India Foundation ML / Python Dev (2 listings) | Internshala | Unpaid + NGO template internships
-2026-11-23 | NayePankh Foundation Python Development | Internshala | Unpaid + NGO
-2026-11-23 | Pledge India Foundation Data Science | Internshala | Unpaid + NGO
-2026-11-23 | Queens Of Change Foundation Data Science | Internshala | Unpaid + NGO
-2026-11-23 | Renan Partners AI Transcription Bengali | Internshala | Bengali proficiency required
-2026-11-23 | Zyno AI India Hindi Data Annotator / Transcription / AI Audio Annotator (3) | Internshala | Data annotation + language-specific, not engineering roles
-2026-11-23 | Unessa Foundation Machine Learning | Internshala | ₹4-8K/mo underpaid; 491 applicants for 5 openings
-2026-11-23 | Qubixo Python Development | Internshala | 717 applicants; not AI-focused
-2026-11-23 | DataVinci Private Limited AI Video Creator | Internshala | Video editing, not engineering
-2026-11-23 | Gravity AI AI Engineer FT | Wellfound | ₹3-5L PA annual too low for FT
-2026-11-23 | Volga Partners AI/ML Engineer Production AI & LLM Systems | WeWorkRemotely | 3+ years required (fails ≤1yr gate)
-2026-11-23 | Samora AI YC W26 Prompt Engineering Intern | Foundit | Posted March 2026 (8 months stale)
-2026-11-23 | Trexo Global AI Engineering Intern (hiredoor.in/jobs/ai-engineering-intern-0d39a1) | location gate: Noida onsite (not Bengaluru or remote)
-2026-11-23 | Icertis Intern AI Engineering (hiredoor.in/jobs/intern-ai-engineering-948e1c) | location gate: Pune onsite 5 days/week (not Bengaluru or remote); dedup of rejected 2026-11-21
-2026-11-23 | SOL9X AI/ML Research Intern PPO (hiredoor.in/jobs/ai-ml-research-intern-ppo--6b7753) | location gate: New Delhi onsite (not Bengaluru or remote)
-2026-11-23 | Dxora Technologies AI Engineer Fresher (hiredoor.in/jobs/ai-engineer-fresher--cdc6e3) | location gate: Delhi NCR onsite (not Bengaluru or remote)
-2026-11-23 | ATRISI ML/AI Intern HireDoor f921a2 (hiredoor.in/jobs/ml-ai-intern-f921a2) | duplicate: same job applied 2026-11-14 via atrisi.org direct link
-2026-11-23 | Digital Alpha Platforms AI/ML Engineer Remotive 6611718 (remotive.com/.../ai-ml-engineer-6611718) | archived: Remotive shows listing is closed/archived
-2026-11-23 | Scalanova Health AI & Growth Engineering Intern (Remotive) | already rejected 2026-11-11: batch gate 2024/2025/2026 only; Shubh is 2027 batch
-2026-11-23 | Cyclotron AI Intern (Remotive ai-intern-5955990) | already rejected 2026-10-29: posted 2 months ago exceeds recency gate
 2026-11-24 | Radixsol AI Software Engineer (hiredoor.in/jobs/ai-software-engineer-574eeb) | batch gate: requires 2023-2026 graduation; Shubh is 2027
 2026-11-24 | Katonic AI Forward Deployed AI Engineer (hiredoor.in/jobs/forward-deployed-ai-engineer-5c26b8) | experience gate: 1+ yr required; batch gate: 2026 only
 2026-11-24 | Alchemyst AI Full Stack Intern (Wellfound) | recency gate: Wellfound shows "Reposted: 1 month ago"; exceeds 7-day internship gate
