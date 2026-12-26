@@ -14,6 +14,9 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-26 | Auric AI Labs | AI Researcher: Defense and Intelligence | Bengaluru | Not stated | Fit: parallel agents+RAG = TriageForge+FloatChat; fresh graduates welcome, CTC unverified; defense domain | https://www.linkedin.com/jobs/view/4504987312
+- [ ] 2026-12-26 | Quora | Software Engineer New Grad, ML Platform | Remote | Remote | Fit: STRETCH, eligibility unconfirmed (posting says US/Canada, Quora's country page lists India); Python backend+latency = Tez Health; 10:30pm-4:30am IST overlap; CTC unverified | https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application
+---
 - [ ] 2026-12-25 | Tarento Group | Associate Innovation Engineer | Bengaluru | Not stated | Fit: RAG+tool calling+MCP+evals+FastAPI = TriageForge+FloatChat; basic React needed; 0-2 yrs, CTC unverified | https://in.linkedin.com/jobs/view/associate-innovation-engineer-at-tarento-group-4504208545
 - [ ] 2026-12-25 | Saturn Labs | Machine Learning Researcher | Bengaluru | Not stated | Fit: STRETCH; CV/robotics gap; 0-3 yrs, immediate joining; 25-40 base + 50-100% bonus + ESOPs (units not stated) | https://in.linkedin.com/jobs/view/machine-learning-researcher-at-saturn-labs-4502041349
 - [ ] 2026-12-25 | Amazon | System Development Engineer I (Kindle) | Bengaluru | Not stated | Fit: SAFE; Python automation+Linux+GenAI tooling; new-grad level coding, CTC unverified | https://in.linkedin.com/jobs/view/system-development-engineer-kindle-ingestion-experience-at-amazon-4506176327
@@ -1158,31 +1161,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-26 | Siemens Agentic QA Intern | Profile mismatch: Java/JUnit/software testing focus, not AI/Python engineering
 2026-11-26 | Nablon AI Associate AI Engineer | Eligibility gate: batch 2024–2026 only, 2027 ineligible
 2026-11-26 | Es Magico Agentic AI Intern (Internshala) | Recency gate: posted ~Nov 14–16 (~10–12 days ago from Nov 26)
-2026-11-25 | RecruitBots AI AI Engineer Intern (LinkedIn 4494911060) | Location gate: Hyderabad on-site only
-2026-11-25 | ThinkNovaa AI Intern (LinkedIn 4494782873) | Training org; performance-based stipend ₹10K max
-2026-11-25 | Jobs4PanIndia AI Intern (LinkedIn 4494797340) | Training org pattern; performance-based ₹10K max
-2026-11-25 | Crossing Infotech AI Intern (LinkedIn 4494907452) | Training org; same company pattern as prior rejections
-2026-11-25 | ComputeLib AI Software Development Intern (LinkedIn 4494774028) | Institution restriction in title: "from Premier Colleges"
-2026-11-25 | Micron Technology Intern (LinkedIn 4494758586) | Profile mismatch: no AI/ML engineering scope
-2026-11-25 | Thermo Fisher IT Intern (LinkedIn 4491691626) | Duplicate of already-tracked Nov 20 entry
-2026-11-25 | Duck Creek Technologies Sr. Associate Software Engineer (LinkedIn 4483434709) | Title gate: "Sr." = Senior
-2026-11-25 | Axentriax by Elevate Labs AI & ML Intern (LinkedIn 4491694412) | Training org, previously rejected
-2026-11-25 | Google PhD Software Engineer Intern Summer 2027 (LinkedIn 4462934581) | Degree gate: PhD required
-2026-11-25 | HackerRank AI Researcher Intern (LinkedIn 4482505388) | Degree gate: MS/PhD + exp gate: 2–3 years required
-2026-11-25 | Wellfound listings (Eshal AI DSE, ANM Tech, interactly.video, etc.) | Recency gate: all >7 days old
-2026-11-25 | Remotive listings (multiple Feb–Apr 2026) | Recency gate: stale, all Feb–Apr 2026
-2026-11-25 | Solvative Python AI/ML Intern (Remotive) | Recency gate: expired April 2026
-2026-11-25 | Taskly AI/ML Intern | Recency gate: posted Oct 20, 36 days old
-2026-11-25 | Maven Labs AI Creative & Product Intern (LinkedIn 4492576362) | Batch gate: 2025/2026 graduates only
-2026-11-25 | Vishwonix AI/ML Intern (LinkedIn 4492484112) | Location gate: Jaipur on-site
-2026-11-25 | YourAILens Studios AI Creative Intern – Generative AI Video (LinkedIn 4493192747) | Profile mismatch: generative AI video/creative arts, not engineering
-2026-11-25 | MediNex Workforce Machine Learning Intern (LinkedIn 4494363864) | Low stipend + basic scope: ₹14K/mo, no production systems
-2026-11-25 | MediNex Workforce AI & Machine Learning Intern (LinkedIn 4494369735) | Low stipend + basic scope: duplicate low-scope listing
-2026-11-25 | Crazy for Success Foundation AI Prompt Engineer (LinkedIn 4493236317) | Profile mismatch: prompt engineering training org, Pune location
-2026-11-25 | Jobs4PanIndia Artificial Intelligence Intern (LinkedIn 4494700309) | Profile mismatch: non-technical training org
-2026-11-25 | The Oz Studios GenAI Artist Intern (LinkedIn 4494327120) | Profile mismatch: creative arts, not engineering
-2026-11-25 | Zetheta Algorithms Software Engineer Intern (LinkedIn 4494311392) | Profile mismatch: generic SW dev + unpaid (AI Engineer already tracked Nov 24)
-2026-11-25 | Remotive AI/ML listings (multiple) | Recency gate: all results Feb–Apr 2026, >60 days old
 2026-11-27 | Crowe AI Business Solutions Technical Intern (hiredoor.in/jobs/ai-business-solutions-technical-intern-26f3c3) | profile mismatch: ERP/Dynamics 365/Salesforce consulting role; requires 75% annual travel; not AI/ML/Python engineering
 2026-11-27 | MetaCognition Research Engineering Intern (LinkedIn, Bengaluru) | experience gate: requires 2–5 years experience; Shubh is fresher
 2026-11-27 | Karya AI Engineering Intern (LinkedIn) | recency gate: posted 20 days ago; exceeds 7-day internship gate
@@ -1458,3 +1436,189 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-19 | Mercari India Internship Jan-Jun 2027 (LinkedIn 4502094632) | role gate: talent acquisition, not engineering
 2026-12-19 | Amazon SDE I Intern 2027 (LinkedIn 4502213792) | batch gate: graduation year 2028 only
 2026-12-19 | Meta Results AI Agent Development intern (Internshala 1797574474) | role gate: 1-month part-time platform testing at a training firm
+2026-12-26 | Jobs4PanIndia Data Science Intern (LinkedIn 4505247462) | stipend <=15K
+2026-12-26 | Xander Continental LLP Data Science Intern (LinkedIn 4505240850) | stipend <=15K
+2026-12-26 | Pinnacle Reliability Data Analyst-Intern (LinkedIn 4489261418) | no PPO
+2026-12-26 | Techno Air Systems Internship Trainee (LinkedIn 4505264780) | no PPO
+2026-12-26 | Rubrik Product Management Intern (LinkedIn 4506151245) | no PPO
+2026-12-26 | Voy Data Analyst Intern (LinkedIn 4505257102) | no PPO
+2026-12-26 | ViralChilly: Create | Grow | Learn WordPress Developer Internship in Jaipur (LinkedIn 4506376390) | no PPO
+2026-12-26 | College KakshA MERN Stack Developer Intern – Database-Driven Application Development (LinkedIn 4505248360) | full stack
+2026-12-26 | SunsysTechsol Pvt. Ltd. Web Development Intern (LinkedIn 4504283489) | no PPO
+2026-12-26 | Axentriax by Elevate Labs Web Development Intern (LinkedIn 4504259097) | no PPO
+2026-12-26 | Jobs4PanIndia Application Developer Intern (LinkedIn 4505255243) | stipend <=15K
+2026-12-26 | HARMAN India Intern (LinkedIn 4504210307) | no PPO
+2026-12-26 | HOPSCOTCH WHOLESALE TRADING PRIVATE LIMITED AI Stylist Internship in Mumbai (LinkedIn 4506321523) | no PPO
+2026-12-26 | Xander Continental LLP Back End Developer (LinkedIn 4505257110) | stipend <=15K
+2026-12-26 | VH Consulting India Associate Forward Deployed Engineer (Claude & Full-Stack AI) - Mumbai - 0-3Yrs (LinkedIn 4506360177) | full stack
+2026-12-26 | Axentriax by Elevate Labs Python Programming Intern (LinkedIn 4504265058) | no PPO
+2026-12-26 | JioStar Assistant Manager - Data Science and Analytics (LinkedIn 4495496954) | title gate
+2026-12-26 | ThinkNovaa Pvt. Ltd. Backend Developer Intern (LinkedIn 4505264819) | stipend <=15K
+2026-12-26 | Chirpn IT Solutions Software Development Internship in Jodhpur, Rajasthan (LinkedIn 4506321525) | no PPO
+2026-12-26 | Accenture in India AADC-Industry & Function-AI & Data-Product Engineering-Consultant (LinkedIn 4496785148) | experience not stated, not fresher/intern
+2026-12-26 | IDFC FIRST Bank Backend Engineer - AI Labs (LinkedIn 4455402531) | experience gate: needs 2+ years
+2026-12-26 | Alignerr Software Engineer - Project Creation (LinkedIn 4505149160) | experience not stated, not fresher/intern
+2026-12-26 | Infosys MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API (LinkedIn 4505271211) | experience not stated, not fresher/intern
+2026-12-26 | Razorpay Product Manager II - AI (LinkedIn 4506338596) | title gate
+2026-12-26 | UST Agentic AI Solutions Engineer (LinkedIn 4495474682) | experience not stated, not fresher/intern
+2026-12-26 | Fractal Fullstack Developer (LinkedIn 3631867155) | full stack
+2026-12-26 | Accenture in India AADC-Industry & Function-AI & Data-AI Labs- Consultant (LinkedIn 4496769805) | experience not stated, not fresher/intern
+2026-12-26 | Alignerr Technical Project Builder – AI-Assisted Development (LinkedIn 4505126926) | experience not stated, not fresher/intern
+2026-12-26 | Swiss Re Analytics Engineer II (LinkedIn 4497396425) | experience gate: needs 4+ years
+2026-12-26 | Infosys AI Driven_Cloud Security (LinkedIn 4506337104) | experience not stated, not fresher/intern
+2026-12-26 | Flexiple ML Engineer (LinkedIn 4506338475) | experience not stated, not fresher/intern
+2026-12-26 | PwC Acceleration Center India AI Developer - Senior Associate (LinkedIn 4472944376) | title gate
+2026-12-26 | Qualcomm AI Engineer (LinkedIn 4454269616) | needs 2+ years
+2026-12-26 | Archer Forward Deployed Engineer (Google Gemini Code Assist, 2-4 yrs) (LinkedIn 4506345234) | experience gate: needs 3+ years
+2026-12-26 | Google Web Solutions Engineer I, YouTube (LinkedIn 4497331540) | experience gate: needs 2+ years
+2026-12-26 | Infosys AI Application Engineer (LinkedIn 4472313103) | experience not stated, not fresher/intern
+2026-12-26 | PwC Acceleration Center India Azure AI Engineer - Senior Associate (LinkedIn 4488502995) | title gate
+2026-12-26 | Amazon Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS (LinkedIn 4506190873) | experience gate: needs 3+ years
+2026-12-26 | EY Manager - Business Consulting PI - TMT - CNS - BC - Finance - Bangalore (LinkedIn 4473718916) | title gate
+2026-12-26 | Microsoft Software Engineer II (LinkedIn 4498551471) | experience gate: needs 2+ years
+2026-12-26 | UST ML Engineer II (LinkedIn 4488212377) | experience gate: needs 3+ years
+2026-12-26 | Archer AI / ML Engineer (Generative AI, 2-4 yrs) (LinkedIn 4506336384) | experience gate: needs 3+ years
+2026-12-26 | SAP AI Platform Engineering Specialist- 3- 6 yrs. (LinkedIn 4496125629) | experience not stated, not fresher/intern
+2026-12-26 | Nextpower Applied AI Engineer (LinkedIn 4481100766) | experience gate: needs 5+ years
+2026-12-26 | Golden Opportunities Analyst AI Engineer - Gurgaon - GO/JC/5275/2026 (LinkedIn 4505226269) | experience gate: needs 2+ years
+2026-12-26 | Anaxee Digital Runners Private Limited Applied AI Residency 2026 (Students) (LinkedIn 4505217062) | not a job opening: student residency programme
+2026-12-26 | Info Origin Inc. AI Developer Trainee (Python+AI) (LinkedIn 4506134472) | location gate: Dehradun on-site
+2026-12-26 | College KakshA Data Science Intern – Machine Learning & Predictive Analytics (LinkedIn 4505240761) | no PPO
+2026-12-26 | KrisAtWork Prompt Engineer (LinkedIn 4505234823) | experience not stated, not fresher/intern
+2026-12-26 | College KakshA Prompt Engineering Intern – AI Agent Development & Smart Automation (LinkedIn 4505239791) | no PPO
+2026-12-26 | JLL Intern - Tech & AI Automation (LinkedIn 4506350578) | no PPO
+2026-12-26 | Zetheta Algorithms Private Limited Data Science Intern (LinkedIn 4505249434) | no PPO
+2026-12-26 | ETS Internship - Advanced Analytics (LinkedIn 4506175123) | no PPO
+2026-12-26 | The Nura Care Machine Learning Intern (LinkedIn 4505266787) | no PPO
+2026-12-26 | biolab.run Artificial Intelligence Engineer (LinkedIn 4504257363) | batch gate: 2nd/3rd year only; first 3 months unpaid
+2026-12-26 | Xander Continental LLP Data Analyst intern (LinkedIn 4505238873) | stipend <=15K
+2026-12-26 | DHL Associate Software Engineer - AI/ML Engineer (LinkedIn 4501966640) | experience gate: needs 2+ years
+2026-12-26 | Trail Forward Deployed Engineer (Contract) (LinkedIn 4498538066) | experience not stated, not fresher/intern
+2026-12-26 | Archer Custom Software Engineer (Reltio, 2-4 yrs) (LinkedIn 4506334667) | experience gate: needs 2+ years
+2026-12-26 | HackerKernel Python AI Developer (LinkedIn 4503815578) | experience gate: needs 2+ years
+2026-12-26 | Flexiple AI Inference Engineer (LinkedIn 4506364176) | experience not stated, not fresher/intern
+2026-12-26 | Flexiple Forward Deployed & Product Engineer, Applied AI (LinkedIn 4506369027) | experience not stated, not fresher/intern
+2026-12-26 | Dolby Laboratories PhD Research Intern (LinkedIn 4473297690) | no PPO
+2026-12-26 | IBM Data Engineer-Data Platforms-Databricks (LinkedIn 4480629719) | experience not stated, not fresher/intern
+2026-12-26 | Foundrings LLP AADC-Industry & Function-AI & Data-Product Engineering-Sr Analyst 2 (LinkedIn 4506370549) | title gate
+2026-12-26 | Levi Strauss & Co. Associate Product Manager - Sizing (LinkedIn 4497140165) | title gate
+2026-12-26 | Celonis Full stack AI Engineer (LinkedIn 4452578944) | full stack
+2026-12-26 | Career Elevators Software Development Engineer (LinkedIn 4505236647) | needs 2-6 years
+2026-12-26 | IBM Technical Consultant-AI Integration (LinkedIn 4488548075) | experience not stated, not fresher/intern
+2026-12-26 | Foundrings LLP AADC-Industry & Function-AI & Data-Product Engineering-Consultant (LinkedIn 4506380075) | experience not stated, not fresher/intern
+2026-12-26 | Rubrik Software Engineer - Enterprise Apps (LinkedIn 4498283922) | experience gate: needs 2+ years
+2026-12-26 | WSP in India Senior AI Engineer (LinkedIn 4462505770) | title gate
+2026-12-26 | Super Trading App Quant Trader Developer (LinkedIn 4505257351) | experience not stated, not fresher/intern
+2026-12-26 | S&P Global Senior Machine Learning Engineer (LinkedIn 4454759914) | title gate
+2026-12-26 | Linde@India Process Systems Engineer - AI Hub (LinkedIn 4490329123) | experience gate: needs 6+ years
+2026-12-26 | UST Java Card Applet Development Engineer (LinkedIn 4495476534) | experience not stated, not fresher/intern
+2026-12-26 | ING Nederland Internship Model Validation, Agentic AI & Data Science Research (LinkedIn 4505201214) | location gate: not open to India
+2026-12-26 | Samsung Electronics France AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois (LinkedIn 4498205957) | location gate: not open to India
+2026-12-26 | Celonis Intern AI & Management Consulting (Agentic Customer Journey) (LinkedIn 4495452000) | no PPO
+2026-12-26 | Flip AI Internship Strategy M&A (m/f/d) (LinkedIn 4489977272) | no PPO
+2026-12-26 | Embotech Perception Software Internship – AVM (Automated  Vehicle Marshalling) (LinkedIn 4506168844) | location gate: not open to India
+2026-12-26 | Fastweb + Vodafone INTERNSHIP – AI Algorithm & Generative AI Engineer Junior (LinkedIn 4464343526) | location gate: not open to India
+2026-12-26 | Motional Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) (LinkedIn 4495463659) | location gate: not open to India
+2026-12-26 | BSH Home Appliances Group Intern (m/f/d) (LinkedIn 4454972854) | location gate: not open to India
+2026-12-26 | ABB Internship - AI Specialist (LinkedIn 4501251744) | location gate: not open to India
+2026-12-26 | Embotech Perception Software Internship – ATS (Autonomous  Tractor Solution) (LinkedIn 4506150874) | location gate: not open to India
+2026-12-26 | ConnectPrep Data Analyst Internship (LinkedIn 4506364234) | location gate: not open to India
+2026-12-26 | Adobe 2027 Intern - Research Scientist (LinkedIn 4489572265) | no PPO
+2026-12-26 | SAP AI Developer – Student Internship (Joule Studio) (LinkedIn 4488215409) | location gate: not open to India
+2026-12-26 | SAP AI Developer — Student Internship (LinkedIn 4487805509) | location gate: not open to India
+2026-12-26 | Nuclear Promise X Nuclear Digital Consulting Intern (Coming Soon!) (LinkedIn 4442855426) | location gate: not open to India
+2026-12-26 | Johnson & Johnson Innovative Medicine Summer Intern - Statistics & Decision Sciences (LinkedIn 4498213045) | location gate: not open to India
+2026-12-26 | Remote Hunter Intern - Software Engineer, AI (LinkedIn 4505205662) | location gate: not open to India
+2026-12-26 | Riot Games Machine Learning Engineering Intern (Masters/PhD) - Summer 2027 (LinkedIn 4488246821) | location gate: not open to India
+2026-12-26 | TaskVerse Data Scientist (LinkedIn 4506368592) | location gate: not open to India
+2026-12-26 | SteerSuite AI-Native Intern (LinkedIn 4506373093) | location gate: not open to India
+2026-12-26 | Esker Stage - Ingénieure IA / Ingénieur IA - SLM & Infrastructure agentique (LinkedIn 4497315279) | location gate: not open to India
+2026-12-26 | Honeywell Technologies Spring 2027 Artificial Intelligence/Machine Learning Co-Op (LinkedIn 4473515101) | location gate: not open to India
+2026-12-26 | Veracity Insurance Solutions, LLC Automation Specialist Intern (LinkedIn 4490534640) | experience gate: needs 2+ years
+2026-12-26 | Johnson & Johnson Innovative Medicine Summer Intern - AI/ML (LinkedIn 4498517796) | location gate: not open to India
+2026-12-26 | NVIDIA Software Engineering Intern, AI Inference Systems - Summer 2027 (LinkedIn 4497123249) | location gate: not open to India
+2026-12-26 | Block Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) (LinkedIn 4426560529) | location gate: not open to India
+2026-12-26 | eClerx Associate Process Manager (LinkedIn 4506349597) | title gate
+2026-12-26 | Zetheta Algorithms Private Limited Artificial Intelligence Engineer (LinkedIn 4506349817) | location gate: not open to India
+2026-12-26 | NVIDIA Deep Learning Software Engineering Intern - Summer 2027 (LinkedIn 4497116431) | location gate: not open to India
+2026-12-26 | micro1 AI/ML Engineer, Internal Platforms (LinkedIn 4506171750) | location gate: not open to India
+2026-12-26 | Motorola Solutions Command Center Solutions Services (CCSS) Engineering Organization - Software Engineer (LinkedIn 4482148944) | experience gate: needs 2+ years
+2026-12-26 | SR2 Forward Deployed Robotics Engineer (LinkedIn 4504211493) | location gate: not open to India
+2026-12-26 | Blacksmith Agency AI Software Engineer (Remote, Manizales) (LinkedIn 4506302498) | location gate: not open to India
+2026-12-26 | First Job AI/ML Engineer - Flask, Django, Python (LinkedIn 4505241427) | experience not stated, not fresher/intern
+2026-12-26 | Goldman Sachs The Core Engineering-L2-Hyderabad-Analyst-Software Engineering (LinkedIn 4489557654) | experience gate: needs 5+ years
+2026-12-26 | ThinkNovaa Data Analyst Intern (LinkedIn 4505237883) | stipend <=15K
+2026-12-26 | HW Saver LLP Ai Engineer (LinkedIn 4504204810) | location gate: Kerala on-site/hybrid
+2026-12-26 | algoleap Junior Forward Deployed Engineer (FDE) (LinkedIn 4503899841) | experience not stated, not fresher/intern
+2026-12-26 | ThinkNovaa Pvt. Ltd. Machine Learning Intern (LinkedIn 4505259049) | stipend <=15K
+2026-12-26 | ThinkNovaa Pvt. Ltd. Artificial Intelligence Intern (LinkedIn 4505240853) | stipend <=15K
+2026-12-26 | Bain & Company Analyst - ENR (Full Stack Developer) CoE (LinkedIn 4496704576) | full stack
+2026-12-26 | GitLab Threat Research Engineer (LinkedIn 4498162097) | experience not stated, not fresher/intern
+2026-12-26 | Accenture Romania Generative AI Engineer (LinkedIn 4478823026) | location gate: not open to India
+2026-12-26 | D. E. Shaw India Private Limited Senior Member, Tech or Lead Tech (GAI Tech) (LinkedIn 4498219757) | title gate
+2026-12-26 | Archer Custom Software Engineer (Microsoft Fabric, 2-4 yrs) (LinkedIn 4506337400) | experience gate: needs 3+ years
+2026-12-26 | Honeywell Aerospace Software Engr II (LinkedIn 4489959648) | experience gate: needs 2+ years
+2026-12-26 | Tesco Technology Software Development Engineer II (LinkedIn 4495926417) | experience not stated, not fresher/intern
+2026-12-26 | UST Architect I - Enterprise Solutions (LinkedIn 4488248008) | title gate
+2026-12-26 | Availity ServiceNow Developer III (LinkedIn 4473784714) | title gate
+2026-12-26 | Xander Continental LLP Machine Learning Engineer (LinkedIn 4505252395) | stipend <=15K
+2026-12-26 | TalentRabbit Senior Software Engineer (LinkedIn 4506328959) | title gate
+2026-12-26 | Koch Data Management Engineer (LinkedIn 4473752537) | experience gate: needs 4+ years
+2026-12-26 | Wipro DEVELOPER L3 (LinkedIn 4506365760) | experience gate: needs 3+ years
+2026-12-26 | JPMorganChase Software Engineer III - Java Full Stack (LinkedIn 4498293375) | title gate
+2026-12-26 | IBM Application Developer-SAP ABAP HANA (LinkedIn 4488916701) | experience not stated, not fresher/intern
+2026-12-26 | Okta Senior Software Engineer (LinkedIn 4472901114) | title gate
+2026-12-26 | Visteon Corporation Senior Software Engineer 2 (LinkedIn 4480789623) | title gate
+2026-12-26 | Super Trading App Full Stack Engineer (LinkedIn 4505257127) | full stack
+2026-12-26 | Trelleborg Sealing Solutions Engineer - Cloud Solutions (LinkedIn 4497152207) | experience gate: needs 2+ years
+2026-12-26 | Luxembourg Institute of Science and Technology (LIST) INT-26036-IN RETRIEVAL-AUGMENTED GENERATION FOR FINANCIAL REGULATION VIA LLM ORCHESTRATION AND HYBRID SYMBOLIC-SUBSYMBOLIC AI (LinkedIn 4505206351) | location gate: not open to India
+2026-12-26 | a.s.r. Stage AI & Observability (LinkedIn 4506173881) | location gate: not open to India
+2026-12-26 | Levi Strauss & Co. ERP Engineer II (LinkedIn 4472300385) | experience gate: needs 4+ years
+2026-12-26 | Wayve Intern, FORGE (LinkedIn 4497810653) | location gate: not open to India
+2026-12-26 | Smartsheet Freshservice Engineer (LinkedIn 4497517596) | experience not stated, not fresher/intern
+2026-12-26 | Tesco Bengaluru Software Development Engineer II (LinkedIn 4495968204) | experience not stated, not fresher/intern
+2026-12-26 | Evolute Group Engineer Software Development (LinkedIn 4506346430) | experience gate: needs 2+ years
+2026-12-26 | Airbnb Machine Learning Engineer, Assistance Engineering (LinkedIn 4389037343) | experience gate: needs 2+ years
+2026-12-26 | Infobip Solution Engineer (LinkedIn 4450324932) | experience gate: needs 3+ years
+2026-12-26 | ElevenLabs Research Engineer (LinkedIn 4474366591) | experience gate: needs 3+ years
+2026-12-26 | Exadel Middle AI Agent & Developer Experience Engineer (LinkedIn 4506184636) | location gate: not open to India
+2026-12-26 | Evlo AI LLM / GenAI Engineer (LinkedIn 4505259374) | location gate: not open to India
+2026-12-26 | PKSHA Technology AIプロダクトエンジニア【AI SaaS/RPA】 (LinkedIn 4505250632) | location gate: not open to India
+2026-12-26 | Blacksmith Agency Applied AI Engineer (Remote, Huancayo) (LinkedIn 4506372232) | location gate: not open to India
+2026-12-26 | MailerMen AI / Machine Learning Engineer (LinkedIn 4505235919) | experience not stated, not fresher/intern
+2026-12-26 | Infosys DAAI - AI/ML Engineer (LinkedIn 4489069715) | experience not stated, not fresher/intern
+2026-12-26 | BLOOMTECH, Inc Artificial Intelligence Engineer Fully Remote (LinkedIn 4504245960) | experience gate: needs 2+ years
+2026-12-26 | Firstsource Senior Software Engineer - Gen AI (LinkedIn 4473747633) | title gate
+2026-12-26 | WSP in India AI - Solution Engineer (LinkedIn 4497507630) | experience not stated, not fresher/intern
+2026-12-26 | Just Appraised GTM Engineer (LinkedIn 4495444028) | location gate: not open to India
+2026-12-26 | Birdeye AI Engineer / Senior AI Engineer– Full Stack (LinkedIn 4495788773) | title gate
+2026-12-26 | Gen-AX株式会社 【Forward Deployed Engineer】フルリモート・フルフレックス／生成AI (LinkedIn 4505248132) | location gate: not open to India
+2026-12-26 | NVIDIA AI and Quant DevTech Engineer - New College Grad 2027 (LinkedIn 4497387832) | location gate: not open to India
+2026-12-26 | Rush University Medical Center Forward Deployed Engineer - AI & Healthcare Technology (LinkedIn 4504989980) | location gate: not open to India
+2026-12-26 | G Talent 【AI Engineer】 Generative AI × In-House SaaS × Remote Work / JLPT N2 (LinkedIn 4504978752) | experience gate: needs 2+ years
+2026-12-26 | 株式会社ギークリー（GEEKLY） 【基本フルリモート】フルスタックエンジニア（AIシステム開発） セカンドサイトアナリティカ株式会社(385284) (LinkedIn 4506347258) | location gate: not open to India
+2026-12-26 | Netrolynx AI AI/ML Engineer (LinkedIn 4504280120) | experience gate: needs 2+ years
+2026-12-26 | McKesson Associate Software Engineer, Incentives (LinkedIn 4506166336) | location gate: not open to India
+2026-12-26 | Optum Associate Software Engineer (LinkedIn 4506321411) | location gate: not open to India
+2026-12-26 | doda (デューダ) 【新宿／リモート可】DX戦略支援 機械学習・MLOPSエンジニア◆先端技術×柔軟な働き方 (LinkedIn 4506129960) | location gate: not open to India
+2026-12-26 | Artefact Data Scientist Colombia (LinkedIn 4388142584) | location gate: not open to India
+2026-12-26 | 株式会社ギークリー（GEEKLY） 【フルリモート】AI機械学習エンジニア 株式会社Athena Technologies(410015) (LinkedIn 4506336433) | location gate: not open to India
+2026-12-26 | Sage Developer - Scala (LinkedIn 4489988516) | experience not stated, not fresher/intern
+2026-12-26 | BeaconFire Inc. Generative AI Engineer (LinkedIn 4504246340) | location gate: not open to India
+2026-12-26 | Amoha Recruitment Services LLC AI/ML Engineer (LinkedIn 4504211832) | location gate: not open to India
+2026-12-26 | Torentify Python/R Programmer (Remote) (LinkedIn 4506356495) | location gate: not open to India
+2026-12-26 | Databricks Associate Forward Deployed Engineer (LinkedIn 4495727756) | experience gate: needs 2+ years
+2026-12-26 | PUMA Group AI Engineer – DTC Platform Engineering (LinkedIn 4489970393) | experience gate: needs 4+ years
+2026-12-26 | Easemytrip Generative AI Engineer (Naukri 120525010837) | needs 2+ years
+2026-12-26 | Talent Join AI Engineer voice (Naukri 231226030918) | needs 3+ years
+2026-12-26 | Solvative AI/ML Engineer (RemoteOK 1139508) | needs 2-3 years
+2026-12-26 | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2015029 | needs 2+ years
+2026-12-26 | https://zeissgroup.wd3.myworkdayjobs.com/External/job/Bangalore/Software-Engineer_JR_1056006 | experience not stated, not fresher/intern
+2026-12-26 | https://wellfound.com/jobs/5381546-ai-engineer (Save8 AI Engineer) | experience not stated, not fresher/intern
+2026-12-26 | https://wellfound.com/jobs/5269003-gen-ai-engineer (Rezifi Gen AI Engineer) | experience not stated, not fresher/intern
+2026-12-26 | https://wellfound.com/jobs/5269013-fresher-ai-developer (Rezifi Fresher AI Developer) | CTC <12 LPA
+2026-12-26 | https://recruiting.ultipro.com/EXO1000EXO (Exostar Software Engineer-Intern, Indeed d59084a22a52d610) | no PPO
+2026-12-26 | https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-101-innovations1798211804 | no PPO
+2026-12-26 | https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evonexis1798174434 | no PPO
+2026-12-26 | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-opalcode1798094620 | no PPO
+2026-12-26 | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-opalcode1798094299 | no PPO
