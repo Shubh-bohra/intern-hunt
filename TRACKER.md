@@ -14,6 +14,8 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-27 | SixSense | AI Engineer | Bengaluru | Hybrid | Fit: STRETCH (computer vision); 0-2 yrs, freshers welcome; Python+pandas+SQL = FloatChat; CTC unverified | https://careers.sixsense.ai/jobs/8915762-ai-engineer
+---
 - [ ] 2026-12-26 | Auric AI Labs | AI Researcher: Defense and Intelligence | Bengaluru | Not stated | Fit: parallel agents+RAG = TriageForge+FloatChat; fresh graduates welcome, CTC unverified; defense domain | https://www.linkedin.com/jobs/view/4504987312
 - [ ] 2026-12-26 | Quora | Software Engineer New Grad, ML Platform | Remote | Remote | Fit: STRETCH, eligibility unconfirmed (posting says US/Canada, Quora's country page lists India); Python backend+latency = Tez Health; 10:30pm-4:30am IST overlap; CTC unverified | https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application
 ---
@@ -1128,39 +1130,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-28 | Lexsi Labs AI Agent Engineer Intern (LinkedIn 4495337462, Nov 27 repost) | Already in REJECTED tracker (Nov 14) — location gate: Mumbai on-site; outside Bengaluru/remote scope
 2026-11-28 | Auric AI Labs Backend Engineer (LinkedIn 4495364418, Nov 28 repost) | Already in REJECTED tracker (Nov 14) — experience gate: 1+ years required
 2026-11-28 | Crossing Infotech AI Intern (LinkedIn 4495017732, Nov 26 repost) | Already in REJECTED tracker (Nov 24, Nov 25) — training org pattern
-2026-11-26 | PSPM Technologies AI/ML R&D Intern (LinkedIn) | UNPAID — no stipend offered
-2026-11-26 | Zetheta Algorithms AI Engineer new listing 4494793635 (LinkedIn) | UNPAID/project-based capstone (second unpaid listing this week)
-2026-11-26 | R Systems AI Full-Stack Engineering Intern (LinkedIn) | Location: Noida on-site only
-2026-11-26 | ENPOINTE AI/ML Engineer Internship (LinkedIn) | Location: Mumbai on-site only
-2026-11-26 | IIT Kanpur DF Zoho/Python/AI Intern (LinkedIn) | Location: Kanpur — not Bengaluru/remote
-2026-11-26 | Lamipak AI Engineer (LinkedIn) | Location: New Delhi on-site only
-2026-11-26 | Dexterz Technology ML Intern (LinkedIn) | Stale — application deadline was Sep 24
-2026-11-26 | Neo Tech AI AI Intern Fresher (LinkedIn) | Training/certificate company pattern
-2026-11-26 | MediNex Workforce AI & ML Intern (LinkedIn) | Staffing agency — MediNex previously rejected
-2026-11-26 | MediNex Workforce ML Intern (LinkedIn) | Staffing agency — MediNex previously rejected
-2026-11-26 | Jobs4PanIndia AI Intern (LinkedIn) | Performance-based ₹10K, certificate mill pattern
-2026-11-26 | ThinkNovaa AI Intern (LinkedIn) | Certificate mill pattern, performance-based ₹10K
-2026-11-26 | KLA Engineering AI (LinkedIn, Chennai) | Experience gate: requires Master's or Bachelor's + 2 years minimum
-2026-11-26 | JAGGAER Associate Developer Agentic AI (LinkedIn) | Experience gate: 1-2 yrs minimum + Location: Hyderabad on-site
-2026-11-26 | IDfy Emerging Artisan (LinkedIn, Mumbai) | Experience gate: 1-2 yrs minimum + Location: Mumbai
-2026-11-26 | RecruitBots AI AI Software Engineer GenAI (LinkedIn) | Experience gate: 1-2 yrs minimum; Bengaluru on-site
-2026-11-26 | NTT DATA Associate Engineer AI (LinkedIn, Chennai) | Location: Chennai + generic JD
-2026-11-26 | Albertsons Advanced Engineer Software AI/Agentic (LinkedIn) | Level: Mid-Senior — experience gate fails
-2026-11-26 | RecruitBots AI AI Engineer Intern (LinkedIn, Hyderabad) | Location: Hyderabad on-site, not Bengaluru/remote
-2026-11-26 | DXORA AI Engineer Intern (HireDoor ai-engineer-intern-fded00) | Recency gate: posted 12 days ago (> 7-day intern limit)
-2026-11-26 | CRUV AI Engineer Intern (Wellfound 4696235) | Recency gate: posted 2 months ago
-2026-11-26 | Clarion Analytics Intern GenAI/LLM/Vision AI (Indeed/remote) | Recency gate: posted ~1 month ago
-2026-11-26 | Langslide Full-Stack AI Engineer Intern (Wellfound 4101394) | Recency gate: reposted 1 month ago
-2026-11-26 | Digitals AI Generative AI Engineer Freshers 2026/27 (Hirastra) | Recency gate: FT role posted 25 days ago (> 14-day FT limit)
-2026-11-26 | UptimeAI GenAI Engineer (Hirastra, Bengaluru hybrid) | Experience gate: 1–3+ yrs minimum (Shubh at 0 yrs)
-2026-11-26 | AGRATI Tech Labs AI Engineer Intern (HireDoor ai-engineer-intern-9ecbd4) | Recency gate: posted 8 days ago (Nov 18, just outside 7-day limit)
-2026-11-26 | Velqumi AI Engineer Intern (HireDoor ai-engineer-intern-beef5b) | Recency gate: posted 8 days ago (Nov 18, outside 7-day limit)
-2026-11-26 | Revrag AI Technology AI Engineer Intern (HireDoor ai-engineer-intern-e86e17) | Recency gate: posted 8 days ago (Nov 18) + on-site Bengaluru mismatch with recency
-2026-11-26 | Vahan AI Engineer Intern (HireDoor ai-engineer-intern-d38d8a and fe5f04) | Recency gate: posted 8–10 days ago
-2026-11-26 | Discover Dollar AI Engineer Intern Agentic AI (Hirastra/Keka) | Recency gate: added Oct 12 (> 7-day intern limit)
-2026-11-26 | Siemens Agentic QA Intern | Profile mismatch: Java/JUnit/software testing focus, not AI/Python engineering
-2026-11-26 | Nablon AI Associate AI Engineer | Eligibility gate: batch 2024–2026 only, 2027 ineligible
-2026-11-26 | Es Magico Agentic AI Intern (Internshala) | Recency gate: posted ~Nov 14–16 (~10–12 days ago from Nov 26)
 2026-11-27 | Crowe AI Business Solutions Technical Intern (hiredoor.in/jobs/ai-business-solutions-technical-intern-26f3c3) | profile mismatch: ERP/Dynamics 365/Salesforce consulting role; requires 75% annual travel; not AI/ML/Python engineering
 2026-11-27 | MetaCognition Research Engineering Intern (LinkedIn, Bengaluru) | experience gate: requires 2–5 years experience; Shubh is fresher
 2026-11-27 | Karya AI Engineering Intern (LinkedIn) | recency gate: posted 20 days ago; exceeds 7-day internship gate
@@ -1622,3 +1591,141 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-26 | https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evonexis1798174434 | no PPO
 2026-12-26 | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-opalcode1798094620 | no PPO
 2026-12-26 | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-opalcode1798094299 | no PPO
+2026-12-27 | https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/LLM-Full-Stack-Engineer_ATCI-5818379-S2072302 (8126 ASOL- Hyderabad 3 SEZ Company - LLM Full Stack Engineer) | full stack
+2026-12-27 | https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Staff-Software-Engineer-Python--Gen-AI-LLM_R5061772 (OG1121 Meridium Services and Labs Private Limited - Staff Software Engineer-Python, Gen AI,LLM) | senior title
+2026-12-27 | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-QA-Engineer---Agentic-AI--LLM-Testing---Python-Automation-from-5--Years_2034067 (123 Cisco Systems (India) Private Limited - Software QA Engineer – Agentic AI, LLM Testing & Python Automation from 5+ Years) | needs 3+ years
+2026-12-27 | https://in.indeed.com/viewjob?jk=957614188d2ae0cf (ClanX - Senior AI Engineer (LLM Inference & Fine-Tuning)) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=4f1ea1f3b4ac5069 (The Viswa Group - AI Engineer – Full Stack Developer (GenAI / LLM) ( 3 - 6 yrs )) | full stack
+2026-12-27 | https://in.indeed.com/viewjob?jk=6cca6efa6a03355b (Smytten - AI/ML Engineer (LLM & RAG)) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4503899289 (Headway Tek - Generative AI / LLM Engineer) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4506165506 (Teamware Solutions - AI Validation Engineer – GenAI/LLM) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4505462609 (TekValue IT Solutions - ML Engineer – Custom LLM & Evaluation) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4503701386 (Crewlia - Senior Rust Engineer – LLM Evaluation) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503712040 (Crewlia - Senior Go Engineer – LLM Evaluation) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503703284 (Crewlia - Senior Python Engineer – LLM Evaluation) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503700355 (Crewlia - Senior Software Engineer – LLM Evaluation) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503065159 (SalesForce - Lead AI/ML Engineer (LLM Post-Training)) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4501969091 (Crewlia - Senior Software Engineer – LLM Evaluation & Repository Validation) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503012630 (Crewlia - Senior Software Engineer – C#(LLM Evaluation & Repository Validation)) | senior title
+2026-12-27 | https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633 (Wells Fargo.com - Lead Software Engineer - GenAI, LLM, RAG, Agentic AI) | senior title
+2026-12-27 | https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20855 (Diebold Nixdorf - Senior Site Reliability Engineer (SRE), Observability, Kubernetes, Terraform, LLM, RAG) | senior title
+2026-12-27 | https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/LLM-Full-Stack-Engineer_ATCI-5731287-S2066422-1 (Accenture - LLM Full Stack Engineer) | full stack
+2026-12-27 | https://jobs.smartrecruiters.com/NBCUniversal3/744000168631789-senior-staff-ai-engineer-mural (NBCUniversal - Senior Staff AI Engineer - Mural) | senior title
+2026-12-27 | https://jobs.smartrecruiters.com/NBCUniversal3/744000168630330-senior-staff-ai-engineer-content-velocity (NBCUniversal - Senior Staff AI Engineer - Content Velocity) | senior title
+2026-12-27 | https://jobs.smartrecruiters.com/NBCUniversal3/744000168617739-dreamworks-technology-senior-ai-software-engineer (NBCUniversal - DreamWorks Technology - Senior AI Software Engineer) | senior title
+2026-12-27 | https://jobs.smartrecruiters.com/BoschGroup/744000167869290-software-engineer-ai-full-stack-senior- (Bosch Group - Software Engineer AI & Full-Stack Senior) | full stack
+2026-12-27 | https://jobs.smartrecruiters.com/ApplaudoStudios/744000167703358-senior-software-engineer-ai-native-product-builder (Applaudo Studios - Senior Software Engineer — AI-Native Product Builder) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502176509 (Haystack - Junior AI Engineer) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4502697155 (Staffingine - Junior Data Engineer with Agentic AI) | needs 5+ years
+2026-12-27 | https://jobs.workable.com/view/heLKNEBL1XUGJkaq8KLGBL/hybrid-senior-software-engineer---golang-in-bengaluru-at-proximity-works (Proximity Works - Senior Software Engineer - GoLang) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=5bb229bcb53e5f61 (Emerson - Staff Software Engineer - C++) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4506346430 (Evolute Group - Engineer Software Development) | needs 2+ years
+2026-12-27 | https://vegapay.keka.com/careers/jobdetails/100131 (Vegapay - Software Development Engineer - Frontend) | needs 2+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504655849 (Tesco Bengaluru - Software Development Engineer III) | needs 8+ years
+2026-12-27 | https://apply.ukg.com/careers/job/893399470754 (PeopleDoc - Lead Software Development Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502800098 (JioHotstar - Senior Software Development Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504152776 (Uplers - Senior Software Development Engineer) | senior title
+2026-12-27 | https://fa-erng-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010 (Societe Generale - Specialist Software Engineer - DevOps Development) | needs 6+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504046333 (UST - Software Development Engineer (AUTOSAR MCAL)) | needs 3+ years
+2026-12-27 | https://fa-erng-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/551 (Societe Generale - Specialist Software Engineer - Application Development) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4505207547 (Arrcus, Inc. - Network Infrastructure Software Development – Principal Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503970069 (Media.net - Lead Software Development Engineer (Machine Learning)) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503961465 (Media.net - Software Development Engineer II (Machine Learning)) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504156120 (Prime Video & Amazon MGM Studios - Senior Software Development Engineer, Prime Video Offers Expansion) | senior title
+2026-12-27 | https://www.amazon.jobs/en/jobs/10628367/senior-software-development-engineer-prime-video-offers-expansion (Amazon - Senior Software Development Engineer, Prime Video Offers Expansion) | senior title
+2026-12-27 | https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Bangalore-India/Software-Development-Engineer-in-Test--SDET----Embedded-Firmware---SIL---Senior-Engineer--GJFA-6-Level-1--_R-2026-50801-1 (Alcon - Software Development Engineer in Test (SDET) – Embedded Firmware / SIL – Senior Associate Engineer) | senior title
+2026-12-27 | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Development-Test-Engineer--SD-WAN--security--L2-L3---data-center-networking---8-12-years-_2035038 (Cisco - Software Development Test Engineer (SD-WAN, security, L2/L3, data center networking)) | needs 8+ years
+2026-12-27 | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Development-Test-Engineer---8-to-12yrs---L2-L3-Networking-SDWAN--Automation--Python_2030453-1 (Cisco - Software Development Test Engineer - 8 to 12yrs - L2/L3 Networking/SDWAN, Automation, Python) | needs 8+ years
+2026-12-27 | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Development-Test-Engineer--switching--wireless--and-routing-platforms--SD-WAN--security--L2-L3---8-12-years-_2035036 (Cisco - Software Development Test Engineer (switching, wireless, and routing platforms, SD-WAN, security, L2/L3)) | needs 8+ years
+2026-12-27 | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-AI-CAD-Tool-Development-Engineer_JR2032216-1 (IN01 NVIDIA Graphics Bengaluru - Senior AI CAD Tool Development Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=07fbaba504a45bfb (Quest Global - AI/ML Engineer) | needs 3+ years
+2026-12-27 | https://in.indeed.com/viewjob?jk=5a48f25c502de7ec (Indeed - Agentic AI Engineer - Privacy and Security) | needs 3+ years
+2026-12-27 | https://in.indeed.com/viewjob?jk=411db42f8ba3d4dc (George P. Johnson - Senior AI Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=880360c1271ed6f2 (Optum - Lead AI/ML Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=d926191d25abd080 (10decoders - AI Engineer) | needs 6+ years
+2026-12-27 | https://in.indeed.com/viewjob?jk=f4fe4afeab397fa5 (Prudential Plc - Lead AI Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=db41792d74b7638e (The Nielsen Company - Senior AI Remediation Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=4de1708b5aee86af (GE HealthCare - Full Stack AI Engineer - eCommerce) | full stack
+2026-12-27 | https://in.indeed.com/viewjob?jk=a282bcbc24627f77 (Teradata - Senior Staff AI Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=aed16e61fabe936e (Thales - Technical Lead(AI Engineer)) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=70b8ee871776368a (Chubb Insurance - Lead AI/ML Engineer) | senior title
+2026-12-27 | https://jobs.workable.com/view/pf4TnoCMxoY5MkuCE5TgRz/senior-ai-engineer%2Ftech-lead-in-bengaluru-at-weekday-ai (Weekday AI - Senior AI Engineer/Tech Lead) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4506350857 (Flexiple - AI Engineer) | needs 3+ years
+2026-12-27 | https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-BLR-Divyasree-Technopolis/AI-Engineer_R0125212-1 (LSEG Risk Intelligence - AI Engineer) | needs 6+ years
+2026-12-27 | https://getastraus.zohorecruit.in/jobs/Careers/91259000012641108/ai-engineer (Astra Security - AI Engineer) | needs 2+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4505156886 (Talent500 - AI Engineer) | needs 2+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4495948148 (Actalent - Ai Engineer) | needs 8+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4503973875 (TAC Security - AI Engineer) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4502923407 (Golden Opportunities - AI Engineer) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4503666670 (Arohana Tech Solutions - AI Engineer – Generative AI) | needs 8+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4506341638 (Teamware Solutions - AI Agent Engineer) | needs 5+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504968235 (ScaleNewWorks - AI - Principal Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504989582 (UST - Generative AI Engineer) | needs 6+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4506301649 (Accelon Consulting - Python AI Engineer) | needs 7+ years
+2026-12-27 | https://apply.careers.microsoft.com/careers/job/1970393557140203 (Microsoft - Senior AI Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4505931705 (Zycus - AI Native Engineer) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504414784 (Teradata - Senior AI Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4505167512 (Talent500 - Senior AI Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4505432055 (CGI - Senior AI Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4505149937 (YMinds.AI - AI/ML Engineer) | needs 7+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4505434679 (Dassault Systèmes - AI Data Engineer) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4505166221 (Talent500 - AI/ML Engineer) | needs 2+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4502851201 (Success Pact - Staff AI Engineer) | senior title
+2026-12-27 | https://e6data.zohorecruit.in/jobs/Careers/153870000004836041/lead-ai-engineer (e6data - Lead AI Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504816580 (Uplers - Senior AI Engineer) | senior title
+2026-12-27 | https://jobs.ashbyhq.com/refoldai/d8a285c0-2d4c-487e-9d5a-31178e35ad61 (Refold AI - Senior AI Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502843842 (MyCareernet - Applied AI Engineer) | needs 6+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4487777385 (Jacobs - AI Data Engineer) | needs 3+ years
+2026-12-27 | https://jobsapi.ceipal.com/APISource/v1/index.html?api_key=akt2R2drdWZNd2Vucy9EZmJPSHlIdz09&cp_id=&job_id=z5G7h3l6a1kMvyS65NP3c1VPOFBo2zfdazj8Jja67qU=&bgcolor=1e88e5 (Boyen Haddin & The Giant HR Consultant - Generative AI Engineer) | needs 3+ years
+2026-12-27 | https://careers.wipro.com/job/-/1381474955/ (Wipro - AI Engineer L1) | needs 2+ years
+2026-12-27 | https://in.indeed.com/viewjob?jk=dbb878b380489847 (Indeed - Senior Machine Learning Engineer) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=2ee60c6e7b93d36f (PayPal - Sr Machine Learning Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4506113361 (Techno-Comp Computer Services - Machine Learning Engineer) | needs 8+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504679723 (NuPlay AI - Machine Learning Engineer) | needs 2+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4504445579 (Whitefield - Machine Learning Engineer) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4503620545 (Embitel Technologies - Machine Learning Engineer) | needs 6+ years
+2026-12-27 | https://cleardemand.bamboohr.com/careers/40 (ClearDemand - Machine Learning Engineer I) | needs 2+ years
+2026-12-27 | https://7-eleven-gsc.ripplehire.com/candidate/?token=xRX3yWuPaSF0NIdF21oh&source=CAREERSITE#detail/job/10836 (7-Eleven Global Solution Center - Lead Machine Learning Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504574343 (Recrew AI - Senior Machine Learning Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503142328 (Atlassian - Senior Machine Learning Engineer - Responsible AI) | senior title
+2026-12-27 | https://jobs.lever.co/everbridge/516bdab8-491c-4d9d-b435-9cc7c6f0ac49 (everbridge - Senior Software Engineer I – Backend & AI-Enabled) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=cbb328c08f443188 (ClanX - Senior Backend Engineer - Bengaluru) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=d0ed24edf352554a (Truecaller - Senior Software Engineer, Backend) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=240aff8fcc77614f (Indeed - Sr. Java Backend Engineer (Immediate Joiners)) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=4aba61f07ca6cff4 (Indeed - Senior Backend Engineer (Node.js, Kafka & Real-Time Chat)) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=b50bf71ff598db97 (N-iX - Senior Backend Support Engineer (Python)) | senior title
+2026-12-27 | https://jobs.workable.com/view/1t29XdjnsY3tC7uUziawNC/hybrid-senior-backend-engineer---java-(6-month-contract)-in-bengaluru-at-proximity-works (Proximity Works - Senior Backend Engineer - Java (6-month contract)) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502981410 (Testsigma - Backend Engineer) | needs 3+ years
+2026-12-27 | https://www.linkedin.com/jobs/view/4506384180 (Flexiple - Senior Backend Engineer) | senior title
+2026-12-27 | https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009154 (PhonePe - Software Engineer - Backend) | needs 5+ years
+2026-12-27 | https://jobs.ashbyhq.com/refoldai/42e7631a-31f4-4812-8c6e-2483c7b71008 (Refold AI - Senior Backend Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504022486 (Zeta Global - Lead Backend Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504034097 (Zeta Global - Senior Backend Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4504333456 (Cloudwick - Lead Backend Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502933186 (MeshDefend - Lead Backend Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503745684 (HuntingCube - Senior Backend Engineer) | senior title
+2026-12-27 | https://toddle.keka.com/careers/jobdetails/87832 (Toddle - Senior Software Engineer, Backend) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4503130871 (Atlassian - Principal Backend Software Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502579913 (Accompany Health - Senior Backend Engineer (Java)) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4502314301 (Publicis Sapient - Senior Java Backend Engineer) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4505486919 (Antino Labs - Product Engineer - Backend & Full Stack) | full stack
+2026-12-27 | https://fa-erng-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1230 (Societe Generale - Specialist Software Engineer - Java Backend) | needs 5+ years
+2026-12-27 | https://jobs.ashbyhq.com/nightfall-ai/e52933cf-a0e5-4158-95e2-6d8f2b32ae8f (Nightfall AI - Senior Backend Engineer, AI Platform) | senior title
+2026-12-27 | https://jobs.lever.co/wmg/7212c1cf-204d-436a-b46c-b13b08140503 (Warner Music Group - Senior Backend Engineer, Tech Royalties) | senior title
+2026-12-27 | https://fox.wd1.myworkdayjobs.com/Domestic/job/IND-KA-Bengaluru/Senior-Software-Development-Engineer--Backend---PNR--_R50034186 (Fox Corporation - Senior Software Development Engineer, Backend (PNR)) | senior title
+2026-12-27 | https://www.linkedin.com/jobs/view/4505201935 (DivIniSoft - Lead .NET Backend Engineer - C# REST API SQLServer AWS) | senior title
+2026-12-27 | https://in.indeed.com/viewjob?jk=d348e5cf5c082fb6 (Vola Finance - AI Engineer Product & Growth) | needs 4+ years
+2026-12-27 | https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c (Smallest.ai - Backend Engineer Payments) | needs 3+ years
+2026-12-27 | https://cleardemand.bamboohr.com/careers/41 (Clear Demand - Machine Learning Engineer Internship) | no PPO
+2026-12-27 | https://in.indeed.com/viewjob?jk=e76b39330c529ee0 (Techquadra - Python Developer Intern) | stipend <=15K
+2026-12-27 | https://in.indeed.com/viewjob?jk=7b4d88400bd5057e (Navaties Solutions - Python Django Developer Intern) | stipend <=15K
+2026-12-27 | https://in.indeed.com/viewjob?jk=f31fba5ffa8e08c5 (Bariflo - Backend Developer Intern) | stipend <=15K
+2026-12-27 | https://in.indeed.com/viewjob?jk=001284565a3c9a06 (VertoX Labs - Backend Developer Intern) | stipend <=15K
+2026-12-27 | https://in.indeed.com/viewjob?jk=138a467f1e5a8de3 (VertoX Labs - Embedded R&D Engineer Intern) | stipend <=15K
+2026-12-27 | https://in.indeed.com/viewjob?jk=f1b82b0af9b94090 (Raipur employer - AI/ML Engineer Intern) | stipend <=15K
+2026-12-27 | https://www.linkedin.com/jobs/view/4505281972 (ThinkNovaa - Machine Learning Intern) | stipend <=15K
+2026-12-27 | https://www.linkedin.com/jobs/view/4504708207 (Future Interns - Applied Machine Learning Intern) | stipend <=15K (unpaid)
+2026-12-27 | https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579 (KLA - AI/ML Software Engineer Intern (Chennai)) | outside target location (Chennai on-site)
+2026-12-27 | https://in.indeed.com/viewjob?jk=5580a4a085ca1672 (ExxonMobil - Python AI/ML Engineer) | experience not stated, not a fresher role
+2026-12-27 | https://in.indeed.com/viewjob?jk=7004165f93d21214 (Google - Data and AI Engineer (Cloud Consulting)) | experience not stated, not a fresher role
+2026-12-27 | https://www.linkedin.com/jobs/view/4504577380 (Crewlia - Software Engineer New Grad) | full stack
