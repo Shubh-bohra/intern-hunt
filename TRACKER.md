@@ -14,6 +14,9 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-28 | Canvas OTT | AI Engineer (Intern), Generative Film Stack | Remote | Remote | Fit: STRETCH (video diffusion gap); LLM agents+evals+voice = TriageForge+Tez Health; Rs 50-60K/mo, full-time if you deliver, CTC unverified | https://wellfound.com/jobs/5303630-ai-engineer-intern-generative-film-stack
+- [ ] 2026-12-28 | Canonical | Junior Ubuntu Software Engineer | Remote (worldwide) | Remote | Fit: STRETCH (Linux/packaging gap); Python/C++; new grads catered for, CTC unverified; long-running opening | https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer
+---
 - [ ] 2026-12-27 | SixSense | AI Engineer | Bengaluru | Hybrid | Fit: STRETCH (computer vision); 0-2 yrs, freshers welcome; Python+pandas+SQL = FloatChat; CTC unverified | https://careers.sixsense.ai/jobs/8915762-ai-engineer
 ---
 - [ ] 2026-12-26 | Auric AI Labs | AI Researcher: Defense and Intelligence | Bengaluru | Not stated | Fit: parallel agents+RAG = TriageForge+FloatChat; fresh graduates welcome, CTC unverified; defense domain | https://www.linkedin.com/jobs/view/4504987312
@@ -1130,14 +1133,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-28 | Lexsi Labs AI Agent Engineer Intern (LinkedIn 4495337462, Nov 27 repost) | Already in REJECTED tracker (Nov 14) — location gate: Mumbai on-site; outside Bengaluru/remote scope
 2026-11-28 | Auric AI Labs Backend Engineer (LinkedIn 4495364418, Nov 28 repost) | Already in REJECTED tracker (Nov 14) — experience gate: 1+ years required
 2026-11-28 | Crossing Infotech AI Intern (LinkedIn 4495017732, Nov 26 repost) | Already in REJECTED tracker (Nov 24, Nov 25) — training org pattern
-2026-11-27 | Crowe AI Business Solutions Technical Intern (hiredoor.in/jobs/ai-business-solutions-technical-intern-26f3c3) | profile mismatch: ERP/Dynamics 365/Salesforce consulting role; requires 75% annual travel; not AI/ML/Python engineering
-2026-11-27 | MetaCognition Research Engineering Intern (LinkedIn, Bengaluru) | experience gate: requires 2–5 years experience; Shubh is fresher
-2026-11-27 | Karya AI Engineering Intern (LinkedIn) | recency gate: posted 20 days ago; exceeds 7-day internship gate
-2026-11-27 | GoKwik AI Engineering Intern (LinkedIn) | recency gate: posted 24 days ago; exceeds 7-day internship gate
-2026-11-27 | Infergent Labs AI/Full-Stack Intern (LinkedIn) | closed: live check shows "This role is closed"
-2026-11-27 | Tndrr AI/ML Intern PPO (LinkedIn) | recency gate: posted 13 days ago; exceeds 7-day internship gate
-2026-11-27 | Interstell AI Engineering Intern PPO (LinkedIn) | recency gate: posted 27 days ago + Delhi on-site only; recency + location gate fail
-2026-11-27 | HARMAN India AI/ML Intern (LinkedIn 4493823151, Bengaluru) | profile mismatch: time-series/CV/sensor-data focus for automotive; not LLM/agent/RAG engineering
 2026-11-28 | Lexsi Labs AI Agent Engineer Intern (LinkedIn 4495337462, Mumbai) | location gate: Mumbai on-site; not remote/WFH or Bengaluru
 2026-11-28 | SpurQLabs AI Agent Developer Intern (LinkedIn 4493871279, Pune Hinjewadi) | location gate: Pune on-site Hinjewadi; not remote/WFH or Bengaluru
 2026-11-28 | Cognivac Full-Stack AI Eng Intern (LinkedIn 4374960838, Lucknow) | location gate: Lucknow on-site; not remote/WFH or Bengaluru
@@ -1729,3 +1724,44 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-27 | https://in.indeed.com/viewjob?jk=5580a4a085ca1672 (ExxonMobil - Python AI/ML Engineer) | experience not stated, not a fresher role
 2026-12-27 | https://in.indeed.com/viewjob?jk=7004165f93d21214 (Google - Data and AI Engineer (Cloud Consulting)) | experience not stated, not a fresher role
 2026-12-27 | https://www.linkedin.com/jobs/view/4504577380 (Crewlia - Software Engineer New Grad) | full stack
+2026-12-28 | https://unstop.com/internships/generative-ai-internship-inlighnx-global-ai-1894447 (InlighnX Generative AI Intern, 12K-22K) | stipend <=15K
+2026-12-28 | https://unstop.com/internships/ai-llm-internship-springer-capital-1868455 (Springer Capital AI & LLM Intern, unpaid) | stipend <=15K
+2026-12-28 | https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932 (Fortune Analytics ML Intern) | stipend <=15K
+2026-12-28 | https://wellfound.com/jobs/4995200-ai-engineer-intern (LucentraCode AI Engineer Intern, 15K-35K, competition entry, posted Nov 5) | stipend <=15K
+2026-12-28 | https://unstop.com/internships/artifical-inteligence-intern-inlighnx-global-pvt-ltd-1884992 (InlighnX AI Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/ai-developer-internship-codeatrix-1856929 (Codeatrix AI Developer Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/ai-engineer-internship-havetai-1877960 (Havet.ai AI Engineer Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/ai-internship-vortizo-ai-1893798 (Vortizo AI Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/data-science-internship-vortizo-ai-1893801 (Vortizo Data Science Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/python-internship-vortizo-ai-1893804 (Vortizo Python Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/data-analytics-internship-vortizo-ai-1894314 (Vortizo Data Analytics Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/ai-internship-zenotalent-1888492 (ZenoTalent AI Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/python-developer-internship-zenotalent-1873034 (ZenoTalent Python Developer Intern) | no PPO
+2026-12-28 | https://unstop.com/internships/ai-internship-extracompass-1878199 (ExtraCompass AI Intern) | no PPO
+2026-12-28 | https://unstop.com/jobs/ai-engineer-extracompass-1879584 (ExtraCompass AI Engineer, 12-16 LPA) | no verifiable web presence, Google Form apply
+2026-12-28 | https://unstop.com/internships/gen-ai-mentor-internship-examate-1889726 (Examate Gen-AI Mentor Intern) | teaching role, not a target role
+2026-12-28 | https://unstop.com/internships/generative-ai-training-engineer-examate-1848043 (Examate Generative AI Training Intern) | teaching role, not a target role
+2026-12-28 | https://unstop.com/jobs/technical-co-founder-cto-carcc-private-limited-1881546 (CARCC multi-role AI Engineer) | pre-revenue, salary only after funding
+2026-12-28 | https://careers.antler.co/companies/stance-health/jobs/90207809-ai-intern-systems-implementation (Stance Health AI Intern) | closed
+2026-12-28 | https://jobs.lever.co/skypointcloud/362941bf-3cb5-439d-a1c4-521d96e6e3aa (Skypoint AI Engineering Intern) | closed
+2026-12-28 | https://unstop.com/jobs/gen-ai-engineer-gwc-dataai-1883595 (GWC data.ai Gen AI Engineer) | needs 3+ years
+2026-12-28 | Unstop 1878968 (Dhal Information System AI/ML Engineer) | needs 2+ years
+2026-12-28 | Unstop 1881627 (Bydek NLP/Data Engineer, 5-8 LPA) | CTC <12 LPA
+2026-12-28 | Unstop 1865490 (AVR Software Engineer, 3-6 LPA) | CTC <12 LPA
+2026-12-28 | Unstop 1867452 (Unscene Software Engineer, 4.2 LPA) | CTC <12 LPA
+2026-12-28 | https://wellfound.com/jobs/5376455-ai-engineer (goML AI Engineer) | needs 3+ years
+2026-12-28 | https://wellfound.com/jobs/3625544-ai-engineer (Supaboard AI Engineer) | needs 2+ years
+2026-12-28 | https://wellfound.com/jobs/5143305-founding-ai-engineer-rl-environments-evals (Projection Labs Founding AI Engineer) | needs 2+ years
+2026-12-28 | https://wellfound.com/jobs/4879023-software-engineer-ai-engineer (JuiceLabs AI Software/AI Engineer) | needs 3+ years
+2026-12-28 | https://wellfound.com/jobs/4157977-full-stack-ai-engineer (Cube Full Stack AI Engineer) | full stack
+2026-12-28 | https://wellfound.com/jobs/5240714-ai-engineer-intern-computer-vision-unpaid (unpaid CV AI Engineer Intern) | stipend <=15K
+2026-12-28 | https://wellfound.com/jobs/4981464-software-engineer (Wellfound Software Engineer 4981464) | needs 2+ years
+2026-12-28 | https://wellfound.com/jobs/5382830-software-engineer-backend-distributed-systems (Backend & Distributed Systems Engineer, 5-8 LPA) | CTC <12 LPA
+2026-12-28 | https://wellfound.com/jobs/3171258-software-engineer-javascript (Software Engineer JavaScript, 6-7.5 LPA) | CTC <12 LPA
+2026-12-28 | https://wellfound.com/jobs/5412418-machine-learning-engineer (ML Engineer, 13.8 LPA) | needs 3+ years
+2026-12-28 | https://wellfound.com/jobs/4844645-machine-learning-engineer (ML Engineer, 10-20 LPA) | CTC <12 LPA
+2026-12-28 | https://wellfound.com/jobs/5243094-machine-learning-engineer (ML Engineer, 3-5 LPA) | CTC <12 LPA
+2026-12-28 | https://wellfound.com/jobs/5431600-junior-machine-learning-engineer-ai-training (Junior ML Engineer (AI Training)) | needs 3+ years
+2026-12-28 | https://wellfound.com/jobs/3650842-machine-learning-engineer (ML Engineer, 20-30 LPA) | needs 3+ years
+2026-12-28 | https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-software-engineer-backend-and-optimisation (Benchmark Junior SE Backend) | posted over 14 days ago
+2026-12-28 | https://himalayas.app/companies/cirqllabs/jobs/python-developer-intern (Cirqllabs Python Developer Intern) | posted over 7 days ago, no stipend
