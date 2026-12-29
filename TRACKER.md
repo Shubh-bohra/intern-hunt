@@ -1118,48 +1118,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-29 | Career247 AI/ML Intern (Bengaluru, 3-6mo) | requires prior internship — not strictly fresher; skip
 2026-11-29 | Marsh AI Native Intern (Pune hybrid, R_366607) | location gate: Pune on-site; ⚠️ also 60%+ academic requirement; skip
 2026-11-29 | PhonePe LLM Application Developer Intern (in-office 6mo ₹20K) | lower stipend duplicate — apply via PhonePe AI Eng Intern listing; skip
-2026-11-28 | Fydelup Software Engineer Intern (LinkedIn) | Experience gate: "2+ years of professional software development" explicitly required
-2026-11-28 | Uplers AI/LLM Engineer role (LinkedIn) | Experience gate: 3+ years required
-2026-11-28 | Lexsi Labs AI Agent Engineer Evaluations (LinkedIn) | Seniority gate: Mid-Senior level
-2026-11-28 | Joblet-AI Fullstack Developer (LinkedIn) | Seniority gate: Senior level
-2026-11-28 | MediNex Workforce AI/ML Intern ×2 (LinkedIn) | Staffing agency — MediNex previously rejected multiple times
-2026-11-28 | Jobgether AI/Tech role (LinkedIn) | Staffing agency / generic job board poster
-2026-11-28 | Jobs4PanIndia AI Intern (LinkedIn) | Generic poster / training org — previously rejected multiple times
-2026-11-28 | TalentConnect/JobSPhere AI role (LinkedIn) | Staffing agency / generic poster
-2026-11-28 | Neo Tech AI Intern (LinkedIn) | Too generic — no LLM/AI engineering scope; training org pattern
-2026-11-28 | ThinkNovaa AI Intern ×2 (LinkedIn) | Too generic — training org / certificate mill pattern; previously rejected
-2026-11-28 | Women in AI talent pool (LinkedIn) | Talent pool / community listing, not a job posting
-2026-11-28 | Keel SDE 1 (LinkedIn) | Profile mismatch: Java-heavy expertise required, not Python/AI engineering focus
-2026-11-28 | Lexsi Labs AI Agent Engineer Intern (LinkedIn 4495337462, Nov 27 repost) | Already in REJECTED tracker (Nov 14) — location gate: Mumbai on-site; outside Bengaluru/remote scope
-2026-11-28 | Auric AI Labs Backend Engineer (LinkedIn 4495364418, Nov 28 repost) | Already in REJECTED tracker (Nov 14) — experience gate: 1+ years required
-2026-11-28 | Crossing Infotech AI Intern (LinkedIn 4495017732, Nov 26 repost) | Already in REJECTED tracker (Nov 24, Nov 25) — training org pattern
-2026-11-28 | Lexsi Labs AI Agent Engineer Intern (LinkedIn 4495337462, Mumbai) | location gate: Mumbai on-site; not remote/WFH or Bengaluru
-2026-11-28 | SpurQLabs AI Agent Developer Intern (LinkedIn 4493871279, Pune Hinjewadi) | location gate: Pune on-site Hinjewadi; not remote/WFH or Bengaluru
-2026-11-28 | Cognivac Full-Stack AI Eng Intern (LinkedIn 4374960838, Lucknow) | location gate: Lucknow on-site; not remote/WFH or Bengaluru
-2026-11-28 | CallKaro AI Forward Deployed Engineer (LinkedIn 4495300584, Gurgaon) | location gate: Gurgaon on-site NCR only; not remote/WFH or Bengaluru
-2026-11-28 | RecruitBots AI Applied AI Engineer (LinkedIn 4494911048, Lucknow) | location gate: Lucknow on-site; not remote/WFH or Bengaluru
-2026-11-28 | AlgoLeap Junior Python with AI Engineer (LinkedIn 4484367045, Noida) | location gate: Noida on-site; not remote/WFH or Bengaluru
-2026-11-28 | AlgoLeap Junior Python with AI Engineer (LinkedIn 4483925580, Mumbai) | location gate: Mumbai Metropolitan Region; not remote/WFH or Bengaluru
-2026-11-28 | Zycus Agentic AI Research Engineer (LinkedIn 4493636515, Mumbai) | degree gate: M.Tech or PhD required; not eligible
-2026-11-28 | BlackRock AI Engineer RQA Associate (LinkedIn 4495801077, Gurgaon) | experience gate: 3+ years required; hard gate
-2026-11-28 | RiseUpp AI Engineer GenAI RAG Agentic (LinkedIn 4493035695, India Remote) | experience gate: 2–4 years required; hard gate
-2026-11-28 | DwellFi AI Platform Engineer (LinkedIn 4492878682, India Remote) | eligibility gate: "prefer candidates who have completed coursework" + 2+yr required; hard gate
-2026-11-28 | Signant Health SW Engineer AI Accelerated Dev (LinkedIn 4441278581, Bengaluru) | stack gate: .NET/C# primary stack required; not Python-first AI engineering
-2026-11-28 | StoneApp SW Engineer Full Stack AI (LinkedIn 4494030144, India Remote) | stack gate: .NET/TypeScript/React primary; not Python/AI-engineering stack
-2026-11-28 | Jobgether Video Gen AI Engineer (LinkedIn 4493560864, India Remote) | stack gate: FFmpeg/Unity/CUDA/C++/Rust; not AI/LLM engineering stack
-2026-11-28 | Recro Generative AI Engineer (LinkedIn 4494937909, Pune) | dedup: same company+JD as Nov 25 Bengaluru listing already in tracker; Pune secondary location
-2026-11-28 | Zetheta AI Engineer (LinkedIn 4495090621) | UNPAID; dedup: same company as Nov 24 tracked entry
-2026-11-28 | Zetheta Software Engineer (LinkedIn 4495092513) | UNPAID; rejected again
-2026-11-28 | GE Healthcare Research Intern AI (LinkedIn 4461088583) | degree gate: PhD required; dedup: already rejected Nov 12
-2026-11-28 | College KakshA ML Engineer Intern (LinkedIn 4495080308) | training-org: deadline Dec 1; basic DS/ML scope; not AI engineering
-2026-11-28 | Dexterz Technology ML Engineer (LinkedIn 4495090919) | training-org: stale batch started Sept 24; perf-based ₹10K
-2026-11-28 | ThinkNovaa AI Intern (LinkedIn 4495089888) | training-org: perf-based up to ₹10K; repeated pattern
-2026-11-28 | ThinkNovaa ML Intern (LinkedIn 4495309079) | training-org: perf-based up to ₹10K; repeated pattern
-2026-11-28 | Jobs4PanIndia AI Intern (LinkedIn 4495300530) | placement-company: perf-based, no product; repeated pattern
-2026-11-28 | Jobs4PanIndia Backend Intern (LinkedIn 4495094832) | placement-company: same pattern; rejected en masse
-2026-11-28 | JobSPhere ML Intern (LinkedIn 4495846542) | placement-company: perf-based ₹35K; repeated pattern
-2026-11-28 | JobSPhere ML Engineer (LinkedIn 4495313966) | placement-company: perf-based ₹25K; repeated pattern
-2026-11-28 | Patch Line Technologies Python Django Developer (LinkedIn 4495208555, Indore) | location gate: Indore on-site; non-AI Django role
 2026-12-03 | Luxoft Junior AI Engineer (Chennai) | experience gate: 1+ year banking domain required; min exp ≥1yr exceeded
 2026-12-03 | ThinkNovaa ML Intern (LinkedIn 4497132090) | training-org: certificate mill / fake-stipend pattern; dedup pattern
 2026-12-03 | ThinkNovaa AI Intern (LinkedIn 4497125384) | training-org: certificate mill pattern; dedup
@@ -1765,3 +1723,28 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-28 | https://wellfound.com/jobs/3650842-machine-learning-engineer (ML Engineer, 20-30 LPA) | needs 3+ years
 2026-12-28 | https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-software-engineer-backend-and-optimisation (Benchmark Junior SE Backend) | posted over 14 days ago
 2026-12-28 | https://himalayas.app/companies/cirqllabs/jobs/python-developer-intern (Cirqllabs Python Developer Intern) | posted over 7 days ago, no stipend
+2026-12-29 | https://www.linkedin.com/jobs/view/4505286193 (Lexsi Labs Agent Engineer - Evals and Harness) | experience not stated, not a fresher role
+2026-12-29 | https://www.linkedin.com/jobs/view/4504761013 (MileGem AI Engineer Intern, unpaid) | stipend <=15K
+2026-12-29 | https://www.linkedin.com/jobs/view/4505560763 (Forman Technology AI Engineer Intern, 1.5 LPA) | stipend <=15K
+2026-12-29 | https://www.linkedin.com/jobs/view/4505577119 (Forman Technology AI ML Engineer, 1.5 LPA) | CTC <12 LPA
+2026-12-29 | https://www.linkedin.com/jobs/view/4505019065 (LH2 AI Labs Automation Intern) | no PPO
+2026-12-29 | https://www.linkedin.com/jobs/view/4505520319 (ZeroForg Forward Deployed Intern) | full stack
+2026-12-29 | https://www.linkedin.com/jobs/view/4505511967 (Varicash Software Developer Intern) | full stack
+2026-12-29 | https://www.linkedin.com/jobs/view/4504794330 (Merit & Match Python Developer Intern, unpaid) | stipend <=15K
+2026-12-29 | https://www.linkedin.com/jobs/view/4505006323 (Brazen Group Software Developer Intern, unpaid) | stipend <=15K
+2026-12-29 | https://www.linkedin.com/jobs/view/4505518221 (RecruitBots AI Associate AI Engineer, 4-8 LPA) | CTC <12 LPA
+2026-12-29 | https://www.linkedin.com/jobs/view/4505509598 (RecruitBots AI Applied AI Engineer) | needs 3+ years
+2026-12-29 | https://www.linkedin.com/jobs/view/4506669797 (GoML AI Engineer) | needs 3+ years
+2026-12-29 | https://www.linkedin.com/jobs/view/4506372908 (Flexiple AI Engineer) | recruiting partner listing, full-stack-leaning
+2026-12-29 | https://www.linkedin.com/jobs/view/4506380903 (Flexiple AI Backend Engineer) | needs 3+ years
+2026-12-29 | https://www.linkedin.com/jobs/view/4505024220 (Stealth Startup Applied AI Research Engineer) | experience not stated, not a fresher role
+2026-12-29 | https://www.linkedin.com/jobs/view/4504446475 (Cognizant Frontier Engineer) | needs 2+ years
+2026-12-29 | https://www.linkedin.com/jobs/view/4506146694 (Parsewave Python Developer ML) | task-based gig work, not a job
+2026-12-29 | https://www.linkedin.com/jobs/view/4505559176 (AeroAegis Python Developer, 2 LPA) | CTC <12 LPA
+2026-12-29 | https://www.linkedin.com/jobs/view/4505202406 (WarmGTM Python Developer) | needs 2+ years
+2026-12-29 | https://www.linkedin.com/jobs/view/4506864623 (MetLife Software Engineer I) | experience not stated, not a fresher role
+2026-12-29 | https://www.linkedin.com/jobs/view/4505203343 (Playo Core Platform Engineer) | DevOps role, not a target role
+2026-12-29 | https://internshala.com/internship/detail/work-from-home-ai-data-mining-automation-internship-at-collabadda1798021298 (CollabAdda, upto 8 LPA) | CTC <12 LPA
+2026-12-29 | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-aks-tech1797580421 (AKS Tech Data Science, upto 7 LPA) | CTC <12 LPA
+2026-12-29 | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404 (AKS Tech AI/ML, upto 7 LPA) | CTC <12 LPA
+2026-12-29 | https://internshala.com/internship/detail/work-from-home-part-time-artificial-intelligence-ai-internship-at-infinexa-learning-solutions-private-limited1798432248 (Infinexa AI Intern, upto 5.5 LPA) | CTC <12 LPA
