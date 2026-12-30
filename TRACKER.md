@@ -1105,19 +1105,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-11-30 | IAI Solution AI/ML Intern | recency gate: posted Jan 2026 — date gate fail; skip
 2026-11-30 | Fractal Analytics AI Engineer Intern GenAI (Bengaluru) | recency gate: posted June 2026 — date gate fail; skip
 2026-11-30 | BharatTech AI/ML Intern | closed: listing removed; skip
-2026-11-29 | Big Air Lab AI/ML Intern (Bengaluru, LLMs & agent systems) | recency gate: re-found in search but posted ~Oct 26 (34 days old); previously rejected Nov 17; skip
-2026-11-29 | Atlan AI Engineering Intern | recency gate: posted 6+ months ago; skip
-2026-11-29 | DeepMechanix AI Research Engineer Intern (Remote India, LangChain, ₹85K-1.25L) | recency gate: 3-month term May–Aug 2026 — expired
-2026-11-29 | Nexverse.ai Fresher AI Engineer Intern (Bangalore) | low signal — no stack/stipend details confirmed; skip
-2026-11-29 | AI Planet Full-Stack AI LLM Engineer (India, ₹1.2L-1.8L) | experience gate: experienced role, not entry-level; skip
-2026-11-29 | Swarmlens Generative AI Engineer Intern (Remote, ₹7-10K) | low stipend gate; skip
-2026-11-29 | Recruitable AI Engineer Intern (UK time zones, Remote) | location gate: UK time zone requirement; skip
-2026-11-29 | Lupira AI/ML Engineer Intern (Noida, FastAPI) | location gate: Noida on-site; not Bengaluru/remote; skip
-2026-11-29 | Discover Dollar AI Engineer Intern (Bengaluru, Aug 2026 posting) | recency gate: 113 days old; skip
-2026-11-29 | Teal India AI/ML Engineer Intern (Bengaluru freshers) | no stipend info; vague company; low signal; skip
-2026-11-29 | Career247 AI/ML Intern (Bengaluru, 3-6mo) | requires prior internship — not strictly fresher; skip
-2026-11-29 | Marsh AI Native Intern (Pune hybrid, R_366607) | location gate: Pune on-site; ⚠️ also 60%+ academic requirement; skip
-2026-11-29 | PhonePe LLM Application Developer Intern (in-office 6mo ₹20K) | lower stipend duplicate — apply via PhonePe AI Eng Intern listing; skip
 2026-12-03 | Luxoft Junior AI Engineer (Chennai) | experience gate: 1+ year banking domain required; min exp ≥1yr exceeded
 2026-12-03 | ThinkNovaa ML Intern (LinkedIn 4497132090) | training-org: certificate mill / fake-stipend pattern; dedup pattern
 2026-12-03 | ThinkNovaa AI Intern (LinkedIn 4497125384) | training-org: certificate mill pattern; dedup
@@ -1748,3 +1735,12 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-29 | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-aks-tech1797580421 (AKS Tech Data Science, upto 7 LPA) | CTC <12 LPA
 2026-12-29 | https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404 (AKS Tech AI/ML, upto 7 LPA) | CTC <12 LPA
 2026-12-29 | https://internshala.com/internship/detail/work-from-home-part-time-artificial-intelligence-ai-internship-at-infinexa-learning-solutions-private-limited1798432248 (Infinexa AI Intern, upto 5.5 LPA) | CTC <12 LPA
+2026-12-30 | https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-bhopal-at-dekhega-india1796816833 (Artificial Intelligence (AI), Internshala card) | CTC <12 LPA
+2026-12-30 | https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-reducateai1798554992 (Artificial Intelligence (AI), Internshala card) | stipend <=15K
+2026-12-30 | https://internshala.com/internship/detail/python-development-internship-in-nagercoil-at-uv-farms-private-limited1797054098 (Python Development, Internshala card) | CTC <12 LPA
+2026-12-30 | https://internshala.com/internship/detail/part-time-ai-agent-development-internship-in-delhi-at-futkar-express-private-limited1798441646 (AI Agent Development, Internshala card) | CTC <12 LPA
+2026-12-30 | https://internshala.com/internship/detail/work-from-home-ai-full-stack-engineer-internship-at-humanity-founders1797964214 (AI Full Stack Engineer, Internshala card) | full stack
+2026-12-30 | https://internshala.com/internship/detail/work-from-home-data-science-internship-at-reducateai1797693015 (Data Science, Internshala card) | CTC <12 LPA
+2026-12-30 | https://internshala.com/internship/detail/computer-vision-internship-in-gurgaon-at-ugx-systems-private-limited1798517949 (Computer Vision, Internshala card) | CTC <12 LPA
+2026-12-30 | https://internshala.com/internship/detail/full-stack-development-internship-in-ahmedabad-at-albanoir1798287709 (Full Stack Development, Internshala card) | full stack
+2026-12-30 | https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-ikaansh-edutech-private-limited1798114694 (Full Stack Development, Internshala card) | full stack
