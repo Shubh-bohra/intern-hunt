@@ -14,6 +14,10 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2026-12-31 | Plum | SDE Intern - Backend & AI Engineering | Bengaluru | On-site | Fit: AI agents+backend APIs = TriageForge+FloatChat; stipend unverified, conversion possible, CTC unverified | https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
+- [ ] 2026-12-31 | Inferock | Software Engineer (AI-Native / AI Systems) | Remote (India) | Remote | Fit: eval harnesses+agentic workflows = TriageForge; 0-4+ yrs, freshers welcome; CTC unverified | https://in.linkedin.com/jobs/view/software-engineer-ai-native-ai-systems-at-admini-boosting-productivity-4505362409
+- [ ] 2026-12-31 | insiderOne AI | AI Engineering Intern | Remote (India) | Remote | Fit: LLM latency+output tests = Tez Health+TriageForge; Rs 40-60K/mo, full-time possible, CTC unverified; young company | https://www.insiderone.in/jobs/ai-engineering-intern-at-insiderone-ai-remote-795fc811-cb80-4b33-89fa-5ad42f3191a3
+---
 - [ ] 2026-12-28 | Canvas OTT | AI Engineer (Intern), Generative Film Stack | Remote | Remote | Fit: STRETCH (video diffusion gap); LLM agents+evals+voice = TriageForge+Tez Health; Rs 50-60K/mo, full-time if you deliver, CTC unverified | https://wellfound.com/jobs/5303630-ai-engineer-intern-generative-film-stack
 - [ ] 2026-12-28 | Canonical | Junior Ubuntu Software Engineer | Remote (worldwide) | Remote | Fit: STRETCH (Linux/packaging gap); Python/C++; new grads catered for, CTC unverified; long-running opening | https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer
 ---
@@ -1087,24 +1091,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-01 | Zycus Computer Vision AI Intern Bengaluru (pt II) | profile mismatch: CV/image-processing focus — outside Shubh's stack; skip
 2026-12-01 | GE Vernova DTDP Intern Bengaluru (pt II) | recency gate: posted Sep 30 2026 — far outside 7-day intern gate; skip
 2026-12-01 | Amazon Associate ML Data Operations (pt II) | profile mismatch: data-labeling ops role, ₹2.5–4 LPA, not engineering; skip
-2026-11-30 | Infosys AI/ML Engineer fresher (LinkedIn snippet) | experience gate: "2+ years of relevant experience" in snippet — dropped; skip
-2026-11-30 | CAW.Tech AI Engineer (LinkedIn snippet) | location gate: on-site Delhi/Noida — not Bengaluru/Remote; skip
-2026-11-30 | Zexovo Technology GenAI Intern (Naukri snippet) | recency gate: job date unverifiable (portal DNS-blocked); no full description read — dropped
-2026-11-30 | Noether AI/ML Intern (Naukri snippet) | recency gate: job date unverifiable (portal DNS-blocked); no full description read — dropped
-2026-11-30 | Lexsi Labs AI Agent Engineer Evaluations (LinkedIn) | dedup: already rejected 2026-11-28 — skip
-2026-11-30 | Airbus AI/Python Intern (Glassdoor snippet) | unreadable: Glassdoor DNS-blocked — full description not fetched; hard-gate drop
-2026-11-30 | GIVA AI/Backend Intern (Indeed snippet) | unreadable: Indeed DNS-blocked — full description not fetched; hard-gate drop
-2026-11-30 | Mactores GenAI Engineer Intern (Wellfound snippet) | unreadable: Wellfound DNS-blocked — full description not fetched; hard-gate drop
-2026-11-30 | SiliconCedars AI/ML Intern (Remotive snippet) | unreadable: Remotive DNS-blocked — full description not fetched; hard-gate drop
-2026-11-30 | Crustdata AI Engineer Intern (YC W@S snippet) | unreadable: ycombinator.com DNS-blocked — full description not fetched; hard-gate drop
-2026-11-30 | Vahan AI Engineer Intern (Bengaluru, hiredoor d38d8a) | recency gate: expired listing — posted Mar 2026, confirmed expired on jobdexo; skip
-2026-11-30 | Mistral AI India AI/ML Intern (Bengaluru) | recency gate: aggregator shows ~5 months old — far outside 7-day intern gate; skip
-2026-11-30 | JLL AI Engineer (India) | recency gate: 119+ days old — date gate fail; skip
-2026-11-30 | EpiFi GenAI Product Builder Intern | recency gate: posted July 2026 — date gate fail; skip
-2026-11-30 | PGAGI AI Backend Intern | recency gate: posted Aug 27 2026 — date gate fail; skip
-2026-11-30 | IAI Solution AI/ML Intern | recency gate: posted Jan 2026 — date gate fail; skip
-2026-11-30 | Fractal Analytics AI Engineer Intern GenAI (Bengaluru) | recency gate: posted June 2026 — date gate fail; skip
-2026-11-30 | BharatTech AI/ML Intern | closed: listing removed; skip
 2026-12-03 | Luxoft Junior AI Engineer (Chennai) | experience gate: 1+ year banking domain required; min exp ≥1yr exceeded
 2026-12-03 | ThinkNovaa ML Intern (LinkedIn 4497132090) | training-org: certificate mill / fake-stipend pattern; dedup pattern
 2026-12-03 | ThinkNovaa AI Intern (LinkedIn 4497125384) | training-org: certificate mill pattern; dedup
@@ -1744,3 +1730,36 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-30 | https://internshala.com/internship/detail/computer-vision-internship-in-gurgaon-at-ugx-systems-private-limited1798517949 (Computer Vision, Internshala card) | CTC <12 LPA
 2026-12-30 | https://internshala.com/internship/detail/full-stack-development-internship-in-ahmedabad-at-albanoir1798287709 (Full Stack Development, Internshala card) | full stack
 2026-12-30 | https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-ikaansh-edutech-private-limited1798114694 (Full Stack Development, Internshala card) | full stack
+2026-12-31 | https://news.ycombinator.com/item?id=50723810 (Microcom, Generative AI Engineer) | needs 3+ years
+2026-12-31 | https://in.linkedin.com/jobs/view/software-engineer-at-paypal-4507370178 | needs 2+ years
+2026-12-31 | ShopNavi, AI Engineer (Wellfound 5431644) | needs 3+ years
+2026-12-31 | https://wellfound.com/jobs/5377281-ai-software-engineer-clone (LearnTube, Python AI Engineer) | needs 2+ years
+2026-12-31 | https://wellfound.com/jobs/4718598-junior-backend-engineer (MaxHome.ai) | needs 2+ years
+2026-12-31 | https://wellfound.com/jobs/4675570-backend-developer-clone (RecordBook) | needs 2+ years
+2026-12-31 | https://in.linkedin.com/jobs/view/ai-engineer-intern-at-mysivi-yc-w22-4504973757 | closed
+2026-12-31 | https://in.linkedin.com/jobs/view/machine-learning-intern-medical-imaging-at-healium-intelliscan-4504971569 | closed
+2026-12-31 | https://in.linkedin.com/jobs/view/applied-r-d-engineer-sw-at-nokia-4502504668 | closed
+2026-12-31 | https://in.linkedin.com/jobs/view/software-development-engineer-sde-at-cargoclave-4504418336 | closed
+2026-12-31 | https://in.linkedin.com/jobs/view/ai-security-engineer-at-neoaistriq-4505851338 | closed
+2026-12-31 | https://in.linkedin.com/jobs/view/ai-native-engineering-intern-at-topmate-io-4505257028 | closed (suspended)
+2026-12-31 | https://in.linkedin.com/jobs/view/intern-ai-software-engineer-at-way2agribusiness-india-pvt-ltd-4505293384 | closed (suspended)
+2026-12-31 | https://in.linkedin.com/jobs/view/product-engineering-intern-at-arr%C3%A9-4504260752 | closed
+2026-12-31 | https://internshala.com/internship/detail/business-intelligence-internship-in-multiple-locations-at-ophtechnics-eyeline-systems-private-limited1798548681 | stipend <=15K
+2026-12-31 | https://wellfound.com/jobs/5449315-ai-gtm-sales-solutions-engineering-intern (Double AI) | stipend <=15K
+2026-12-31 | https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship | no PPO
+2026-12-31 | https://wellfound.com/jobs/5269013-ai-engineer-fresher (Rezifi) | CTC <12 LPA
+2026-12-31 | https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-gurgaon-at-ugx-systems-private-limited1798635942 | CTC <12 LPA
+2026-12-31 | https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-subspace1796270892 | CTC <12 LPA
+2026-12-31 | https://internshala.com/internship/detail/integration-engineer-internship-in-bangalore-at-cleartax1797246388 | CTC <12 LPA
+2026-12-31 | https://internshala.com/internship/detail/business-analyst-product-internship-in-bangalore-at-e-health-research-center-iiit-bangalore1798017027 | CTC <12 LPA
+2026-12-31 | https://internshala.com/internship/detail/work-from-home-product-management-internship-at-deepthought-culturetech-ventures-private-limited1797554450 | CTC <12 LPA
+2026-12-31 | https://in.linkedin.com/jobs/view/software-engineer-at-maxinor-the-venture-studio-4505349422 | full stack (backend plus mobile apps)
+2026-12-31 | https://in.linkedin.com/jobs/view/software-engineer-new-grad-remote-at-crewlia-4507339245 | full stack
+2026-12-31 | https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-m-s-energia-baccello-private-limited1798023656 | full stack
+2026-12-31 | https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-aks-tech1797580307 | full stack
+2026-12-31 | https://tally.so/r/MeP98X (AI Engineer Intern) | no company name, cannot verify
+2026-12-31 | https://wellfound.com/jobs/5269003-generative-ai-developer (Rezifi) | experience not stated, not marked fresher
+2026-12-31 | https://wellfound.com/jobs/3721618-backend-engineer (WeKnow Group) | posted 2026-10-05, too old
+2026-12-31 | https://himalayas.app/companies/binance/jobs/binance-accelerator-program-ai-agent-engineer | posted 2026-10-03, too old
+2026-12-31 | https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee | posted 2026-11-23, too old
+2026-12-31 | Atlassian, Software Engineering Intern 2027 (BITS Pilani / IIT Delhi postings) | restricted to other colleges
