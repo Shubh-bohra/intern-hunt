@@ -14,6 +14,8 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2027-01-01 | NYX | AI & Backend Developer | Bengaluru | On-site | Fit: STRETCH (asks 1-3 yrs); REST APIs+LLM workflows = Tez Health+FloatChat; CTC unverified | https://in.linkedin.com/jobs/view/ai-backend-developer-1%E2%80%933-years-experience-at-nyx-4505392379
+---
 - [ ] 2026-12-31 | Plum | SDE Intern - Backend & AI Engineering | Bengaluru | On-site | Fit: AI agents+backend APIs = TriageForge+FloatChat; stipend unverified, conversion possible, CTC unverified | https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
 - [ ] 2026-12-31 | Inferock | Software Engineer (AI-Native / AI Systems) | Remote (India) | Remote | Fit: eval harnesses+agentic workflows = TriageForge; 0-4+ yrs, freshers welcome; CTC unverified | https://in.linkedin.com/jobs/view/software-engineer-ai-native-ai-systems-at-admini-boosting-productivity-4505362409
 - [ ] 2026-12-31 | insiderOne AI | AI Engineering Intern | Remote (India) | Remote | Fit: LLM latency+output tests = Tez Health+TriageForge; Rs 40-60K/mo, full-time possible, CTC unverified; young company | https://www.insiderone.in/jobs/ai-engineering-intern-at-insiderone-ai-remote-795fc811-cb80-4b33-89fa-5ad42f3191a3
@@ -1060,14 +1062,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-02 | Adamanture Software Engineer Intern (LinkedIn 4494884508, Chennai/Remote) | unpaid: zero stipend for first 3 months; skip
 2026-12-02 | Crustdata AI Engineering Intern (ycombinator.com/companies/crustdata/jobs/3jD7XTf) | region gate: New York/US-based; not India-eligible; skip
 2026-12-02 | Peakflo ML Engineer Intern (ycombinator.com/companies/peakflo/jobs/I4Ehwpd) | recency gate: posted March 2026 (8+ months old); exceeds internship recency gate; skip
-2026-12-01 | BONbloc Technologies AI/ML Engineering Intern (HireDoor 20f8cf) | location gate: Chennai on-site — not Bengaluru/remote; skip
-2026-12-01 | Wayfair Machine Learning Intern (HireDoor 5263bb) | degree gate: requires M.Tech/MS enrollment only — B.Tech not eligible; skip
-2026-12-01 | Fam Software Engineering Intern (HireDoor 56469b) | closed: "No longer accepting applications"; skip
-2026-12-01 | neysa Software Backend Engineer (HireDoor d437f9) | batch gate: 2022–2025 / 1+ years exp required — Shubh is 2027 batch; skip
-2026-12-01 | Wayam AI Forward Deployed Engineer (HireDoor 0d5078) | batch gate: 2023–2026 — Shubh is 2027 batch; skip
-2026-12-01 | Omega Healthcare AI/ML Software Engineer (HireDoor ae7cac) | batch gate: 2022–2026 / 1+ years exp required — Shubh is 2027 batch; skip
-2026-12-01 | Sriya.AI AI-ML Trainee (HireDoor 8c12c1) | degree gate: requires master's-level graduate — Shubh is B.Tech; skip
-2026-12-01 | Wayam AI ML Engineer Evaluation & Reliability (HireDoor 0b3211) | batch gate: 2023–2026 — Shubh is 2027 batch; skip
 2026-12-02 | Paarsh Infotech AI/ML Intern (Indeed jk=8fb037af3f80f940) | location gate: Nashik on-site — not Bengaluru/remote; skip
 2026-12-02 | Hope Behind Tails Foundation ML (Internshala 1795773507) | unpaid; skip
 2026-12-02 | NayePankh Foundation ML (Internshala 1796114275) | unpaid NGO; skip
@@ -1081,16 +1075,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-02 | Sacred Gurukul SW Intern Full Stack + AI/ML (Internshala 1796177037) | stipend ₹5-10K/mo — too low; skip
 2026-12-02 | Emoolar Technology ML (Internshala 1796107545) | stipend ₹7-8K/mo part-time — too low; skip
 2026-12-02 | Tripple One Solutions AI (Internshala 1795970631) | stipend ₹5-15K/mo, vague company — too low; skip
-2026-12-01 | Bolna AI AI Solutions Engineer (HireDoor aa4d5c) | batch gate: 2022–2026 — Shubh is 2027 batch; skip
-2026-12-01 | Bank of America Software Engineer Apprentice Class of 2027 (HireDoor e7cdfc) | location gate: Mumbai/Chennai/Gurugram/Hyderabad/GIFT City only — no Bengaluru/remote option; skip
-2026-12-01 | Amazon SDE I L4 Bengaluru (pt II) | experience gate: 1–3 years minimum; skip
-2026-12-01 | Amazon SDE I Pan India (pt II) | batch gate: 2025–2026 only — Shubh is 2027 batch; skip
-2026-12-01 | Amazon Data Engineer I Hyderabad (pt II) | experience gate: 1+ years; Hyderabad location; skip
-2026-12-01 | AiSensy AI Engineer Gurugram (pt II) | experience gate: 2+ years; Gurugram location — not Bengaluru/remote; skip
-2026-12-01 | OnGrid Software Full Stack Intern Bengaluru (pt II) | profile mismatch: generic full-stack, no AI scope stated; skip
-2026-12-01 | Zycus Computer Vision AI Intern Bengaluru (pt II) | profile mismatch: CV/image-processing focus — outside Shubh's stack; skip
-2026-12-01 | GE Vernova DTDP Intern Bengaluru (pt II) | recency gate: posted Sep 30 2026 — far outside 7-day intern gate; skip
-2026-12-01 | Amazon Associate ML Data Operations (pt II) | profile mismatch: data-labeling ops role, ₹2.5–4 LPA, not engineering; skip
 2026-12-03 | Luxoft Junior AI Engineer (Chennai) | experience gate: 1+ year banking domain required; min exp ≥1yr exceeded
 2026-12-03 | ThinkNovaa ML Intern (LinkedIn 4497132090) | training-org: certificate mill / fake-stipend pattern; dedup pattern
 2026-12-03 | ThinkNovaa AI Intern (LinkedIn 4497125384) | training-org: certificate mill pattern; dedup
@@ -1763,3 +1747,37 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-31 | https://himalayas.app/companies/binance/jobs/binance-accelerator-program-ai-agent-engineer | posted 2026-10-03, too old
 2026-12-31 | https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee | posted 2026-11-23, too old
 2026-12-31 | Atlassian, Software Engineering Intern 2027 (BITS Pilani / IIT Delhi postings) | restricted to other colleges
+2027-01-01 | INTELLIGENT SYSTEMS AI Agent Development intern https://internshala.com/internship/detail/ai-agent-development-internship-in-bangalore-at-intelligent-systems-private-limited1798710607 | no PPO
+2027-01-01 | BuildUForward SDE Intern https://unstop.com/internships/software-development-internship-builduforward-1844799 | closed
+2027-01-01 | G2 AI Engineering Intern https://jobs.ashbyhq.com/g2/95a9509c-ef18-4386-af96-f9ba88eb8537 | no PPO
+2027-01-01 | Rescale Intern - Agentic AI Solutions https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3 | US persons only
+2027-01-01 | Netholabs Junior AI/ML Engineer https://jobs.ashbyhq.com/netholabs/a16457f4-63a5-4a75-82d4-04ea2fc4e393 | US/UK work eligibility only
+2027-01-01 | Netomi Data Engineer I https://himalayas.app/companies/netomi/jobs/data-engineer-i | needs 2+ years
+2027-01-01 | Sun King SDE I - Backend https://himalayas.app/companies/sun-king/jobs/sde-i-backend | posted 2026-09, too old
+2027-01-01 | iMerit AI Engineer Agentic systems https://www.linkedin.com/jobs/view/4505863872 | needs 3+ years
+2027-01-01 | Zeepty Software Engineer Intern https://www.linkedin.com/jobs/view/4506538065 | location: Gurugram on-site
+2027-01-01 | e-Solve Group Junior Backend Engineer https://www.linkedin.com/jobs/view/4504795233 | closed
+2027-01-01 | Atidan Technologies AI Engineer https://www.linkedin.com/jobs/view/4507585240 | location: Mumbai on-site
+2027-01-01 | MacroEdtech ML Engineer Intern Healthcare https://www.linkedin.com/jobs/view/4505736257 | closed
+2027-01-01 | Primebook Agentic AI Intern https://www.linkedin.com/jobs/view/4506724099 | location: Delhi on-site
+2027-01-01 | Antyl_AI AI Engineer https://www.linkedin.com/jobs/view/4505386274 | closed
+2027-01-01 | Antyl_AI (LLM) AI Engineer https://www.linkedin.com/jobs/view/4504736099 | closed
+2027-01-01 | Crewlia Backend Engineer https://www.linkedin.com/jobs/view/4507009627 | closed
+2027-01-01 | Meraki-Labs AI Engineer Intern https://jobs.ashbyhq.com/Meraki-Labs/93ff65d2-f0cd-4fd1-b76f-b2e350f2d6c8 | closed
+2027-01-01 | Mactores Generative AI Engineer Intern https://jobs.lever.co/mactores/6ba73d45-b772-455b-92d2-b42544b3f729 | closed
+2027-01-01 | Delta Exchange AI Evaluation Engineer https://jobs.workable.com/view/mMd4Dm56JELR4U4X3YsDsu/remote-ai-evaluation-engineer-in-india-at-delta-exchange | experience not stated, not marked fresher
+2027-01-01 | Miss Lucy Junior AI Agent Engineer https://www.linkedin.com/jobs/view/4505046463 | CTC <12 LPA
+2027-01-01 | Kovaanos Software Engineering Intern (AI & Full-Stack) https://www.linkedin.com/jobs/view/4504753445 | full stack
+2027-01-01 | Gridbricks Full Stack Software Engineer Intern https://wellfound.com/jobs/4866665-full-stack-software-engineer-clone | full stack
+2027-01-01 | Gridbricks Full Stack Software Engineer https://wellfound.com/jobs/4520972-full-stack-software-engineer | full stack
+2027-01-01 | DrMudhiwalla HealthTech Full Stack intern https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-drmudhiwalla-healthtech-private-limited1796356945 | full stack
+2027-01-01 | Antino Product Backend Engineer https://wellfound.com/jobs/5382867-product-backend-engineer | CTC <12 LPA
+2027-01-01 | Antino SDE-1 Backend https://wellfound.com/jobs/5382682-software-development-engineer-backend-sde-1 | CTC <12 LPA
+2027-01-01 | SecOps Solution Backend Engineer https://wellfound.com/jobs/5389070-backend-engineer-python-flask | CTC <12 LPA
+2027-01-01 | Gyrus.AI AI/ML Engineer https://wellfound.com/jobs/447840-ai-ml-engineer | CTC <12 LPA
+2027-01-01 | Emplay Associate AI Engineer https://wellfound.com/jobs/4750179-associate-ai-engineer | CTC <12 LPA
+2027-01-01 | DocGlasses AI Developer https://wellfound.com/jobs/5333758-ai-developer | CTC <12 LPA
+2027-01-01 | Hairdramaco Data Science intern https://internshala.com/internship/detail/data-science-internship-in-ahmedabad-at-hairdramaco-india-private-limited1798720651 | CTC <12 LPA
+2027-01-01 | Banflex Cables intern https://internshala.com/internship/detail/mechanical-engineering-internship-in-delhi-at-banflex-cables-private-limited1795598529 | CTC <12 LPA
+2027-01-01 | SR10x B2B Sales intern https://internshala.com/internship/detail/b2b-sales-business-development-ai-internship-in-faridabad-at-sr10x1796214026 | CTC <12 LPA
+2027-01-01 | Huvo AI Backend Engineer https://wellfound.com/jobs/4544645-backend-engineer-python | posted 2026-11-03, too old
