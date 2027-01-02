@@ -14,6 +14,9 @@ draw a line after every day's run
 
 New jobs always go at the TOP of this section (newest run first, right under this heading). Never append at the bottom.
 ---
+- [ ] 2027-01-02 | NeoAistriq | AI Product Engineer - Applied AI & ML (internship pathway) | Remote (India) | Remote | Fit: agents+RAG+evals = TriageForge+FloatChat; stipend unverified, possible full-time conversion, CTC unverified | https://www.linkedin.com/jobs/view/4507109613
+- [ ] 2027-01-02 | SuperApp | Software Engineer, Backend (Early Careers) | Bengaluru | Hybrid | Fit: STRETCH (Go gap, asks 1-2 yrs); Python backend = Tez Health+FloatChat; CTC 28-30.8 LPA | https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers
+---
 - [ ] 2027-01-01 | NYX | AI & Backend Developer | Bengaluru | On-site | Fit: STRETCH (asks 1-3 yrs); REST APIs+LLM workflows = Tez Health+FloatChat; CTC unverified | https://in.linkedin.com/jobs/view/ai-backend-developer-1%E2%80%933-years-experience-at-nyx-4505392379
 ---
 - [ ] 2026-12-31 | Plum | SDE Intern - Backend & AI Engineering | Bengaluru | On-site | Fit: AI agents+backend APIs = TriageForge+FloatChat; stipend unverified, conversion possible, CTC unverified | https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
@@ -1056,25 +1059,6 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2026-12-04 | Pledge India Foundation AI Intern (Internshala 1796284379) | unpaid NGO; skip
 2026-12-04 | NayePankh Foundation AI/ML (Internshala 1796284875) | unpaid NGO; skip
 2026-12-04 | Nexifly AI Intern (Internshala 1796290162) | stipend ₹6-20K/mo part-time + 1 month only — quality gate; skip
-2026-12-02 | Sarvam AI AI Engineer Intern (jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/85244113) | NA: "no longer accepting applications"; posted Jul 4 2026; skip
-2026-12-02 | Voice Arena Forward Deployed Engineer Intern (LinkedIn 4494998412, Gurugram) | location gate: Gurugram on-site NCR; not remote/WFH or Bengaluru; skip
-2026-12-02 | Durapid Technologies AI/ML Intern (LinkedIn 4496622240, Jaipur) | location gate: Jaipur on-site; not remote/WFH or Bengaluru; skip
-2026-12-02 | Adamanture Software Engineer Intern (LinkedIn 4494884508, Chennai/Remote) | unpaid: zero stipend for first 3 months; skip
-2026-12-02 | Crustdata AI Engineering Intern (ycombinator.com/companies/crustdata/jobs/3jD7XTf) | region gate: New York/US-based; not India-eligible; skip
-2026-12-02 | Peakflo ML Engineer Intern (ycombinator.com/companies/peakflo/jobs/I4Ehwpd) | recency gate: posted March 2026 (8+ months old); exceeds internship recency gate; skip
-2026-12-02 | Paarsh Infotech AI/ML Intern (Indeed jk=8fb037af3f80f940) | location gate: Nashik on-site — not Bengaluru/remote; skip
-2026-12-02 | Hope Behind Tails Foundation ML (Internshala 1795773507) | unpaid; skip
-2026-12-02 | NayePankh Foundation ML (Internshala 1796114275) | unpaid NGO; skip
-2026-12-02 | Pledge India Foundation ML (Internshala 1796016311) | unpaid NGO; skip
-2026-12-02 | Queens of Change Foundation AI (Internshala 1796017930) | unpaid NGO; skip
-2026-12-02 | Basti Ki Pathshala Foundation ML (Internshala 1796013123) | unpaid NGO; skip
-2026-12-02 | Women First India Foundation AI (Internshala 1795684564) | unpaid NGO; skip
-2026-12-02 | InAmigos Foundation AI/ML/GenAI (Internshala 1796119406, 1796119491, 1796138741) | unpaid NGO; skip
-2026-12-02 | EvoNexis ML (Internshala 1795671913) | duplicate: company already in TRACKER Nov 23 (ID 1795322949); skip
-2026-12-02 | AllCognix AI Full Stack AI Developer (Internshala 1795839807) | stipend ₹5K/mo — too low; skip
-2026-12-02 | Sacred Gurukul SW Intern Full Stack + AI/ML (Internshala 1796177037) | stipend ₹5-10K/mo — too low; skip
-2026-12-02 | Emoolar Technology ML (Internshala 1796107545) | stipend ₹7-8K/mo part-time — too low; skip
-2026-12-02 | Tripple One Solutions AI (Internshala 1795970631) | stipend ₹5-15K/mo, vague company — too low; skip
 2026-12-03 | Luxoft Junior AI Engineer (Chennai) | experience gate: 1+ year banking domain required; min exp ≥1yr exceeded
 2026-12-03 | ThinkNovaa ML Intern (LinkedIn 4497132090) | training-org: certificate mill / fake-stipend pattern; dedup pattern
 2026-12-03 | ThinkNovaa AI Intern (LinkedIn 4497125384) | training-org: certificate mill pattern; dedup
@@ -1781,3 +1765,33 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2027-01-01 | Banflex Cables intern https://internshala.com/internship/detail/mechanical-engineering-internship-in-delhi-at-banflex-cables-private-limited1795598529 | CTC <12 LPA
 2027-01-01 | SR10x B2B Sales intern https://internshala.com/internship/detail/b2b-sales-business-development-ai-internship-in-faridabad-at-sr10x1796214026 | CTC <12 LPA
 2027-01-01 | Huvo AI Backend Engineer https://wellfound.com/jobs/4544645-backend-engineer-python | posted 2026-11-03, too old
+2027-01-02 | https://in.linkedin.com/jobs/view/ai-backend-developer-1%E2%80%933-years-experience-at-nyx-4505392379 | closed
+2027-01-02 | https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304 | closed
+2027-01-02 | https://in.linkedin.com/jobs/view/software-engineer-ai-native-ai-systems-at-admini-boosting-productivity-4505362409 | closed
+2027-01-02 | https://in.linkedin.com/jobs/view/ai-engineer-prompt-and-nlp-at-edii-4507854925 | closed
+2027-01-02 | https://in.linkedin.com/jobs/view/software-development-engineer-sde-intern-at-7codearena-4505799268 | closed
+2027-01-02 | https://in.linkedin.com/jobs/view/ai-engineer-at-techbyhit-private-limited-4506797188 | closed
+2027-01-02 | https://in.indeed.com/viewjob?jk=93feea5dde52575e (PayPal Software Engineer) | needs 2+ years
+2027-01-02 | https://in.linkedin.com/jobs/view/software-engineer-big-data-829-at-protegrity-4507808834 | needs 3+ years
+2027-01-02 | https://wellfound.com/jobs/5463552-software-engineer (Vested Finance) | needs 2+ years
+2027-01-02 | https://wellfound.com/jobs/3286215-ai-engineer (krtrimaiq) | needs 5+ years
+2027-01-02 | https://wellfound.com/jobs/5453600-microsoft-foundry-ai-engineer (Steinn Labs) | needs 3+ years
+2027-01-02 | https://wellfound.com/jobs/5434475-frontend-developer-clone (ShopNavi Backend Developer) | needs 3+ years
+2027-01-02 | Origin Senior AI Engineer (Workable) | title: senior
+2027-01-02 | Lenskart Principal Engineer, Physical AI (Indeed) | title: principal
+2027-01-02 | https://in.linkedin.com/jobs/view/software-engineer-at-zetheta-algorithms-private-limited-4506786978 | no PPO
+2027-01-02 | https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer | CTC <12 LPA
+2027-01-02 | https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer | CTC <12 LPA
+2027-01-02 | https://wellfound.com/jobs/2607054-java-backend-engineer-0-1-yrs-exp-only (FreightFox) | CTC <12 LPA
+2027-01-02 | https://wellfound.com/jobs/3484692-software-engineer-functional-programming (Cypherock) | CTC <12 LPA
+2027-01-02 | https://wellfound.com/jobs/5304570-software-engineer-0-4-years (Neubizz) | CTC <12 LPA
+2027-01-02 | https://himalayas.app/companies/rezifi/jobs/fresher-software-developer | full stack
+2027-01-02 | https://www.linkedin.com/jobs/view/4506516422 (CoinsLive Full Stack AI Engineer Intern) | full stack
+2027-01-02 | https://www.linkedin.com/jobs/view/4505733313 (Duruper) | full stack
+2027-01-02 | https://jobs.workable.com/view/x5hgJ5vWEwWhZywF1PJVGK (European Dynamics Junior AI/ML Engineer) | experience not stated, India eligibility unclear
+2027-01-02 | https://jobs.workable.com/view/6CTRA2PKCFeynxV23QoS3t (Weekday AI Software Engineer I) | recruiter pipeline, unnamed client
+2027-01-02 | Motorola Solutions Jr. Software Engineer, AI Agent Platform (R66300) | location: Canada only
+2027-01-02 | https://himalayas.app/companies/atlassian/jobs/iit-delhi-software-engineering-intern-2027-intern-india | IIT Delhi only
+2027-01-02 | https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-gurgaon-at-ugx-systems-private-limited1798635942 | location: Gurgaon on-site
+2027-01-02 | https://internshala.com/internship/detail/computer-vision-internship-in-gurgaon-at-ugx-systems-private-limited1798517949 | location: Gurgaon on-site
+2027-01-02 | https://himalayas.app/companies/rezifi/jobs/software-testing-intern | not a target role
