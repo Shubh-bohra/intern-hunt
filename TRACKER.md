@@ -1795,3 +1795,4 @@ New jobs always go at the TOP of this section (newest run first, right under thi
 2027-01-02 | https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-gurgaon-at-ugx-systems-private-limited1798635942 | location: Gurgaon on-site
 2027-01-02 | https://internshala.com/internship/detail/computer-vision-internship-in-gurgaon-at-ugx-systems-private-limited1798517949 | location: Gurgaon on-site
 2027-01-02 | https://himalayas.app/companies/rezifi/jobs/software-testing-intern | not a target role
+2027-01-02 | https://www.carrerlift.in/jobs/grae-ai-ai-fullstack-intern-ppo-remote-bengaluru-a4272211 (Grae AI, AI + Fullstack Intern) | full stack
